@@ -1,0 +1,6002 @@
+[
+  {
+    "id": "dis-001",
+    "prompt": "Which 1937 film was Disney's first full-length animated feature?",
+    "options": [
+      "Pinocchio",
+      "Snow White and the Seven Dwarfs",
+      "Fantasia",
+      "Bambi"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-002",
+    "prompt": "What is the name of Jasmine's pet tiger in Aladdin (1992)?",
+    "options": [
+      "Abu",
+      "Iago",
+      "Rajah",
+      "Sultan"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-003",
+    "prompt": "In The Lion King (1994), what is the name of Simba's mother?",
+    "options": [
+      "Nala",
+      "Sarabi",
+      "Sarafina",
+      "Zira"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-004",
+    "prompt": "Which Pixar film was the first feature-length movie entirely animated with CGI?",
+    "options": [
+      "A Bug's Life",
+      "Toy Story",
+      "Monsters, Inc.",
+      "Finding Nemo"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-005",
+    "prompt": "What type of fish is Dory in Finding Nemo (2003)?",
+    "options": [
+      "Clownfish",
+      "Royal blue tang",
+      "Moorish idol",
+      "Angelfish"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-006",
+    "prompt": "In Frozen (2013), what is the name of Kristoff's reindeer?",
+    "options": [
+      "Olaf",
+      "Sven",
+      "Marshmallow",
+      "Bulda"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-007",
+    "prompt": "Which villain sings 'Poor Unfortunate Souls' in The Little Mermaid (1989)?",
+    "options": [
+      "Maleficent",
+      "Mother Gothel",
+      "Ursula",
+      "Yzma"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-008",
+    "prompt": "In Beauty and the Beast (1991), what enchanted object is Cogsworth?",
+    "options": [
+      "A candlestick",
+      "A teapot",
+      "A mantle clock",
+      "A wardrobe"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-009",
+    "prompt": "What is the name of the chef who inspires Remy in Ratatouille (2007)?",
+    "options": [
+      "Alfredo Linguini",
+      "Anton Ego",
+      "Auguste Gusteau",
+      "Skinner"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-010",
+    "prompt": "In Mulan (1998), what animal is Mushu?",
+    "options": [
+      "A phoenix",
+      "A dragon",
+      "A cricket",
+      "A turtle"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-011",
+    "prompt": "Which Disney film features the song 'Remember Me'?",
+    "options": [
+      "Encanto",
+      "Moana",
+      "Coco",
+      "Luca"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-012",
+    "prompt": "In Tangled (2010), what is the name of Rapunzel's chameleon?",
+    "options": [
+      "Maximus",
+      "Pascal",
+      "Meeko",
+      "Flit"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-013",
+    "prompt": "What is the name of the toys' owner in the original Toy Story (1995)?",
+    "options": [
+      "Sid",
+      "Bonnie",
+      "Andy",
+      "Al"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-014",
+    "prompt": "In Sleeping Beauty (1959), which fairy refuses to give Aurora a blessing and instead casts the curse?",
+    "options": [
+      "Flora",
+      "Fauna",
+      "Merryweather",
+      "Maleficent"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-015",
+    "prompt": "Which 2016 Disney film follows a wayfinder restoring the heart of Te Fiti?",
+    "options": [
+      "Raya and the Last Dragon",
+      "Moana",
+      "Zootopia",
+      "Wish"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-016",
+    "prompt": "In what year was 'Pinocchio' originally released?",
+    "options": [
+      "1937",
+      "1940",
+      "1938",
+      "1943"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-017",
+    "prompt": "In what year was 'Fantasia' originally released?",
+    "options": [
+      "1940",
+      "1938",
+      "1943",
+      "1939"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-018",
+    "prompt": "In what year was 'Dumbo' originally released?",
+    "options": [
+      "1941",
+      "1938",
+      "1937",
+      "1947"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-019",
+    "prompt": "In what year was 'Bambi' originally released?",
+    "options": [
+      "1948",
+      "1940",
+      "1946",
+      "1942"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-020",
+    "prompt": "In what year was 'Cinderella' originally released?",
+    "options": [
+      "1954",
+      "1950",
+      "1944",
+      "1948"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-021",
+    "prompt": "In what year was 'Alice in Wonderland' originally released?",
+    "options": [
+      "1947",
+      "1950",
+      "1951",
+      "1949"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-022",
+    "prompt": "In what year was 'Peter Pan' originally released?",
+    "options": [
+      "1948",
+      "1953",
+      "1954",
+      "1959"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-023",
+    "prompt": "In what year was 'Lady and the Tramp' originally released?",
+    "options": [
+      "1958",
+      "1955",
+      "1957",
+      "1949"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-024",
+    "prompt": "In what year was 'One Hundred and One Dalmatians' originally released?",
+    "options": [
+      "1959",
+      "1964",
+      "1961",
+      "1965"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-025",
+    "prompt": "In what year was 'The Sword in the Stone' originally released?",
+    "options": [
+      "1957",
+      "1969",
+      "1963",
+      "1958"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-026",
+    "prompt": "In what year was 'The Jungle Book' originally released?",
+    "options": [
+      "1964",
+      "1967",
+      "1962",
+      "1968"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-027",
+    "prompt": "In what year was 'The Aristocats' originally released?",
+    "options": [
+      "1966",
+      "1970",
+      "1975",
+      "1969"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-028",
+    "prompt": "In what year was 'Robin Hood' originally released?",
+    "options": [
+      "1973",
+      "1979",
+      "1968",
+      "1978"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-029",
+    "prompt": "In what year was 'The Rescuers' originally released?",
+    "options": [
+      "1979",
+      "1973",
+      "1977",
+      "1978"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-030",
+    "prompt": "In what year was 'The Fox and the Hound' originally released?",
+    "options": [
+      "1975",
+      "1981",
+      "1986",
+      "1980"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-031",
+    "prompt": "In what year was 'The Black Cauldron' originally released?",
+    "options": [
+      "1986",
+      "1985",
+      "1980",
+      "1983"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-032",
+    "prompt": "In what year was 'The Great Mouse Detective' originally released?",
+    "options": [
+      "1983",
+      "1991",
+      "1988",
+      "1986"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-033",
+    "prompt": "In what year was 'Oliver & Company' originally released?",
+    "options": [
+      "1984",
+      "1988",
+      "1994",
+      "1986"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-034",
+    "prompt": "In what year was 'The Little Mermaid' originally released?",
+    "options": [
+      "1990",
+      "1995",
+      "1993",
+      "1989"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-035",
+    "prompt": "In what year was 'The Rescuers Down Under' originally released?",
+    "options": [
+      "1993",
+      "1992",
+      "1990",
+      "1986"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-036",
+    "prompt": "In what year was 'Beauty and the Beast' originally released?",
+    "options": [
+      "1996",
+      "1987",
+      "1997",
+      "1991"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-037",
+    "prompt": "In what year was 'Aladdin' originally released?",
+    "options": [
+      "1993",
+      "1998",
+      "1996",
+      "1992"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-038",
+    "prompt": "In what year was 'The Lion King' originally released?",
+    "options": [
+      "1997",
+      "1988",
+      "1994",
+      "1989"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-039",
+    "prompt": "In what year was 'Pocahontas' originally released?",
+    "options": [
+      "1996",
+      "1990",
+      "1995",
+      "1993"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-040",
+    "prompt": "In what year was 'The Hunchback of Notre Dame' originally released?",
+    "options": [
+      "1996",
+      "2002",
+      "1999",
+      "1994"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-041",
+    "prompt": "In what year was 'Hercules' originally released?",
+    "options": [
+      "2000",
+      "1997",
+      "2002",
+      "1995"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-042",
+    "prompt": "In what year was 'Mulan' originally released?",
+    "options": [
+      "1998",
+      "2001",
+      "2003",
+      "1994"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-043",
+    "prompt": "In what year was 'Tarzan' originally released?",
+    "options": [
+      "1999",
+      "2001",
+      "1993",
+      "1994"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-044",
+    "prompt": "In what year was 'The Emperor's New Groove' originally released?",
+    "options": [
+      "2004",
+      "1997",
+      "2000",
+      "1994"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-045",
+    "prompt": "In what year was 'Atlantis: The Lost Empire' originally released?",
+    "options": [
+      "1996",
+      "2001",
+      "1997",
+      "2004"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-046",
+    "prompt": "In what year was 'Lilo & Stitch' originally released?",
+    "options": [
+      "1998",
+      "2000",
+      "2005",
+      "2002"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-047",
+    "prompt": "In what year was 'Treasure Planet' originally released?",
+    "options": [
+      "2008",
+      "2002",
+      "2000",
+      "2003"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-048",
+    "prompt": "In what year was 'Brother Bear' originally released?",
+    "options": [
+      "2008",
+      "2003",
+      "2000",
+      "1998"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-049",
+    "prompt": "In what year was 'Home on the Range' originally released?",
+    "options": [
+      "2004",
+      "2001",
+      "2008",
+      "2007"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-050",
+    "prompt": "In what year was 'Chicken Little' originally released?",
+    "options": [
+      "2005",
+      "1999",
+      "2011",
+      "2010"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-051",
+    "prompt": "In what year was 'Meet the Robinsons' originally released?",
+    "options": [
+      "2006",
+      "2010",
+      "2007",
+      "2002"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-052",
+    "prompt": "In what year was 'Bolt' originally released?",
+    "options": [
+      "2004",
+      "2011",
+      "2005",
+      "2008"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-053",
+    "prompt": "In what year was 'The Princess and the Frog' originally released?",
+    "options": [
+      "2009",
+      "2006",
+      "2004",
+      "2010"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-054",
+    "prompt": "In what year was 'Tangled' originally released?",
+    "options": [
+      "2011",
+      "2009",
+      "2015",
+      "2010"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-055",
+    "prompt": "In what year was 'Wreck-It Ralph' originally released?",
+    "options": [
+      "2012",
+      "2007",
+      "2018",
+      "2017"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-056",
+    "prompt": "In what year was 'Frozen' originally released?",
+    "options": [
+      "2008",
+      "2013",
+      "2018",
+      "2010"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-057",
+    "prompt": "In what year was 'Big Hero 6' originally released?",
+    "options": [
+      "2014",
+      "2010",
+      "2015",
+      "2020"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-058",
+    "prompt": "In what year was 'Zootopia' originally released?",
+    "options": [
+      "2018",
+      "2019",
+      "2016",
+      "2011"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-059",
+    "prompt": "In what year was 'Moana' originally released?",
+    "options": [
+      "2011",
+      "2012",
+      "2013",
+      "2016"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-060",
+    "prompt": "In what year was 'Raya and the Last Dragon' originally released?",
+    "options": [
+      "2015",
+      "2018",
+      "2021",
+      "2022"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-061",
+    "prompt": "In what year was 'Encanto' originally released?",
+    "options": [
+      "2022",
+      "2021",
+      "2019",
+      "2023"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-062",
+    "prompt": "In what year was 'Strange World' originally released?",
+    "options": [
+      "2022",
+      "2025",
+      "2018",
+      "2019"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-063",
+    "prompt": "In what year was 'Wish' originally released?",
+    "options": [
+      "2017",
+      "2022",
+      "2024",
+      "2023"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-064",
+    "prompt": "In what year was 'A Bug's Life' originally released?",
+    "options": [
+      "1998",
+      "1993",
+      "1992",
+      "2001"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-065",
+    "prompt": "In what year was 'Toy Story 2' originally released?",
+    "options": [
+      "1996",
+      "1999",
+      "2000",
+      "2004"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-066",
+    "prompt": "In what year was 'Monsters, Inc.' originally released?",
+    "options": [
+      "2001",
+      "1995",
+      "2007",
+      "2005"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-067",
+    "prompt": "In what year was 'Finding Nemo' originally released?",
+    "options": [
+      "2001",
+      "2002",
+      "2003",
+      "2000"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-068",
+    "prompt": "In what year was 'The Incredibles' originally released?",
+    "options": [
+      "2002",
+      "2000",
+      "2009",
+      "2004"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-069",
+    "prompt": "In what year was 'Cars' originally released?",
+    "options": [
+      "2008",
+      "2010",
+      "2006",
+      "2000"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-070",
+    "prompt": "In what year was 'Ratatouille' originally released?",
+    "options": [
+      "2005",
+      "2007",
+      "2010",
+      "2003"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-071",
+    "prompt": "In what year was 'WALL-E' originally released?",
+    "options": [
+      "2007",
+      "2006",
+      "2004",
+      "2008"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-072",
+    "prompt": "In what year was 'Up' originally released?",
+    "options": [
+      "2009",
+      "2014",
+      "2012",
+      "2013"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-073",
+    "prompt": "In what year was 'Brave' originally released?",
+    "options": [
+      "2007",
+      "2012",
+      "2017",
+      "2008"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-074",
+    "prompt": "In what year was 'Inside Out' originally released?",
+    "options": [
+      "2015",
+      "2021",
+      "2018",
+      "2011"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-075",
+    "prompt": "In what year was 'The Good Dinosaur' originally released?",
+    "options": [
+      "2021",
+      "2014",
+      "2015",
+      "2012"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-076",
+    "prompt": "In what year was 'Finding Dory' originally released?",
+    "options": [
+      "2011",
+      "2014",
+      "2010",
+      "2016"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-077",
+    "prompt": "In what year was 'Coco' originally released?",
+    "options": [
+      "2017",
+      "2016",
+      "2011",
+      "2013"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-078",
+    "prompt": "In what year was 'Soul' originally released?",
+    "options": [
+      "2021",
+      "2025",
+      "2020",
+      "2023"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-079",
+    "prompt": "In what year was 'Luca' originally released?",
+    "options": [
+      "2024",
+      "2017",
+      "2021",
+      "2015"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-080",
+    "prompt": "In what year was 'Turning Red' originally released?",
+    "options": [
+      "2022",
+      "2023",
+      "2018",
+      "2016"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-081",
+    "prompt": "In what year was 'Elemental' originally released?",
+    "options": [
+      "2023",
+      "2022",
+      "2025",
+      "2018"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-082",
+    "prompt": "In what year was 'Inside Out 2' originally released?",
+    "options": [
+      "2024",
+      "2021",
+      "2020",
+      "2022"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-083",
+    "prompt": "In what year was 'Mary Poppins' originally released?",
+    "options": [
+      "1960",
+      "1964",
+      "1958",
+      "1965"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-084",
+    "prompt": "In what year was 'Pirates of the Caribbean: The Curse of the Black Pearl' originally released?",
+    "options": [
+      "2008",
+      "2003",
+      "2004",
+      "2000"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-085",
+    "prompt": "In what year was 'Enchanted' originally released?",
+    "options": [
+      "2009",
+      "2007",
+      "2008",
+      "2001"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-086",
+    "prompt": "In what year was 'The Nightmare Before Christmas' originally released?",
+    "options": [
+      "1993",
+      "1990",
+      "1992",
+      "1991"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-087",
+    "prompt": "In what year was 'A Goofy Movie' originally released?",
+    "options": [
+      "1995",
+      "1993",
+      "1994",
+      "1996"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-088",
+    "prompt": "In what year was 'Who Framed Roger Rabbit' originally released?",
+    "options": [
+      "1991",
+      "1988",
+      "1993",
+      "1989"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-089",
+    "prompt": "In what year was 'National Treasure' originally released?",
+    "options": [
+      "2000",
+      "2004",
+      "2002",
+      "2008"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-090",
+    "prompt": "In what year was 'Remember the Titans' originally released?",
+    "options": [
+      "2000",
+      "2004",
+      "2001",
+      "1999"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-091",
+    "prompt": "In what year was 'Hocus Pocus' originally released?",
+    "options": [
+      "1993",
+      "1997",
+      "1994",
+      "1990"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-092",
+    "prompt": "In what year was 'Cool Runnings' originally released?",
+    "options": [
+      "1987",
+      "1998",
+      "1993",
+      "1996"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-093",
+    "prompt": "In what year was 'The Parent Trap' originally released?",
+    "options": [
+      "2003",
+      "1993",
+      "1998",
+      "1997"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-094",
+    "prompt": "In what year was 'Freaky Friday' originally released?",
+    "options": [
+      "2009",
+      "2001",
+      "2003",
+      "2006"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-095",
+    "prompt": "In what year was 'The Princess Diaries' originally released?",
+    "options": [
+      "1999",
+      "2001",
+      "2000",
+      "2002"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-096",
+    "prompt": "In what year was 'TRON' originally released?",
+    "options": [
+      "1982",
+      "1987",
+      "1983",
+      "1978"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-097",
+    "prompt": "In what year was 'Honey, I Shrunk the Kids' originally released?",
+    "options": [
+      "1987",
+      "1995",
+      "1986",
+      "1989"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-098",
+    "prompt": "In what year was 'The Santa Clause' originally released?",
+    "options": [
+      "1996",
+      "1994",
+      "1999",
+      "2000"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-099",
+    "prompt": "In what year was 'Bedknobs and Broomsticks' originally released?",
+    "options": [
+      "1977",
+      "1967",
+      "1971",
+      "1966"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-100",
+    "prompt": "In what year was 'Pete's Dragon' originally released?",
+    "options": [
+      "1977",
+      "1975",
+      "1972",
+      "1974"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-101",
+    "prompt": "In what year was 'High School Musical' originally released?",
+    "options": [
+      "2012",
+      "2000",
+      "2003",
+      "2006"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-102",
+    "prompt": "In what year was 'Camp Rock' originally released?",
+    "options": [
+      "2010",
+      "2008",
+      "2012",
+      "2009"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-103",
+    "prompt": "In what year was 'Descendants' originally released?",
+    "options": [
+      "2015",
+      "2017",
+      "2012",
+      "2016"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-104",
+    "prompt": "Who is the main protagonist in 'Pinocchio' (1940)?",
+    "options": [
+      "Anna Coleman",
+      "Pinocchio",
+      "Hallie Parker",
+      "Dory"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-105",
+    "prompt": "Who is the main protagonist in 'Fantasia' (1940)?",
+    "options": [
+      "Moana",
+      "Mickey Mouse",
+      "Miguel",
+      "Pongo"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-106",
+    "prompt": "Who is the main protagonist in 'Dumbo' (1941)?",
+    "options": [
+      "Searcher Clade",
+      "Dumbo",
+      "Mal",
+      "Luca Paguro"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-107",
+    "prompt": "Who is the main protagonist in 'Bambi' (1942)?",
+    "options": [
+      "Scott Calvin",
+      "Bob Parr",
+      "Arthur",
+      "Bambi"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-108",
+    "prompt": "Who is the main protagonist in 'Cinderella' (1950)?",
+    "options": [
+      "Pinocchio",
+      "Moana",
+      "Ember Lumen",
+      "Cinderella"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-109",
+    "prompt": "Who is the main protagonist in 'Alice in Wonderland' (1951)?",
+    "options": [
+      "Alice",
+      "Mia Thermopolis",
+      "Ember Lumen",
+      "Dumbo"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-110",
+    "prompt": "Who is the main protagonist in 'Peter Pan' (1953)?",
+    "options": [
+      "Arlo",
+      "Hiro Hamada",
+      "Peter Pan",
+      "Goofy"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-111",
+    "prompt": "Who is the main protagonist in 'Lady and the Tramp' (1955)?",
+    "options": [
+      "Lewis",
+      "Lady",
+      "Oliver",
+      "Asha"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-112",
+    "prompt": "Who is the main protagonist in 'One Hundred and One Dalmatians' (1961)?",
+    "options": [
+      "Hiro Hamada",
+      "Elsa",
+      "Giselle",
+      "Pongo"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-113",
+    "prompt": "Who is the main protagonist in 'The Sword in the Stone' (1963)?",
+    "options": [
+      "Arthur",
+      "Elsa",
+      "Asha",
+      "Kenai"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-114",
+    "prompt": "Who is the main protagonist in 'The Jungle Book' (1967)?",
+    "options": [
+      "Mulan",
+      "Mowgli",
+      "Duchess",
+      "Raya"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-115",
+    "prompt": "Who is the main protagonist in 'The Aristocats' (1970)?",
+    "options": [
+      "Kevin Flynn",
+      "Joe Gardner",
+      "Duchess",
+      "Hiro Hamada"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-116",
+    "prompt": "Who is the main protagonist in 'Robin Hood' (1973)?",
+    "options": [
+      "Robin Hood",
+      "Mulan",
+      "Mickey Mouse",
+      "Hercules"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-117",
+    "prompt": "Who is the main protagonist in 'The Rescuers' (1977)?",
+    "options": [
+      "Aladdin",
+      "Taran",
+      "Mal",
+      "Bernard"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-118",
+    "prompt": "Who is the main protagonist in 'The Fox and the Hound' (1981)?",
+    "options": [
+      "Lady",
+      "Max Dennison",
+      "Tod",
+      "Troy Bolton"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-119",
+    "prompt": "Who is the main protagonist in 'The Black Cauldron' (1985)?",
+    "options": [
+      "Taran",
+      "Bambi",
+      "Searcher Clade",
+      "Riley Andersen"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-120",
+    "prompt": "Who is the main protagonist in 'The Great Mouse Detective' (1986)?",
+    "options": [
+      "Goofy",
+      "Basil",
+      "Hallie Parker",
+      "Wayne Szalinski"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-121",
+    "prompt": "Who is the main protagonist in 'Oliver & Company' (1988)?",
+    "options": [
+      "Chicken Little",
+      "Oliver",
+      "Dory",
+      "Meilin Lee"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-122",
+    "prompt": "Who is the main protagonist in 'The Little Mermaid' (1989)?",
+    "options": [
+      "Ariel",
+      "Hiro Hamada",
+      "Bernard",
+      "Carl Fredricksen"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-123",
+    "prompt": "Who is the main protagonist in 'The Rescuers Down Under' (1990)?",
+    "options": [
+      "Bernard",
+      "Ariel",
+      "Belle",
+      "Mirabel Madrigal"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-124",
+    "prompt": "Who is the main protagonist in 'Beauty and the Beast' (1991)?",
+    "options": [
+      "Eglantine Price",
+      "Mitchie Torres",
+      "Belle",
+      "Lewis"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-125",
+    "prompt": "Who is the main protagonist in 'Aladdin' (1992)?",
+    "options": [
+      "Aladdin",
+      "Lady",
+      "Remy",
+      "Searcher Clade"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-126",
+    "prompt": "Who is the main protagonist in 'The Lion King' (1994)?",
+    "options": [
+      "Basil",
+      "Simba",
+      "Kevin Flynn",
+      "Bob Parr"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-127",
+    "prompt": "Who is the main protagonist in 'Pocahontas' (1995)?",
+    "options": [
+      "Lady",
+      "Rapunzel",
+      "Pete",
+      "Pocahontas"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-128",
+    "prompt": "Who is the main protagonist in 'The Hunchback of Notre Dame' (1996)?",
+    "options": [
+      "Pinocchio",
+      "Quasimodo",
+      "Dumbo",
+      "Max Dennison"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-129",
+    "prompt": "Who is the main protagonist in 'Hercules' (1997)?",
+    "options": [
+      "Hercules",
+      "Lady",
+      "Maggie",
+      "Tarzan"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-130",
+    "prompt": "Who is the main protagonist in 'Mulan' (1998)?",
+    "options": [
+      "Mulan",
+      "Bolt",
+      "Ralph",
+      "Lightning McQueen"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-131",
+    "prompt": "Who is the main protagonist in 'Tarzan' (1999)?",
+    "options": [
+      "Mulan",
+      "Anna Coleman",
+      "Tarzan",
+      "Mickey Mouse"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-132",
+    "prompt": "Who is the main protagonist in 'The Emperor's New Groove' (2000)?",
+    "options": [
+      "Lewis",
+      "Mia Thermopolis",
+      "Kuzco",
+      "Milo Thatch"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-133",
+    "prompt": "Who is the main protagonist in 'Atlantis: The Lost Empire' (2001)?",
+    "options": [
+      "Milo Thatch",
+      "Searcher Clade",
+      "Mia Thermopolis",
+      "Max Dennison"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-134",
+    "prompt": "Who is the main protagonist in 'Lilo & Stitch' (2002)?",
+    "options": [
+      "Marlin",
+      "Merida",
+      "Lilo",
+      "Ember Lumen"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-135",
+    "prompt": "Who is the main protagonist in 'Treasure Planet' (2002)?",
+    "options": [
+      "Jim Hawkins",
+      "Ariel",
+      "WALL-E",
+      "Lilo"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-136",
+    "prompt": "Who is the main protagonist in 'Brother Bear' (2003)?",
+    "options": [
+      "Hallie Parker",
+      "Kenai",
+      "Raya",
+      "Hercules"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-137",
+    "prompt": "Who is the main protagonist in 'Home on the Range' (2004)?",
+    "options": [
+      "Maggie",
+      "Eddie Valiant",
+      "Miguel",
+      "Tiana"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-138",
+    "prompt": "Who is the main protagonist in 'Chicken Little' (2005)?",
+    "options": [
+      "Elsa",
+      "Chicken Little",
+      "Miguel",
+      "Woody"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-139",
+    "prompt": "Who is the main protagonist in 'Meet the Robinsons' (2007)?",
+    "options": [
+      "Arthur",
+      "Woody",
+      "Lewis",
+      "Pocahontas"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-140",
+    "prompt": "Who is the main protagonist in 'Bolt' (2008)?",
+    "options": [
+      "Hallie Parker",
+      "Aladdin",
+      "Bolt",
+      "Moana"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-141",
+    "prompt": "Who is the main protagonist in 'The Princess and the Frog' (2009)?",
+    "options": [
+      "Simba",
+      "Tiana",
+      "Scott Calvin",
+      "Luca Paguro"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-142",
+    "prompt": "Who is the main protagonist in 'Tangled' (2010)?",
+    "options": [
+      "Rapunzel",
+      "Raya",
+      "Wayne Szalinski",
+      "Hercules"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-143",
+    "prompt": "Who is the main protagonist in 'Wreck-It Ralph' (2012)?",
+    "options": [
+      "Bambi",
+      "Ralph",
+      "Arlo",
+      "Maggie"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-144",
+    "prompt": "Who is the main protagonist in 'Frozen' (2013)?",
+    "options": [
+      "Bambi",
+      "Remy",
+      "Elsa",
+      "Mulan"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-145",
+    "prompt": "Who is the main protagonist in 'Big Hero 6' (2014)?",
+    "options": [
+      "Flik",
+      "Jim Hawkins",
+      "Hiro Hamada",
+      "Bambi"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-146",
+    "prompt": "Who is the main protagonist in 'Zootopia' (2016)?",
+    "options": [
+      "Joe Gardner",
+      "Rapunzel",
+      "Judy Hopps",
+      "Tiana"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-147",
+    "prompt": "Who is the main protagonist in 'Moana' (2016)?",
+    "options": [
+      "Pongo",
+      "Moana",
+      "Mary Poppins",
+      "Scott Calvin"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-148",
+    "prompt": "Who is the main protagonist in 'Raya and the Last Dragon' (2021)?",
+    "options": [
+      "Anna Coleman",
+      "Raya",
+      "Tiana",
+      "Alice"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-149",
+    "prompt": "Who is the main protagonist in 'Encanto' (2021)?",
+    "options": [
+      "Mirabel Madrigal",
+      "Bambi",
+      "WALL-E",
+      "Merida"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-150",
+    "prompt": "Who is the main protagonist in 'Strange World' (2022)?",
+    "options": [
+      "Lightning McQueen",
+      "Troy Bolton",
+      "Basil",
+      "Searcher Clade"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-151",
+    "prompt": "Who is the main protagonist in 'Wish' (2023)?",
+    "options": [
+      "Lady",
+      "Mary Poppins",
+      "Asha",
+      "Lewis"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-152",
+    "prompt": "Who is the main protagonist in 'A Bug's Life' (1998)?",
+    "options": [
+      "Miguel",
+      "Flik",
+      "Kevin Flynn",
+      "Dory"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-153",
+    "prompt": "Who is the main protagonist in 'Toy Story 2' (1999)?",
+    "options": [
+      "Mary Poppins",
+      "Merida",
+      "Mia Thermopolis",
+      "Woody"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-154",
+    "prompt": "Who is the main protagonist in 'Monsters, Inc.' (2001)?",
+    "options": [
+      "Kenai",
+      "Mitchie Torres",
+      "Sulley",
+      "Jim Hawkins"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-155",
+    "prompt": "Who is the main protagonist in 'Finding Nemo' (2003)?",
+    "options": [
+      "Moana",
+      "Milo Thatch",
+      "Marlin",
+      "Taran"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-156",
+    "prompt": "Who is the main protagonist in 'The Incredibles' (2004)?",
+    "options": [
+      "Tarzan",
+      "Elsa",
+      "Arthur",
+      "Bob Parr"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-157",
+    "prompt": "Who is the main protagonist in 'Cars' (2006)?",
+    "options": [
+      "Flik",
+      "Lightning McQueen",
+      "Wayne Szalinski",
+      "Eglantine Price"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-158",
+    "prompt": "Who is the main protagonist in 'Ratatouille' (2007)?",
+    "options": [
+      "Max Dennison",
+      "Hercules",
+      "Remy",
+      "Pinocchio"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-159",
+    "prompt": "Who is the main protagonist in 'WALL-E' (2008)?",
+    "options": [
+      "Pocahontas",
+      "Hiro Hamada",
+      "WALL-E",
+      "Hallie Parker"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-160",
+    "prompt": "Who is the main protagonist in 'Up' (2009)?",
+    "options": [
+      "Herman Boone",
+      "Lightning McQueen",
+      "Carl Fredricksen",
+      "Kuzco"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-161",
+    "prompt": "Who is the main protagonist in 'Brave' (2012)?",
+    "options": [
+      "Mia Thermopolis",
+      "Maggie",
+      "Merida",
+      "Searcher Clade"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-162",
+    "prompt": "Who is the main protagonist in 'Inside Out' (2015)?",
+    "options": [
+      "Hiro Hamada",
+      "Hercules",
+      "Jack Skellington",
+      "Joy"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-163",
+    "prompt": "Who is the main protagonist in 'The Good Dinosaur' (2015)?",
+    "options": [
+      "Tarzan",
+      "Mirabel Madrigal",
+      "Arlo",
+      "Mia Thermopolis"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-164",
+    "prompt": "Who is the main protagonist in 'Finding Dory' (2016)?",
+    "options": [
+      "Dory",
+      "Marlin",
+      "Oliver",
+      "Ariel"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-165",
+    "prompt": "Who is the main protagonist in 'Coco' (2017)?",
+    "options": [
+      "Alice",
+      "Mirabel Madrigal",
+      "Kuzco",
+      "Miguel"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-166",
+    "prompt": "Who is the main protagonist in 'Soul' (2020)?",
+    "options": [
+      "Ember Lumen",
+      "Milo Thatch",
+      "Robin Hood",
+      "Joe Gardner"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-167",
+    "prompt": "Who is the main protagonist in 'Luca' (2021)?",
+    "options": [
+      "Marlin",
+      "WALL-E",
+      "Searcher Clade",
+      "Luca Paguro"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-168",
+    "prompt": "Who is the main protagonist in 'Turning Red' (2022)?",
+    "options": [
+      "Mal",
+      "Meilin Lee",
+      "Anna Coleman",
+      "Bob Parr"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-169",
+    "prompt": "Who is the main protagonist in 'Elemental' (2023)?",
+    "options": [
+      "Aladdin",
+      "Ember Lumen",
+      "Ralph",
+      "Flik"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-170",
+    "prompt": "Who is the main protagonist in 'Inside Out 2' (2024)?",
+    "options": [
+      "Goofy",
+      "Riley Andersen",
+      "Chicken Little",
+      "Sulley"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-171",
+    "prompt": "Who is the main protagonist in 'Mary Poppins' (1964)?",
+    "options": [
+      "Hiro Hamada",
+      "Searcher Clade",
+      "Ralph",
+      "Mary Poppins"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-172",
+    "prompt": "Who is the main protagonist in 'Pirates of the Caribbean: The Curse of the Black Pearl' (2003)?",
+    "options": [
+      "Eddie Valiant",
+      "Bolt",
+      "Derice Bannock",
+      "Jack Sparrow"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-173",
+    "prompt": "Who is the main protagonist in 'Enchanted' (2007)?",
+    "options": [
+      "Pongo",
+      "Hercules",
+      "Giselle",
+      "Kenai"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-174",
+    "prompt": "Who is the main protagonist in 'The Nightmare Before Christmas' (1993)?",
+    "options": [
+      "Jack Skellington",
+      "Mulan",
+      "Ariel",
+      "Maggie"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-175",
+    "prompt": "Who is the main protagonist in 'A Goofy Movie' (1995)?",
+    "options": [
+      "Scott Calvin",
+      "Tiana",
+      "Rapunzel",
+      "Goofy"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-176",
+    "prompt": "Who is the main protagonist in 'Who Framed Roger Rabbit' (1988)?",
+    "options": [
+      "Basil",
+      "Maggie",
+      "Eddie Valiant",
+      "Wayne Szalinski"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-177",
+    "prompt": "Who is the main protagonist in 'National Treasure' (2004)?",
+    "options": [
+      "Dory",
+      "Peter Pan",
+      "Ember Lumen",
+      "Benjamin Franklin Gates"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-178",
+    "prompt": "Who is the main protagonist in 'Remember the Titans' (2000)?",
+    "options": [
+      "Scott Calvin",
+      "Lewis",
+      "Wayne Szalinski",
+      "Herman Boone"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-179",
+    "prompt": "Who is the main protagonist in 'Hocus Pocus' (1993)?",
+    "options": [
+      "Lightning McQueen",
+      "Ember Lumen",
+      "Max Dennison",
+      "Elsa"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-180",
+    "prompt": "Who is the main protagonist in 'Cool Runnings' (1993)?",
+    "options": [
+      "Mary Poppins",
+      "Meilin Lee",
+      "Duchess",
+      "Derice Bannock"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-181",
+    "prompt": "Who is the main protagonist in 'The Parent Trap' (1998)?",
+    "options": [
+      "Joe Gardner",
+      "Mulan",
+      "Hallie Parker",
+      "Bernard"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-182",
+    "prompt": "Who is the main protagonist in 'Freaky Friday' (2003)?",
+    "options": [
+      "Wayne Szalinski",
+      "Anna Coleman",
+      "Benjamin Franklin Gates",
+      "Goofy"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-183",
+    "prompt": "Who is the main protagonist in 'The Princess Diaries' (2001)?",
+    "options": [
+      "Oliver",
+      "Aladdin",
+      "Mia Thermopolis",
+      "Mirabel Madrigal"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-184",
+    "prompt": "Who is the main protagonist in 'TRON' (1982)?",
+    "options": [
+      "Ralph",
+      "Pete",
+      "Kevin Flynn",
+      "Asha"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-185",
+    "prompt": "Who is the main protagonist in 'Honey, I Shrunk the Kids' (1989)?",
+    "options": [
+      "Wayne Szalinski",
+      "Jack Skellington",
+      "Jack Sparrow",
+      "Max Dennison"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-186",
+    "prompt": "Who is the main protagonist in 'The Santa Clause' (1994)?",
+    "options": [
+      "Eddie Valiant",
+      "Scott Calvin",
+      "Arthur",
+      "Jim Hawkins"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-187",
+    "prompt": "Who is the main protagonist in 'Bedknobs and Broomsticks' (1971)?",
+    "options": [
+      "Eglantine Price",
+      "Lewis",
+      "Belle",
+      "Elsa"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-188",
+    "prompt": "Who is the main protagonist in 'Pete's Dragon' (1977)?",
+    "options": [
+      "Pete",
+      "Troy Bolton",
+      "Derice Bannock",
+      "Giselle"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-189",
+    "prompt": "Who is the main protagonist in 'High School Musical' (2006)?",
+    "options": [
+      "Pinocchio",
+      "Troy Bolton",
+      "Woody",
+      "Arlo"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-190",
+    "prompt": "Who is the main protagonist in 'Camp Rock' (2008)?",
+    "options": [
+      "Mitchie Torres",
+      "Eglantine Price",
+      "Meilin Lee",
+      "Pinocchio"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-191",
+    "prompt": "Who is the main protagonist in 'Descendants' (2015)?",
+    "options": [
+      "Pinocchio",
+      "Mal",
+      "Jim Hawkins",
+      "Mickey Mouse"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-192",
+    "prompt": "Who is the primary antagonist or villain in 'Pinocchio' (1940)?",
+    "options": [
+      "Stromboli",
+      "Ming Lee",
+      "Meredith Blake",
+      "Stinky Pete"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-193",
+    "prompt": "Who is the primary antagonist or villain in 'Fantasia' (1940)?",
+    "options": [
+      "Abuela Alma",
+      "Chernabog",
+      "Governor Ratcliffe",
+      "Judge Claude Frollo"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-194",
+    "prompt": "Who is the primary antagonist or villain in 'Dumbo' (1941)?",
+    "options": [
+      "Bowler Hat Guy",
+      "Ringmaster",
+      "Clayton",
+      "Randall Boggs"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-195",
+    "prompt": "Who is the primary antagonist or villain in 'Bambi' (1942)?",
+    "options": [
+      "Madame Medusa",
+      "Man",
+      "Captain Hook",
+      "Chick Hicks"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-196",
+    "prompt": "Who is the primary antagonist or villain in 'Cinderella' (1950)?",
+    "options": [
+      "Hector Barbossa",
+      "Yokai",
+      "Tess Tyler",
+      "Lady Tremaine"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-197",
+    "prompt": "Who is the primary antagonist or villain in 'Alice in Wonderland' (1951)?",
+    "options": [
+      "Amos Slade",
+      "Professor Ratigan",
+      "Queen of Hearts",
+      "Aunt Sarah"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-198",
+    "prompt": "Who is the primary antagonist or villain in 'Peter Pan' (1953)?",
+    "options": [
+      "Namaari",
+      "Mother Gothel",
+      "Captain Hook",
+      "Tess Tyler"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-199",
+    "prompt": "Who is the primary antagonist or villain in 'Lady and the Tramp' (1955)?",
+    "options": [
+      "Queen Narissa",
+      "Captain Hook",
+      "Aunt Sarah",
+      "Stromboli"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-200",
+    "prompt": "Who is the primary antagonist or villain in 'One Hundred and One Dalmatians' (1961)?",
+    "options": [
+      "Jafar",
+      "Cruella de Vil",
+      "Darla",
+      "King Magnifico"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-201",
+    "prompt": "Who is the primary antagonist or villain in 'The Sword in the Stone' (1963)?",
+    "options": [
+      "Foxy Loxy",
+      "Madam Mim",
+      "Prince John",
+      "Maleficent"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-202",
+    "prompt": "Who is the primary antagonist or villain in 'The Jungle Book' (1967)?",
+    "options": [
+      "Shere Khan",
+      "Alameda Slim",
+      "Hopper",
+      "Yokai"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-203",
+    "prompt": "Who is the primary antagonist or villain in 'The Aristocats' (1970)?",
+    "options": [
+      "Governor Ratcliffe",
+      "Edgar",
+      "Ian Howe",
+      "Madame Medusa"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-204",
+    "prompt": "Who is the primary antagonist or villain in 'Robin Hood' (1973)?",
+    "options": [
+      "Sykes",
+      "Prince John",
+      "Shere Khan",
+      "Dawn Bellwether"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-205",
+    "prompt": "Who is the primary antagonist or villain in 'The Rescuers' (1977)?",
+    "options": [
+      "Mr. Dawes Sr.",
+      "Ercole Visconti",
+      "Madame Medusa",
+      "Chick Hicks"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-206",
+    "prompt": "Who is the primary antagonist or villain in 'The Fox and the Hound' (1981)?",
+    "options": [
+      "Skinner",
+      "Principal Mazur",
+      "Meredith Blake",
+      "Amos Slade"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-207",
+    "prompt": "Who is the primary antagonist or villain in 'The Black Cauldron' (1985)?",
+    "options": [
+      "The Horned King",
+      "AUTO",
+      "Maleficent",
+      "Clayton"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-208",
+    "prompt": "Who is the primary antagonist or villain in 'The Great Mouse Detective' (1986)?",
+    "options": [
+      "Professor Ratigan",
+      "John Silver",
+      "Namaari",
+      "Hector Barbossa"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-209",
+    "prompt": "Who is the primary antagonist or villain in 'Oliver & Company' (1988)?",
+    "options": [
+      "Madame Medusa",
+      "Sykes",
+      "Ercole Visconti",
+      "Stromboli"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-210",
+    "prompt": "Who is the primary antagonist or villain in 'The Little Mermaid' (1989)?",
+    "options": [
+      "Ming Lee",
+      "Commander Rourke",
+      "Ursula",
+      "Clayton"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-211",
+    "prompt": "Who is the primary antagonist or villain in 'The Rescuers Down Under' (1990)?",
+    "options": [
+      "Charles Muntz",
+      "Mother Gothel",
+      "Syndrome",
+      "Percival C. McLeach"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-212",
+    "prompt": "Who is the primary antagonist or villain in 'Beauty and the Beast' (1991)?",
+    "options": [
+      "Ian Howe",
+      "Mother Gothel",
+      "Stinky Pete",
+      "Gaston"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-213",
+    "prompt": "Who is the primary antagonist or villain in 'Aladdin' (1992)?",
+    "options": [
+      "Oogie Boogie",
+      "Dr. Facilier",
+      "John Silver",
+      "Jafar"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-214",
+    "prompt": "Who is the primary antagonist or villain in 'The Lion King' (1994)?",
+    "options": [
+      "Ringmaster",
+      "Winifred Sanderson",
+      "Scar",
+      "Dawn Bellwether"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-215",
+    "prompt": "Who is the primary antagonist or villain in 'Pocahontas' (1995)?",
+    "options": [
+      "Governor Ratcliffe",
+      "Dawn Bellwether",
+      "Queen of Hearts",
+      "Prince John"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-216",
+    "prompt": "Who is the primary antagonist or villain in 'The Hunchback of Notre Dame' (1996)?",
+    "options": [
+      "Judge Claude Frollo",
+      "Professor Ratigan",
+      "Chernabog",
+      "Captain Hook"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-217",
+    "prompt": "Who is the primary antagonist or villain in 'Hercules' (1997)?",
+    "options": [
+      "Ernesto de la Cruz",
+      "Winifred Sanderson",
+      "Aunt Sarah",
+      "Hades"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-218",
+    "prompt": "Who is the primary antagonist or villain in 'Mulan' (1998)?",
+    "options": [
+      "Shan Yu",
+      "Principal Mazur",
+      "The Horned King",
+      "Tess Tyler"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-219",
+    "prompt": "Who is the primary antagonist or villain in 'Tarzan' (1999)?",
+    "options": [
+      "Clayton",
+      "Lana Thomas",
+      "Oogie Boogie",
+      "Thunderclap"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-220",
+    "prompt": "Who is the primary antagonist or villain in 'The Emperor's New Groove' (2000)?",
+    "options": [
+      "Chernabog",
+      "Yzma",
+      "Syndrome",
+      "Edgar"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-221",
+    "prompt": "Who is the primary antagonist or villain in 'Atlantis: The Lost Empire' (2001)?",
+    "options": [
+      "Queen of Hearts",
+      "Commander Rourke",
+      "Dr. Facilier",
+      "Terry"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-222",
+    "prompt": "Who is the primary antagonist or villain in 'Lilo & Stitch' (2002)?",
+    "options": [
+      "Ming Lee",
+      "Captain Gantu",
+      "Randall Boggs",
+      "Sharpay Evans"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-223",
+    "prompt": "Who is the primary antagonist or villain in 'Treasure Planet' (2002)?",
+    "options": [
+      "Shere Khan",
+      "Ringmaster",
+      "John Silver",
+      "Captain Hook"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-224",
+    "prompt": "Who is the primary antagonist or villain in 'Brother Bear' (2003)?",
+    "options": [
+      "Captain Gantu",
+      "Denahi",
+      "Dawn Bellwether",
+      "Lana Thomas"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-225",
+    "prompt": "Who is the primary antagonist or villain in 'Home on the Range' (2004)?",
+    "options": [
+      "Man",
+      "Alameda Slim",
+      "Denahi",
+      "Commander Rourke"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-226",
+    "prompt": "Who is the primary antagonist or villain in 'Chicken Little' (2005)?",
+    "options": [
+      "Mr. Dawes Sr.",
+      "Stinky Pete",
+      "Mother Gothel",
+      "Foxy Loxy"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-227",
+    "prompt": "Who is the primary antagonist or villain in 'Meet the Robinsons' (2007)?",
+    "options": [
+      "Dr. Terminus",
+      "Ernesto de la Cruz",
+      "Prince Hans",
+      "Bowler Hat Guy"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-228",
+    "prompt": "Who is the primary antagonist or villain in 'Bolt' (2008)?",
+    "options": [
+      "Amos Slade",
+      "Dr. Calico",
+      "Abuela Alma",
+      "Dr. Terminus"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-229",
+    "prompt": "Who is the primary antagonist or villain in 'The Princess and the Frog' (2009)?",
+    "options": [
+      "Syndrome",
+      "Dr. Facilier",
+      "Captain Gantu",
+      "Foxy Loxy"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-230",
+    "prompt": "Who is the primary antagonist or villain in 'Tangled' (2010)?",
+    "options": [
+      "Scar",
+      "Mother Gothel",
+      "Abuela Alma",
+      "Tess Tyler"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-231",
+    "prompt": "Who is the primary antagonist or villain in 'Wreck-It Ralph' (2012)?",
+    "options": [
+      "Abuela Alma",
+      "Shan Yu",
+      "Edgar",
+      "King Candy"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-232",
+    "prompt": "Who is the primary antagonist or villain in 'Frozen' (2013)?",
+    "options": [
+      "Tess Tyler",
+      "Lady Tremaine",
+      "AUTO",
+      "Prince Hans"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-233",
+    "prompt": "Who is the primary antagonist or villain in 'Big Hero 6' (2014)?",
+    "options": [
+      "Yokai",
+      "Hades",
+      "Shere Khan",
+      "Namaari"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-234",
+    "prompt": "Who is the primary antagonist or villain in 'Zootopia' (2016)?",
+    "options": [
+      "King Candy",
+      "Dawn Bellwether",
+      "The Horned King",
+      "Syndrome"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-235",
+    "prompt": "Who is the primary antagonist or villain in 'Moana' (2016)?",
+    "options": [
+      "Te Kā",
+      "Captain Gantu",
+      "Clayton",
+      "Man"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-236",
+    "prompt": "Who is the primary antagonist or villain in 'Raya and the Last Dragon' (2021)?",
+    "options": [
+      "Dawn Bellwether",
+      "Principal Mazur",
+      "Governor Ratcliffe",
+      "Namaari"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-237",
+    "prompt": "Who is the primary antagonist or villain in 'Encanto' (2021)?",
+    "options": [
+      "Mother Gothel",
+      "Abuela Alma",
+      "Aunt Sarah",
+      "Foxy Loxy"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-238",
+    "prompt": "Who is the primary antagonist or villain in 'Wish' (2023)?",
+    "options": [
+      "King Magnifico",
+      "Shan Yu",
+      "Dr. Terminus",
+      "Judge Doom"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-239",
+    "prompt": "Who is the primary antagonist or villain in 'A Bug's Life' (1998)?",
+    "options": [
+      "Dr. Calico",
+      "Sharpay Evans",
+      "Hopper",
+      "Foxy Loxy"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-240",
+    "prompt": "Who is the primary antagonist or villain in 'Toy Story 2' (1999)?",
+    "options": [
+      "Queen of Hearts",
+      "Ming Lee",
+      "Stinky Pete",
+      "Mor'du"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-241",
+    "prompt": "Who is the primary antagonist or villain in 'Monsters, Inc.' (2001)?",
+    "options": [
+      "Terry",
+      "Randall Boggs",
+      "Skinner",
+      "Aunt Sarah"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-242",
+    "prompt": "Who is the primary antagonist or villain in 'Finding Nemo' (2003)?",
+    "options": [
+      "Dr. Facilier",
+      "Darla",
+      "Ming Lee",
+      "Syndrome"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-243",
+    "prompt": "Who is the primary antagonist or villain in 'The Incredibles' (2004)?",
+    "options": [
+      "Syndrome",
+      "MCP",
+      "Stromboli",
+      "Tess Tyler"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-244",
+    "prompt": "Who is the primary antagonist or villain in 'Cars' (2006)?",
+    "options": [
+      "Shere Khan",
+      "Cruella de Vil",
+      "Chick Hicks",
+      "Mother Gothel"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-245",
+    "prompt": "Who is the primary antagonist or villain in 'Ratatouille' (2007)?",
+    "options": [
+      "Gaston",
+      "Skinner",
+      "Lana Thomas",
+      "King Candy"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-246",
+    "prompt": "Who is the primary antagonist or villain in 'WALL-E' (2008)?",
+    "options": [
+      "Professor Ratigan",
+      "AUTO",
+      "Prince John",
+      "MCP"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-247",
+    "prompt": "Who is the primary antagonist or villain in 'Up' (2009)?",
+    "options": [
+      "Skinner",
+      "Hades",
+      "Charles Muntz",
+      "Sharpay Evans"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-248",
+    "prompt": "Who is the primary antagonist or villain in 'Brave' (2012)?",
+    "options": [
+      "Stinky Pete",
+      "Te Kā",
+      "Mor'du",
+      "Ursula"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-249",
+    "prompt": "Who is the primary antagonist or villain in 'The Good Dinosaur' (2015)?",
+    "options": [
+      "Meredith Blake",
+      "Thunderclap",
+      "Terry",
+      "Yzma"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-250",
+    "prompt": "Who is the primary antagonist or villain in 'Coco' (2017)?",
+    "options": [
+      "Ernesto de la Cruz",
+      "Captain Gantu",
+      "Thunderclap",
+      "Meredith Blake"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-251",
+    "prompt": "Who is the primary antagonist or villain in 'Soul' (2020)?",
+    "options": [
+      "Randall Boggs",
+      "Terry",
+      "Stromboli",
+      "Hopper"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-252",
+    "prompt": "Who is the primary antagonist or villain in 'Luca' (2021)?",
+    "options": [
+      "Stinky Pete",
+      "AUTO",
+      "Amos Slade",
+      "Ercole Visconti"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-253",
+    "prompt": "Who is the primary antagonist or villain in 'Turning Red' (2022)?",
+    "options": [
+      "King Candy",
+      "Shere Khan",
+      "Dr. Calico",
+      "Ming Lee"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-254",
+    "prompt": "Who is the primary antagonist or villain in 'Mary Poppins' (1964)?",
+    "options": [
+      "Sharpay Evans",
+      "Darla",
+      "Dawn Bellwether",
+      "Mr. Dawes Sr."
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-255",
+    "prompt": "Who is the primary antagonist or villain in 'Pirates of the Caribbean: The Curse of the Black Pearl' (2003)?",
+    "options": [
+      "Man",
+      "Hector Barbossa",
+      "Tess Tyler",
+      "Sykes"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-256",
+    "prompt": "Who is the primary antagonist or villain in 'Enchanted' (2007)?",
+    "options": [
+      "Abuela Alma",
+      "Yokai",
+      "Ringmaster",
+      "Queen Narissa"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-257",
+    "prompt": "Who is the primary antagonist or villain in 'The Nightmare Before Christmas' (1993)?",
+    "options": [
+      "Skinner",
+      "AUTO",
+      "Oogie Boogie",
+      "Ursula"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-258",
+    "prompt": "Who is the primary antagonist or villain in 'A Goofy Movie' (1995)?",
+    "options": [
+      "Amos Slade",
+      "Sharpay Evans",
+      "Principal Mazur",
+      "Madam Mim"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-259",
+    "prompt": "Who is the primary antagonist or villain in 'Who Framed Roger Rabbit' (1988)?",
+    "options": [
+      "Queen Narissa",
+      "Dr. Facilier",
+      "Judge Doom",
+      "Oogie Boogie"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-260",
+    "prompt": "Who is the primary antagonist or villain in 'National Treasure' (2004)?",
+    "options": [
+      "Randall Boggs",
+      "Ian Howe",
+      "King Candy",
+      "Gaston"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-261",
+    "prompt": "Who is the primary antagonist or villain in 'Hocus Pocus' (1993)?",
+    "options": [
+      "Tess Tyler",
+      "Cruella de Vil",
+      "Madame Medusa",
+      "Winifred Sanderson"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-262",
+    "prompt": "Who is the primary antagonist or villain in 'The Parent Trap' (1998)?",
+    "options": [
+      "Meredith Blake",
+      "Professor Ratigan",
+      "Judge Doom",
+      "Shere Khan"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-263",
+    "prompt": "Who is the primary antagonist or villain in 'The Princess Diaries' (2001)?",
+    "options": [
+      "Ringmaster",
+      "Lana Thomas",
+      "Foxy Loxy",
+      "Mother Gothel"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-264",
+    "prompt": "Who is the primary antagonist or villain in 'TRON' (1982)?",
+    "options": [
+      "Denahi",
+      "Charles Muntz",
+      "MCP",
+      "Mother Gothel"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-265",
+    "prompt": "Who is the primary antagonist or villain in 'Pete's Dragon' (1977)?",
+    "options": [
+      "The Horned King",
+      "Foxy Loxy",
+      "Amos Slade",
+      "Dr. Terminus"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-266",
+    "prompt": "Who is the primary antagonist or villain in 'High School Musical' (2006)?",
+    "options": [
+      "Denahi",
+      "Dr. Calico",
+      "Sharpay Evans",
+      "Percival C. McLeach"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-267",
+    "prompt": "Who is the primary antagonist or villain in 'Camp Rock' (2008)?",
+    "options": [
+      "Ernesto de la Cruz",
+      "Judge Doom",
+      "Scar",
+      "Tess Tyler"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-268",
+    "prompt": "Who is the primary antagonist or villain in 'Descendants' (2015)?",
+    "options": [
+      "Sykes",
+      "Scar",
+      "Maleficent",
+      "King Candy"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-269",
+    "prompt": "Which song is famously featured in 'Pinocchio' (1940)?",
+    "options": [
+      "The World's Greatest Criminal Mind",
+      "I Put a Spell on You",
+      "When You Wish Upon a Star",
+      "He's a Pirate"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-270",
+    "prompt": "Which song is famously featured in 'Fantasia' (1940)?",
+    "options": [
+      "Baby Mine",
+      "When She Loved Me",
+      "The Sorcerer's Apprentice",
+      "Breaking Free"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-271",
+    "prompt": "Which song is famously featured in 'Dumbo' (1941)?",
+    "options": [
+      "L-O-V-E",
+      "When Can I See You Again?",
+      "Higitus Figitus",
+      "Baby Mine"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-272",
+    "prompt": "Which song is famously featured in 'Bambi' (1942)?",
+    "options": [
+      "Why Don't You Do Right?",
+      "Little Wonders",
+      "Love Is a Song",
+      "Remember Me"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-273",
+    "prompt": "Which song is famously featured in 'Cinderella' (1950)?",
+    "options": [
+      "This Is Me",
+      "Life Is a Highway",
+      "A Dream Is a Wish Your Heart Makes",
+      "Little Wonders"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-274",
+    "prompt": "Which song is famously featured in 'Alice in Wonderland' (1951)?",
+    "options": [
+      "The Unbirthday Song",
+      "On My Way",
+      "He's a Pirate",
+      "Remember Me"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-275",
+    "prompt": "Which song is famously featured in 'Peter Pan' (1953)?",
+    "options": [
+      "You Can Fly!",
+      "Ev'rybody Wants to Be a Cat",
+      "I Can See Clearly Now",
+      "Go the Distance"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-276",
+    "prompt": "Which song is famously featured in 'Lady and the Tramp' (1955)?",
+    "options": [
+      "Bella Notte",
+      "When You Wish Upon a Star",
+      "You'll Be in My Heart",
+      "Rotten to the Core"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-277",
+    "prompt": "Which song is famously featured in 'One Hundred and One Dalmatians' (1961)?",
+    "options": [
+      "Be Our Guest",
+      "Cruella de Vil",
+      "How Far I'll Go",
+      "Why Don't You Do Right?"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-278",
+    "prompt": "Which song is famously featured in 'The Sword in the Stone' (1963)?",
+    "options": [
+      "Higitus Figitus",
+      "Baby Mine",
+      "Rotten to the Core",
+      "On My Way"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-279",
+    "prompt": "Which song is famously featured in 'The Jungle Book' (1967)?",
+    "options": [
+      "We Don't Talk About Bruno",
+      "Steal the Show",
+      "You Can Fly!",
+      "The Bare Necessities"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-280",
+    "prompt": "Which song is famously featured in 'The Aristocats' (1970)?",
+    "options": [
+      "Ev'rybody Wants to Be a Cat",
+      "The World's Greatest Criminal Mind",
+      "You Can Fly!",
+      "When She Loved Me"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-281",
+    "prompt": "Which song is famously featured in 'Robin Hood' (1973)?",
+    "options": [
+      "Circle of Life",
+      "Le Festin",
+      "Oo-De-Lally",
+      "I See the Light"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-282",
+    "prompt": "Which song is famously featured in 'The Rescuers' (1977)?",
+    "options": [
+      "When She Loved Me",
+      "That's How You Know",
+      "Where the Dream Takes You",
+      "Someone's Waiting for You"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-283",
+    "prompt": "Which song is famously featured in 'The Fox and the Hound' (1981)?",
+    "options": [
+      "This Wish",
+      "One Little Slip",
+      "The Time of Your Life",
+      "Best of Friends"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-284",
+    "prompt": "Which song is famously featured in 'The Great Mouse Detective' (1986)?",
+    "options": [
+      "When She Loved Me",
+      "The Unbirthday Song",
+      "The World's Greatest Criminal Mind",
+      "I Put a Spell on You"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-285",
+    "prompt": "Which song is famously featured in 'Oliver & Company' (1988)?",
+    "options": [
+      "I'm Still Here",
+      "One Little Slip",
+      "You Can Fly!",
+      "Why Should I Worry?"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-286",
+    "prompt": "Which song is famously featured in 'The Little Mermaid' (1989)?",
+    "options": [
+      "Beyond the Sea",
+      "Rotten to the Core",
+      "You Can Fly!",
+      "Part of Your World"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-287",
+    "prompt": "Which song is famously featured in 'Beauty and the Beast' (1991)?",
+    "options": [
+      "A Whole New World",
+      "That's How You Know",
+      "I'm Still Here",
+      "Be Our Guest"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-288",
+    "prompt": "Which song is famously featured in 'Aladdin' (1992)?",
+    "options": [
+      "A Whole New World",
+      "Beyond the Sea",
+      "Touch the Sky",
+      "You'll Be in My Heart"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-289",
+    "prompt": "Which song is famously featured in 'The Lion King' (1994)?",
+    "options": [
+      "Circle of Life",
+      "One Little Slip",
+      "On My Way",
+      "Married Life"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-290",
+    "prompt": "Which song is famously featured in 'Pocahontas' (1995)?",
+    "options": [
+      "Candle on the Water",
+      "Let It Go",
+      "Colors of the Wind",
+      "Le Festin"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-291",
+    "prompt": "Which song is famously featured in 'The Hunchback of Notre Dame' (1996)?",
+    "options": [
+      "Cruella de Vil",
+      "Why Don't You Do Right?",
+      "Portobello Road",
+      "Out There"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-292",
+    "prompt": "Which song is famously featured in 'Hercules' (1997)?",
+    "options": [
+      "Life Is a Highway",
+      "Miracles Happen",
+      "Go the Distance",
+      "A Whole New World"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-293",
+    "prompt": "Which song is famously featured in 'Mulan' (1998)?",
+    "options": [
+      "Higitus Figitus",
+      "I 2 I",
+      "Immortals",
+      "Reflection"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-294",
+    "prompt": "Which song is famously featured in 'Tarzan' (1999)?",
+    "options": [
+      "Ev'rybody Wants to Be a Cat",
+      "A Whole New World",
+      "You'll Be in My Heart",
+      "Hawaiian Roller Coaster Ride"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-295",
+    "prompt": "Which song is famously featured in 'The Emperor's New Groove' (2000)?",
+    "options": [
+      "I Can See Clearly Now",
+      "A Whole New World",
+      "Candle on the Water",
+      "Perfect World"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-296",
+    "prompt": "Which song is famously featured in 'Atlantis: The Lost Empire' (2001)?",
+    "options": [
+      "Where the Dream Takes You",
+      "Higitus Figitus",
+      "I Can See Clearly Now",
+      "He's a Pirate"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-297",
+    "prompt": "Which song is famously featured in 'Lilo & Stitch' (2002)?",
+    "options": [
+      "Baby Mine",
+      "We Don't Talk About Bruno",
+      "Hawaiian Roller Coaster Ride",
+      "Unforgettable"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-298",
+    "prompt": "Which song is famously featured in 'Treasure Planet' (2002)?",
+    "options": [
+      "I'm Still Here",
+      "Try Everything",
+      "Rotten to the Core",
+      "Higitus Figitus"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-299",
+    "prompt": "Which song is famously featured in 'Brother Bear' (2003)?",
+    "options": [
+      "On My Way",
+      "One Little Slip",
+      "Remember Me",
+      "Part of Your World"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-300",
+    "prompt": "Which song is famously featured in 'Home on the Range' (2004)?",
+    "options": [
+      "Little Patch of Heaven",
+      "Out There",
+      "Supercalifragilisticexpialidocious",
+      "Where the Dream Takes You"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-301",
+    "prompt": "Which song is famously featured in 'Chicken Little' (2005)?",
+    "options": [
+      "One Little Slip",
+      "The Bare Necessities",
+      "I 2 I",
+      "Married Life"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-302",
+    "prompt": "Which song is famously featured in 'Meet the Robinsons' (2007)?",
+    "options": [
+      "We Don't Talk About Bruno",
+      "Touch the Sky",
+      "Circle of Life",
+      "Little Wonders"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-303",
+    "prompt": "Which song is famously featured in 'Bolt' (2008)?",
+    "options": [
+      "I Thought I Lost You",
+      "Oo-De-Lally",
+      "Married Life",
+      "I See the Light"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-304",
+    "prompt": "Which song is famously featured in 'The Princess and the Frog' (2009)?",
+    "options": [
+      "L-O-V-E",
+      "Almost There",
+      "This Is Halloween",
+      "The Unbirthday Song"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-305",
+    "prompt": "Which song is famously featured in 'Tangled' (2010)?",
+    "options": [
+      "You Can Fly!",
+      "Rotten to the Core",
+      "I See the Light",
+      "A Dream Is a Wish Your Heart Makes"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-306",
+    "prompt": "Which song is famously featured in 'Wreck-It Ralph' (2012)?",
+    "options": [
+      "When Can I See You Again?",
+      "I Put a Spell on You",
+      "Colors of the Wind",
+      "That's How You Know"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-307",
+    "prompt": "Which song is famously featured in 'Frozen' (2013)?",
+    "options": [
+      "Let It Go",
+      "Little Wonders",
+      "Someone's Waiting for You",
+      "Little Patch of Heaven"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-308",
+    "prompt": "Which song is famously featured in 'Big Hero 6' (2014)?",
+    "options": [
+      "Little Wonders",
+      "Immortals",
+      "L-O-V-E",
+      "The Bare Necessities"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-309",
+    "prompt": "Which song is famously featured in 'Zootopia' (2016)?",
+    "options": [
+      "Rotten to the Core",
+      "You Can Fly!",
+      "Steal the Show",
+      "Try Everything"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-310",
+    "prompt": "Which song is famously featured in 'Moana' (2016)?",
+    "options": [
+      "How Far I'll Go",
+      "Colors of the Wind",
+      "Best of Friends",
+      "The World's Greatest Criminal Mind"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-311",
+    "prompt": "Which song is famously featured in 'Raya and the Last Dragon' (2021)?",
+    "options": [
+      "Nobody Like U",
+      "I'm Still Here",
+      "Lead the Way",
+      "I Can See Clearly Now"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-312",
+    "prompt": "Which song is famously featured in 'Encanto' (2021)?",
+    "options": [
+      "Married Life",
+      "We Don't Talk About Bruno",
+      "Be Our Guest",
+      "On My Way"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-313",
+    "prompt": "Which song is famously featured in 'Wish' (2023)?",
+    "options": [
+      "A Dream Is a Wish Your Heart Makes",
+      "This Wish",
+      "Put On Your Sunday Clothes",
+      "Unforgettable"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-314",
+    "prompt": "Which song is famously featured in 'A Bug's Life' (1998)?",
+    "options": [
+      "That's How You Know",
+      "The Time of Your Life",
+      "You Can Fly!",
+      "Let It Go"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-315",
+    "prompt": "Which song is famously featured in 'Toy Story 2' (1999)?",
+    "options": [
+      "He's a Pirate",
+      "Unforgettable",
+      "When She Loved Me",
+      "This Is Me"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-316",
+    "prompt": "Which song is famously featured in 'Monsters, Inc.' (2001)?",
+    "options": [
+      "Oo-De-Lally",
+      "Married Life",
+      "If I Didn't Have You",
+      "The Unbirthday Song"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-317",
+    "prompt": "Which song is famously featured in 'Finding Nemo' (2003)?",
+    "options": [
+      "I Thought I Lost You",
+      "Life Is a Highway",
+      "Beyond the Sea",
+      "This Is Halloween"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-318",
+    "prompt": "Which song is famously featured in 'The Incredibles' (2004)?",
+    "options": [
+      "The Incredits",
+      "Out There",
+      "Portobello Road",
+      "When She Loved Me"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-319",
+    "prompt": "Which song is famously featured in 'Cars' (2006)?",
+    "options": [
+      "Little Patch of Heaven",
+      "Let It Go",
+      "Be Our Guest",
+      "Life Is a Highway"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-320",
+    "prompt": "Which song is famously featured in 'Ratatouille' (2007)?",
+    "options": [
+      "Le Festin",
+      "Rotten to the Core",
+      "Higitus Figitus",
+      "Cruella de Vil"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-321",
+    "prompt": "Which song is famously featured in 'WALL-E' (2008)?",
+    "options": [
+      "Put On Your Sunday Clothes",
+      "I'm Still Here",
+      "Supercalifragilisticexpialidocious",
+      "I Can See Clearly Now"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-322",
+    "prompt": "Which song is famously featured in 'Up' (2009)?",
+    "options": [
+      "Married Life",
+      "The Incredits",
+      "A Whole New World",
+      "One Little Slip"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-323",
+    "prompt": "Which song is famously featured in 'Brave' (2012)?",
+    "options": [
+      "Life Is a Highway",
+      "Cruella de Vil",
+      "Touch the Sky",
+      "Where the Dream Takes You"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-324",
+    "prompt": "Which song is famously featured in 'Finding Dory' (2016)?",
+    "options": [
+      "He's a Pirate",
+      "This Is Me",
+      "Out There",
+      "Unforgettable"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-325",
+    "prompt": "Which song is famously featured in 'Coco' (2017)?",
+    "options": [
+      "Life Is a Highway",
+      "Be Our Guest",
+      "Circle of Life",
+      "Remember Me"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-326",
+    "prompt": "Which song is famously featured in 'Soul' (2020)?",
+    "options": [
+      "Almost There",
+      "Parting Ways",
+      "Life Is a Highway",
+      "Cruella de Vil"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-327",
+    "prompt": "Which song is famously featured in 'Turning Red' (2022)?",
+    "options": [
+      "The Unbirthday Song",
+      "I'm Still Here",
+      "Nobody Like U",
+      "Best of Friends"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-328",
+    "prompt": "Which song is famously featured in 'Elemental' (2023)?",
+    "options": [
+      "Nobody Like U",
+      "L-O-V-E",
+      "Steal the Show",
+      "Love Is a Song"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-329",
+    "prompt": "Which song is famously featured in 'Mary Poppins' (1964)?",
+    "options": [
+      "Supercalifragilisticexpialidocious",
+      "The Time of Your Life",
+      "Little Wonders",
+      "Take Me Away"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-330",
+    "prompt": "Which song is famously featured in 'Pirates of the Caribbean: The Curse of the Black Pearl' (2003)?",
+    "options": [
+      "He's a Pirate",
+      "Lead the Way",
+      "The Incredits",
+      "Bella Notte"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-331",
+    "prompt": "Which song is famously featured in 'Enchanted' (2007)?",
+    "options": [
+      "Remember Me",
+      "Put On Your Sunday Clothes",
+      "That's How You Know",
+      "Steal the Show"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-332",
+    "prompt": "Which song is famously featured in 'The Nightmare Before Christmas' (1993)?",
+    "options": [
+      "We Don't Talk About Bruno",
+      "This Is Halloween",
+      "The Time of Your Life",
+      "Hawaiian Roller Coaster Ride"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-333",
+    "prompt": "Which song is famously featured in 'A Goofy Movie' (1995)?",
+    "options": [
+      "Beyond the Sea",
+      "The Incredits",
+      "I 2 I",
+      "Why Should I Worry?"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-334",
+    "prompt": "Which song is famously featured in 'Who Framed Roger Rabbit' (1988)?",
+    "options": [
+      "Why Don't You Do Right?",
+      "Out There",
+      "Oo-De-Lally",
+      "The Sorcerer's Apprentice"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-335",
+    "prompt": "Which song is famously featured in 'Remember the Titans' (2000)?",
+    "options": [
+      "Best of Friends",
+      "You Can Fly!",
+      "Steal the Show",
+      "Ain't No Mountain High Enough"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-336",
+    "prompt": "Which song is famously featured in 'Hocus Pocus' (1993)?",
+    "options": [
+      "Take Me Away",
+      "Remember Me",
+      "I Put a Spell on You",
+      "One Little Slip"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-337",
+    "prompt": "Which song is famously featured in 'Cool Runnings' (1993)?",
+    "options": [
+      "The Sorcerer's Apprentice",
+      "Rotten to the Core",
+      "I Can See Clearly Now",
+      "Life Is a Highway"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-338",
+    "prompt": "Which song is famously featured in 'The Parent Trap' (1998)?",
+    "options": [
+      "L-O-V-E",
+      "Where the Dream Takes You",
+      "Perfect World",
+      "Circle of Life"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-339",
+    "prompt": "Which song is famously featured in 'Freaky Friday' (2003)?",
+    "options": [
+      "Take Me Away",
+      "When Can I See You Again?",
+      "One Little Slip",
+      "Oo-De-Lally"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-340",
+    "prompt": "Which song is famously featured in 'The Princess Diaries' (2001)?",
+    "options": [
+      "Reflection",
+      "A Whole New World",
+      "Miracles Happen",
+      "Nobody Like U"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-341",
+    "prompt": "Which song is famously featured in 'Bedknobs and Broomsticks' (1971)?",
+    "options": [
+      "I See the Light",
+      "The Incredits",
+      "Nobody Like U",
+      "Portobello Road"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-342",
+    "prompt": "Which song is famously featured in 'Pete's Dragon' (1977)?",
+    "options": [
+      "The Incredits",
+      "Beyond the Sea",
+      "When Can I See You Again?",
+      "Candle on the Water"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-343",
+    "prompt": "Which song is famously featured in 'High School Musical' (2006)?",
+    "options": [
+      "Portobello Road",
+      "Breaking Free",
+      "Perfect World",
+      "Part of Your World"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-344",
+    "prompt": "Which song is famously featured in 'Camp Rock' (2008)?",
+    "options": [
+      "The Incredits",
+      "When She Loved Me",
+      "This Is Me",
+      "Le Festin"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-345",
+    "prompt": "Which song is famously featured in 'Descendants' (2015)?",
+    "options": [
+      "Ain't No Mountain High Enough",
+      "The World's Greatest Criminal Mind",
+      "Rotten to the Core",
+      "On My Way"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-346",
+    "prompt": "The song 'When You Wish Upon a Star' is featured in which Disney film?",
+    "options": [
+      "WALL-E",
+      "Elemental",
+      "Finding Nemo",
+      "Pinocchio"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-347",
+    "prompt": "The song 'The Sorcerer's Apprentice' is featured in which Disney film?",
+    "options": [
+      "Fantasia",
+      "Freaky Friday",
+      "Pete's Dragon",
+      "WALL-E"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-348",
+    "prompt": "The song 'Baby Mine' is featured in which Disney film?",
+    "options": [
+      "Freaky Friday",
+      "The Aristocats",
+      "Dumbo",
+      "Turning Red"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-349",
+    "prompt": "The song 'Love Is a Song' is featured in which Disney film?",
+    "options": [
+      "Remember the Titans",
+      "Bambi",
+      "Finding Nemo",
+      "Enchanted"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-350",
+    "prompt": "The song 'A Dream Is a Wish Your Heart Makes' is featured in which Disney film?",
+    "options": [
+      "Peter Pan",
+      "Finding Nemo",
+      "Cinderella",
+      "Camp Rock"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-351",
+    "prompt": "The song 'The Unbirthday Song' is featured in which Disney film?",
+    "options": [
+      "Home on the Range",
+      "The Nightmare Before Christmas",
+      "Encanto",
+      "Alice in Wonderland"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-352",
+    "prompt": "The song 'You Can Fly!' is featured in which Disney film?",
+    "options": [
+      "Luca",
+      "Mary Poppins",
+      "Peter Pan",
+      "Soul"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-353",
+    "prompt": "The song 'Bella Notte' is featured in which Disney film?",
+    "options": [
+      "Hocus Pocus",
+      "Big Hero 6",
+      "Peter Pan",
+      "Lady and the Tramp"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-354",
+    "prompt": "The song 'Cruella de Vil' is featured in which Disney film?",
+    "options": [
+      "Inside Out 2",
+      "Raya and the Last Dragon",
+      "One Hundred and One Dalmatians",
+      "Remember the Titans"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-355",
+    "prompt": "The song 'Higitus Figitus' is featured in which Disney film?",
+    "options": [
+      "The Sword in the Stone",
+      "Tarzan",
+      "Frozen",
+      "Aladdin"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-356",
+    "prompt": "The song 'The Bare Necessities' is featured in which Disney film?",
+    "options": [
+      "The Jungle Book",
+      "Descendants",
+      "Tarzan",
+      "Cinderella"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-357",
+    "prompt": "The song 'Ev'rybody Wants to Be a Cat' is featured in which Disney film?",
+    "options": [
+      "Raya and the Last Dragon",
+      "The Lion King",
+      "Robin Hood",
+      "The Aristocats"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-358",
+    "prompt": "The song 'Oo-De-Lally' is featured in which Disney film?",
+    "options": [
+      "Oliver & Company",
+      "Robin Hood",
+      "The Little Mermaid",
+      "Finding Dory"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-359",
+    "prompt": "The song 'Someone's Waiting for You' is featured in which Disney film?",
+    "options": [
+      "Aladdin",
+      "Mary Poppins",
+      "Cool Runnings",
+      "The Rescuers"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-360",
+    "prompt": "The song 'Best of Friends' is featured in which Disney film?",
+    "options": [
+      "Peter Pan",
+      "The Rescuers",
+      "Soul",
+      "The Fox and the Hound"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-361",
+    "prompt": "The song 'The World's Greatest Criminal Mind' is featured in which Disney film?",
+    "options": [
+      "The Jungle Book",
+      "The Parent Trap",
+      "The Great Mouse Detective",
+      "Bambi"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-362",
+    "prompt": "The song 'Why Should I Worry?' is featured in which Disney film?",
+    "options": [
+      "Lilo & Stitch",
+      "Luca",
+      "Oliver & Company",
+      "Bolt"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-363",
+    "prompt": "The song 'Part of Your World' is featured in which Disney film?",
+    "options": [
+      "Pete's Dragon",
+      "WALL-E",
+      "The Little Mermaid",
+      "National Treasure"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-364",
+    "prompt": "The song 'Be Our Guest' is featured in which Disney film?",
+    "options": [
+      "Beauty and the Beast",
+      "Treasure Planet",
+      "Cars",
+      "Freaky Friday"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-365",
+    "prompt": "The song 'A Whole New World' is featured in which Disney film?",
+    "options": [
+      "Freaky Friday",
+      "Aladdin",
+      "The Hunchback of Notre Dame",
+      "High School Musical"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-366",
+    "prompt": "The song 'Circle of Life' is featured in which Disney film?",
+    "options": [
+      "The Lion King",
+      "Freaky Friday",
+      "Hercules",
+      "Alice in Wonderland"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-367",
+    "prompt": "The song 'Colors of the Wind' is featured in which Disney film?",
+    "options": [
+      "Pocahontas",
+      "Enchanted",
+      "Monsters, Inc.",
+      "The Jungle Book"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-368",
+    "prompt": "The song 'Out There' is featured in which Disney film?",
+    "options": [
+      "Brave",
+      "Lady and the Tramp",
+      "The Hunchback of Notre Dame",
+      "The Fox and the Hound"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-369",
+    "prompt": "The song 'Go the Distance' is featured in which Disney film?",
+    "options": [
+      "Bambi",
+      "The Incredibles",
+      "Hercules",
+      "Toy Story 2"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-370",
+    "prompt": "The song 'Reflection' is featured in which Disney film?",
+    "options": [
+      "Mulan",
+      "Soul",
+      "Encanto",
+      "Ratatouille"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-371",
+    "prompt": "The song 'You'll Be in My Heart' is featured in which Disney film?",
+    "options": [
+      "Tarzan",
+      "Beauty and the Beast",
+      "Coco",
+      "The Parent Trap"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-372",
+    "prompt": "The song 'Perfect World' is featured in which Disney film?",
+    "options": [
+      "Home on the Range",
+      "The Emperor's New Groove",
+      "Raya and the Last Dragon",
+      "The Rescuers"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-373",
+    "prompt": "The song 'Where the Dream Takes You' is featured in which Disney film?",
+    "options": [
+      "The Black Cauldron",
+      "Turning Red",
+      "The Lion King",
+      "Atlantis: The Lost Empire"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-374",
+    "prompt": "The song 'Hawaiian Roller Coaster Ride' is featured in which Disney film?",
+    "options": [
+      "Raya and the Last Dragon",
+      "Lilo & Stitch",
+      "Cinderella",
+      "The Incredibles"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-375",
+    "prompt": "The song 'I'm Still Here' is featured in which Disney film?",
+    "options": [
+      "Treasure Planet",
+      "Pinocchio",
+      "The Good Dinosaur",
+      "Strange World"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-376",
+    "prompt": "The song 'On My Way' is featured in which Disney film?",
+    "options": [
+      "The Little Mermaid",
+      "A Bug's Life",
+      "Pirates of the Caribbean: The Curse of the Black Pearl",
+      "Brother Bear"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-377",
+    "prompt": "The song 'Little Patch of Heaven' is featured in which Disney film?",
+    "options": [
+      "The Little Mermaid",
+      "Hercules",
+      "Home on the Range",
+      "Meet the Robinsons"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-378",
+    "prompt": "The song 'One Little Slip' is featured in which Disney film?",
+    "options": [
+      "The Santa Clause",
+      "Hercules",
+      "Big Hero 6",
+      "Chicken Little"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-379",
+    "prompt": "The song 'Little Wonders' is featured in which Disney film?",
+    "options": [
+      "Meet the Robinsons",
+      "The Incredibles",
+      "Chicken Little",
+      "Atlantis: The Lost Empire"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-380",
+    "prompt": "The song 'I Thought I Lost You' is featured in which Disney film?",
+    "options": [
+      "Bolt",
+      "Treasure Planet",
+      "Inside Out",
+      "Pinocchio"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-381",
+    "prompt": "The song 'Almost There' is featured in which Disney film?",
+    "options": [
+      "National Treasure",
+      "The Princess and the Frog",
+      "Zootopia",
+      "Finding Dory"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-382",
+    "prompt": "The song 'I See the Light' is featured in which Disney film?",
+    "options": [
+      "Home on the Range",
+      "Tangled",
+      "Who Framed Roger Rabbit",
+      "Wish"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-383",
+    "prompt": "The song 'When Can I See You Again?' is featured in which Disney film?",
+    "options": [
+      "The Jungle Book",
+      "Wreck-It Ralph",
+      "Cars",
+      "The Rescuers Down Under"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-384",
+    "prompt": "The song 'Let It Go' is featured in which Disney film?",
+    "options": [
+      "Moana",
+      "Up",
+      "Monsters, Inc.",
+      "Frozen"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-385",
+    "prompt": "The song 'Immortals' is featured in which Disney film?",
+    "options": [
+      "Big Hero 6",
+      "Robin Hood",
+      "Tarzan",
+      "Zootopia"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-386",
+    "prompt": "The song 'Try Everything' is featured in which Disney film?",
+    "options": [
+      "Zootopia",
+      "Coco",
+      "Strange World",
+      "Up"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-387",
+    "prompt": "The song 'How Far I'll Go' is featured in which Disney film?",
+    "options": [
+      "The Rescuers",
+      "One Hundred and One Dalmatians",
+      "Moana",
+      "Peter Pan"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-388",
+    "prompt": "The song 'Lead the Way' is featured in which Disney film?",
+    "options": [
+      "Raya and the Last Dragon",
+      "The Sword in the Stone",
+      "Honey, I Shrunk the Kids",
+      "Hercules"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-389",
+    "prompt": "The song 'We Don't Talk About Bruno' is featured in which Disney film?",
+    "options": [
+      "The Rescuers Down Under",
+      "Encanto",
+      "One Hundred and One Dalmatians",
+      "The Santa Clause"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-390",
+    "prompt": "The song 'This Wish' is featured in which Disney film?",
+    "options": [
+      "Wish",
+      "Toy Story 2",
+      "Bambi",
+      "Coco"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-391",
+    "prompt": "The song 'The Time of Your Life' is featured in which Disney film?",
+    "options": [
+      "The Emperor's New Groove",
+      "A Bug's Life",
+      "The Sword in the Stone",
+      "Lilo & Stitch"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-392",
+    "prompt": "The song 'When She Loved Me' is featured in which Disney film?",
+    "options": [
+      "Toy Story 2",
+      "Strange World",
+      "Mulan",
+      "Turning Red"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-393",
+    "prompt": "The song 'If I Didn't Have You' is featured in which Disney film?",
+    "options": [
+      "Luca",
+      "The Parent Trap",
+      "The Lion King",
+      "Monsters, Inc."
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-394",
+    "prompt": "The song 'Beyond the Sea' is featured in which Disney film?",
+    "options": [
+      "The Good Dinosaur",
+      "High School Musical",
+      "Tarzan",
+      "Finding Nemo"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-395",
+    "prompt": "The song 'The Incredits' is featured in which Disney film?",
+    "options": [
+      "Who Framed Roger Rabbit",
+      "The Princess and the Frog",
+      "Aladdin",
+      "The Incredibles"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-396",
+    "prompt": "The song 'Life Is a Highway' is featured in which Disney film?",
+    "options": [
+      "The Nightmare Before Christmas",
+      "Alice in Wonderland",
+      "Cars",
+      "National Treasure"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-397",
+    "prompt": "The song 'Le Festin' is featured in which Disney film?",
+    "options": [
+      "Ratatouille",
+      "Finding Nemo",
+      "The Black Cauldron",
+      "Moana"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-398",
+    "prompt": "The song 'Put On Your Sunday Clothes' is featured in which Disney film?",
+    "options": [
+      "Wish",
+      "WALL-E",
+      "Enchanted",
+      "Elemental"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-399",
+    "prompt": "The song 'Married Life' is featured in which Disney film?",
+    "options": [
+      "Up",
+      "The Princess Diaries",
+      "Raya and the Last Dragon",
+      "The Little Mermaid"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-400",
+    "prompt": "The song 'Touch the Sky' is featured in which Disney film?",
+    "options": [
+      "The Jungle Book",
+      "Brave",
+      "Pinocchio",
+      "Aladdin"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-401",
+    "prompt": "The song 'Unforgettable' is featured in which Disney film?",
+    "options": [
+      "Remember the Titans",
+      "Finding Dory",
+      "Pocahontas",
+      "Brave"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-402",
+    "prompt": "The song 'Remember Me' is featured in which Disney film?",
+    "options": [
+      "A Bug's Life",
+      "Atlantis: The Lost Empire",
+      "Lilo & Stitch",
+      "Coco"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-403",
+    "prompt": "The song 'Parting Ways' is featured in which Disney film?",
+    "options": [
+      "Beauty and the Beast",
+      "Soul",
+      "The Black Cauldron",
+      "Inside Out 2"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-404",
+    "prompt": "The song 'Nobody Like U' is featured in which Disney film?",
+    "options": [
+      "Lilo & Stitch",
+      "A Goofy Movie",
+      "Turning Red",
+      "Remember the Titans"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-405",
+    "prompt": "The song 'Steal the Show' is featured in which Disney film?",
+    "options": [
+      "The Incredibles",
+      "Freaky Friday",
+      "Elemental",
+      "One Hundred and One Dalmatians"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-406",
+    "prompt": "The song 'Supercalifragilisticexpialidocious' is featured in which Disney film?",
+    "options": [
+      "Mary Poppins",
+      "Up",
+      "Soul",
+      "Inside Out 2"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-407",
+    "prompt": "The song 'He's a Pirate' is featured in which Disney film?",
+    "options": [
+      "The Little Mermaid",
+      "The Emperor's New Groove",
+      "Pirates of the Caribbean: The Curse of the Black Pearl",
+      "Camp Rock"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-408",
+    "prompt": "The song 'That's How You Know' is featured in which Disney film?",
+    "options": [
+      "Enchanted",
+      "A Goofy Movie",
+      "The Rescuers",
+      "The Fox and the Hound"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-409",
+    "prompt": "The song 'This Is Halloween' is featured in which Disney film?",
+    "options": [
+      "Peter Pan",
+      "Hercules",
+      "The Nightmare Before Christmas",
+      "A Goofy Movie"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-410",
+    "prompt": "The song 'I 2 I' is featured in which Disney film?",
+    "options": [
+      "TRON",
+      "The Jungle Book",
+      "A Goofy Movie",
+      "Frozen"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-411",
+    "prompt": "The song 'Why Don't You Do Right?' is featured in which Disney film?",
+    "options": [
+      "Chicken Little",
+      "Who Framed Roger Rabbit",
+      "Alice in Wonderland",
+      "Strange World"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-412",
+    "prompt": "The song 'Ain't No Mountain High Enough' is featured in which Disney film?",
+    "options": [
+      "Alice in Wonderland",
+      "Mulan",
+      "Remember the Titans",
+      "Wreck-It Ralph"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-413",
+    "prompt": "The song 'I Put a Spell on You' is featured in which Disney film?",
+    "options": [
+      "Pirates of the Caribbean: The Curse of the Black Pearl",
+      "Mary Poppins",
+      "The Parent Trap",
+      "Hocus Pocus"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-414",
+    "prompt": "The song 'I Can See Clearly Now' is featured in which Disney film?",
+    "options": [
+      "Cars",
+      "Toy Story 2",
+      "Bolt",
+      "Cool Runnings"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-415",
+    "prompt": "The song 'L-O-V-E' is featured in which Disney film?",
+    "options": [
+      "The Parent Trap",
+      "The Jungle Book",
+      "The Santa Clause",
+      "Zootopia"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-416",
+    "prompt": "The song 'Take Me Away' is featured in which Disney film?",
+    "options": [
+      "Lilo & Stitch",
+      "Aladdin",
+      "Freaky Friday",
+      "Alice in Wonderland"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-417",
+    "prompt": "The song 'Miracles Happen' is featured in which Disney film?",
+    "options": [
+      "The Princess Diaries",
+      "Big Hero 6",
+      "Bambi",
+      "Moana"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-418",
+    "prompt": "The song 'Portobello Road' is featured in which Disney film?",
+    "options": [
+      "Bedknobs and Broomsticks",
+      "Cars",
+      "Toy Story 2",
+      "The Good Dinosaur"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-419",
+    "prompt": "The song 'Candle on the Water' is featured in which Disney film?",
+    "options": [
+      "Fantasia",
+      "Elemental",
+      "Pete's Dragon",
+      "National Treasure"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-420",
+    "prompt": "The song 'Breaking Free' is featured in which Disney film?",
+    "options": [
+      "The Hunchback of Notre Dame",
+      "High School Musical",
+      "Raya and the Last Dragon",
+      "Home on the Range"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-421",
+    "prompt": "The song 'This Is Me' is featured in which Disney film?",
+    "options": [
+      "Camp Rock",
+      "Cars",
+      "Raya and the Last Dragon",
+      "Atlantis: The Lost Empire"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-422",
+    "prompt": "The song 'Rotten to the Core' is featured in which Disney film?",
+    "options": [
+      "Finding Nemo",
+      "Descendants",
+      "Up",
+      "Turning Red"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-423",
+    "prompt": "Which character serves as a key sidekick or companion in 'Pinocchio' (1940)?",
+    "options": [
+      "Genie",
+      "Jiminy Cricket",
+      "Evie",
+      "Timothy Q. Mouse"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-424",
+    "prompt": "Which character serves as a key sidekick or companion in 'Fantasia' (1940)?",
+    "options": [
+      "Bill Yoast",
+      "Valentino",
+      "Miss Bianca",
+      "Yen Sid"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-425",
+    "prompt": "Which character serves as a key sidekick or companion in 'Dumbo' (1941)?",
+    "options": [
+      "Timothy Q. Mouse",
+      "Max Goof",
+      "Tramp",
+      "Stitch"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-426",
+    "prompt": "Which character serves as a key sidekick or companion in 'Bambi' (1942)?",
+    "options": [
+      "Thumper",
+      "22",
+      "Flynn Rider",
+      "Alberto Scorfano"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-427",
+    "prompt": "Which character serves as a key sidekick or companion in 'Cinderella' (1950)?",
+    "options": [
+      "Gus",
+      "Dot",
+      "Binx",
+      "Merlin"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-428",
+    "prompt": "Which character serves as a key sidekick or companion in 'Alice in Wonderland' (1951)?",
+    "options": [
+      "Alberto Scorfano",
+      "White Rabbit",
+      "Gabriella Montez",
+      "Copper"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-429",
+    "prompt": "Which character serves as a key sidekick or companion in 'Peter Pan' (1953)?",
+    "options": [
+      "Pip",
+      "Tinker Bell",
+      "Bert",
+      "Bill Yoast"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-430",
+    "prompt": "Which character serves as a key sidekick or companion in 'Lady and the Tramp' (1955)?",
+    "options": [
+      "Angus",
+      "Yen Sid",
+      "Louis",
+      "Tramp"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-431",
+    "prompt": "Which character serves as a key sidekick or companion in 'One Hundred and One Dalmatians' (1961)?",
+    "options": [
+      "Frozone",
+      "Wilbur Robinson",
+      "Perdita",
+      "Abby Mallard"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-432",
+    "prompt": "Which character serves as a key sidekick or companion in 'The Sword in the Stone' (1963)?",
+    "options": [
+      "Will Turner",
+      "Merlin",
+      "Sisu",
+      "Angus"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-433",
+    "prompt": "Which character serves as a key sidekick or companion in 'The Jungle Book' (1967)?",
+    "options": [
+      "Valentino",
+      "Mike Wazowski",
+      "Anxiety",
+      "Baloo"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-434",
+    "prompt": "Which character serves as a key sidekick or companion in 'The Aristocats' (1970)?",
+    "options": [
+      "Olaf",
+      "Esmeralda",
+      "Dodger",
+      "Thomas O'Malley"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-435",
+    "prompt": "Which character serves as a key sidekick or companion in 'Robin Hood' (1973)?",
+    "options": [
+      "Tinker Bell",
+      "Evie",
+      "Quark",
+      "Little John"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-436",
+    "prompt": "Which character serves as a key sidekick or companion in 'The Rescuers' (1977)?",
+    "options": [
+      "Miss Bianca",
+      "Lilly Moscovitz",
+      "Abby Mallard",
+      "Evie"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-437",
+    "prompt": "Which character serves as a key sidekick or companion in 'The Fox and the Hound' (1981)?",
+    "options": [
+      "Copper",
+      "Spot",
+      "Pacha",
+      "Gurgi"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-438",
+    "prompt": "Which character serves as a key sidekick or companion in 'The Black Cauldron' (1985)?",
+    "options": [
+      "Olaf",
+      "Gurgi",
+      "Abby Mallard",
+      "Timon"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-439",
+    "prompt": "Which character serves as a key sidekick or companion in 'The Great Mouse Detective' (1986)?",
+    "options": [
+      "Mittens",
+      "Morph",
+      "Koda",
+      "Dawson"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-440",
+    "prompt": "Which character serves as a key sidekick or companion in 'Oliver & Company' (1988)?",
+    "options": [
+      "Morph",
+      "Elliott",
+      "Dodger",
+      "Anxiety"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-441",
+    "prompt": "Which character serves as a key sidekick or companion in 'The Little Mermaid' (1989)?",
+    "options": [
+      "Zero",
+      "Flounder",
+      "Thomas O'Malley",
+      "Tron"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-442",
+    "prompt": "Which character serves as a key sidekick or companion in 'The Rescuers Down Under' (1990)?",
+    "options": [
+      "Pacha",
+      "Morph",
+      "Copper",
+      "Cody"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-443",
+    "prompt": "Which character serves as a key sidekick or companion in 'Beauty and the Beast' (1991)?",
+    "options": [
+      "Spot",
+      "Abby Mallard",
+      "Lumière",
+      "Alberto Scorfano"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-444",
+    "prompt": "Which character serves as a key sidekick or companion in 'Aladdin' (1992)?",
+    "options": [
+      "Antonio",
+      "Thomas O'Malley",
+      "Genie",
+      "Alberto Scorfano"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-445",
+    "prompt": "Which character serves as a key sidekick or companion in 'The Lion King' (1994)?",
+    "options": [
+      "Pegasus",
+      "Alberto Scorfano",
+      "Timon",
+      "Yen Sid"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-446",
+    "prompt": "Which character serves as a key sidekick or companion in 'Pocahontas' (1995)?",
+    "options": [
+      "Quark",
+      "Meeko",
+      "Roger Rabbit",
+      "Riley Poole"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-447",
+    "prompt": "Which character serves as a key sidekick or companion in 'The Hunchback of Notre Dame' (1996)?",
+    "options": [
+      "Frozone",
+      "Esmeralda",
+      "Cody",
+      "Elliott"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-448",
+    "prompt": "Which character serves as a key sidekick or companion in 'Hercules' (1997)?",
+    "options": [
+      "Evie",
+      "Maui",
+      "Miriam",
+      "Pegasus"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-449",
+    "prompt": "Which character serves as a key sidekick or companion in 'Mulan' (1998)?",
+    "options": [
+      "Tess Coleman",
+      "Valentino",
+      "Mushu",
+      "Morph"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-450",
+    "prompt": "Which character serves as a key sidekick or companion in 'Tarzan' (1999)?",
+    "options": [
+      "Bernard",
+      "Flynn Rider",
+      "Frozone",
+      "Terk"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-451",
+    "prompt": "Which character serves as a key sidekick or companion in 'The Emperor's New Groove' (2000)?",
+    "options": [
+      "EVE",
+      "Lilly Moscovitz",
+      "Esmeralda",
+      "Pacha"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-452",
+    "prompt": "Which character serves as a key sidekick or companion in 'Atlantis: The Lost Empire' (2001)?",
+    "options": [
+      "Zero",
+      "Kida",
+      "Dory",
+      "Mittens"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-453",
+    "prompt": "Which character serves as a key sidekick or companion in 'Lilo & Stitch' (2002)?",
+    "options": [
+      "Stitch",
+      "Morph",
+      "Binx",
+      "Olaf"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-454",
+    "prompt": "Which character serves as a key sidekick or companion in 'Treasure Planet' (2002)?",
+    "options": [
+      "Lilly Moscovitz",
+      "Hank",
+      "Cody",
+      "Morph"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-455",
+    "prompt": "Which character serves as a key sidekick or companion in 'Brother Bear' (2003)?",
+    "options": [
+      "Max Goof",
+      "Miss Bianca",
+      "Koda",
+      "Tron"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-456",
+    "prompt": "Which character serves as a key sidekick or companion in 'Home on the Range' (2004)?",
+    "options": [
+      "Kida",
+      "Grace",
+      "Max Goof",
+      "Stitch"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-457",
+    "prompt": "Which character serves as a key sidekick or companion in 'Chicken Little' (2005)?",
+    "options": [
+      "Hank",
+      "Thumper",
+      "Dory",
+      "Abby Mallard"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-458",
+    "prompt": "Which character serves as a key sidekick or companion in 'Meet the Robinsons' (2007)?",
+    "options": [
+      "Sadness",
+      "Meeko",
+      "Wilbur Robinson",
+      "Spot"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-459",
+    "prompt": "Which character serves as a key sidekick or companion in 'Bolt' (2008)?",
+    "options": [
+      "Mittens",
+      "Nick Wilde",
+      "Perdita",
+      "Annie James"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-460",
+    "prompt": "Which character serves as a key sidekick or companion in 'The Princess and the Frog' (2009)?",
+    "options": [
+      "Louis",
+      "Nick Wilde",
+      "Jessie",
+      "Morph"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-461",
+    "prompt": "Which character serves as a key sidekick or companion in 'Tangled' (2010)?",
+    "options": [
+      "Tron",
+      "Flynn Rider",
+      "Louis",
+      "Angus"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-462",
+    "prompt": "Which character serves as a key sidekick or companion in 'Wreck-It Ralph' (2012)?",
+    "options": [
+      "Bill Yoast",
+      "Flounder",
+      "Vanellope von Schweetz",
+      "22"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-463",
+    "prompt": "Which character serves as a key sidekick or companion in 'Frozen' (2013)?",
+    "options": [
+      "Olaf",
+      "Thomas O'Malley",
+      "Elliott",
+      "Terk"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-464",
+    "prompt": "Which character serves as a key sidekick or companion in 'Big Hero 6' (2014)?",
+    "options": [
+      "Copper",
+      "Gabriella Montez",
+      "Baymax",
+      "Will Turner"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-465",
+    "prompt": "Which character serves as a key sidekick or companion in 'Zootopia' (2016)?",
+    "options": [
+      "Angus",
+      "Tinker Bell",
+      "Elliott",
+      "Nick Wilde"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-466",
+    "prompt": "Which character serves as a key sidekick or companion in 'Moana' (2016)?",
+    "options": [
+      "Miriam",
+      "Dory",
+      "Maui",
+      "Gus"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-467",
+    "prompt": "Which character serves as a key sidekick or companion in 'Raya and the Last Dragon' (2021)?",
+    "options": [
+      "Sisu",
+      "Merlin",
+      "Shane Gray",
+      "Mushu"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-468",
+    "prompt": "Which character serves as a key sidekick or companion in 'Encanto' (2021)?",
+    "options": [
+      "Elliott",
+      "Perdita",
+      "Esmeralda",
+      "Antonio"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-469",
+    "prompt": "Which character serves as a key sidekick or companion in 'Strange World' (2022)?",
+    "options": [
+      "Dawson",
+      "Miriam",
+      "Tron",
+      "Splat"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-470",
+    "prompt": "Which character serves as a key sidekick or companion in 'Wish' (2023)?",
+    "options": [
+      "Valentino",
+      "Alberto Scorfano",
+      "Roger Rabbit",
+      "Merlin"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-471",
+    "prompt": "Which character serves as a key sidekick or companion in 'A Bug's Life' (1998)?",
+    "options": [
+      "Riley Poole",
+      "Genie",
+      "Dot",
+      "Kida"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-472",
+    "prompt": "Which character serves as a key sidekick or companion in 'Toy Story 2' (1999)?",
+    "options": [
+      "Koda",
+      "Jessie",
+      "Bill Yoast",
+      "Maui"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-473",
+    "prompt": "Which character serves as a key sidekick or companion in 'Monsters, Inc.' (2001)?",
+    "options": [
+      "Gabriella Montez",
+      "Mike Wazowski",
+      "Pegasus",
+      "Timon"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-474",
+    "prompt": "Which character serves as a key sidekick or companion in 'Finding Nemo' (2003)?",
+    "options": [
+      "Mittens",
+      "Frozone",
+      "EVE",
+      "Dory"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-475",
+    "prompt": "Which character serves as a key sidekick or companion in 'The Incredibles' (2004)?",
+    "options": [
+      "Little John",
+      "Frozone",
+      "Valentino",
+      "Evie"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-476",
+    "prompt": "Which character serves as a key sidekick or companion in 'Cars' (2006)?",
+    "options": [
+      "White Rabbit",
+      "Mater",
+      "Gurgi",
+      "Pegasus"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-477",
+    "prompt": "Which character serves as a key sidekick or companion in 'Ratatouille' (2007)?",
+    "options": [
+      "Alberto Scorfano",
+      "Maui",
+      "Pip",
+      "Linguini"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-478",
+    "prompt": "Which character serves as a key sidekick or companion in 'WALL-E' (2008)?",
+    "options": [
+      "Mike Wazowski",
+      "EVE",
+      "Gurgi",
+      "Spot"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-479",
+    "prompt": "Which character serves as a key sidekick or companion in 'Up' (2009)?",
+    "options": [
+      "Stitch",
+      "Kida",
+      "Nick Wilde",
+      "Russell"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-480",
+    "prompt": "Which character serves as a key sidekick or companion in 'Brave' (2012)?",
+    "options": [
+      "Angus",
+      "Mushu",
+      "Sadness",
+      "Baymax"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-481",
+    "prompt": "Which character serves as a key sidekick or companion in 'Inside Out' (2015)?",
+    "options": [
+      "Hank",
+      "Sadness",
+      "Splat",
+      "Dot"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-482",
+    "prompt": "Which character serves as a key sidekick or companion in 'The Good Dinosaur' (2015)?",
+    "options": [
+      "Bert",
+      "Hector",
+      "Riley Poole",
+      "Spot"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-483",
+    "prompt": "Which character serves as a key sidekick or companion in 'Finding Dory' (2016)?",
+    "options": [
+      "Hank",
+      "Kida",
+      "Gurgi",
+      "EVE"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-484",
+    "prompt": "Which character serves as a key sidekick or companion in 'Coco' (2017)?",
+    "options": [
+      "Meeko",
+      "Jiminy Cricket",
+      "Hector",
+      "Quark"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-485",
+    "prompt": "Which character serves as a key sidekick or companion in 'Soul' (2020)?",
+    "options": [
+      "22",
+      "Maui",
+      "White Rabbit",
+      "Pacha"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-486",
+    "prompt": "Which character serves as a key sidekick or companion in 'Luca' (2021)?",
+    "options": [
+      "Little John",
+      "Zero",
+      "Miriam",
+      "Alberto Scorfano"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-487",
+    "prompt": "Which character serves as a key sidekick or companion in 'Turning Red' (2022)?",
+    "options": [
+      "Esmeralda",
+      "Will Turner",
+      "Thumper",
+      "Miriam"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-488",
+    "prompt": "Which character serves as a key sidekick or companion in 'Elemental' (2023)?",
+    "options": [
+      "Kida",
+      "Irving Blitzer",
+      "Merlin",
+      "Wade Ripple"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-489",
+    "prompt": "Which character serves as a key sidekick or companion in 'Inside Out 2' (2024)?",
+    "options": [
+      "Tramp",
+      "Anxiety",
+      "Dawson",
+      "Riley Poole"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-490",
+    "prompt": "Which character serves as a key sidekick or companion in 'Mary Poppins' (1964)?",
+    "options": [
+      "Bert",
+      "Thumper",
+      "Evie",
+      "Miss Bianca"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-491",
+    "prompt": "Which character serves as a key sidekick or companion in 'Pirates of the Caribbean: The Curse of the Black Pearl' (2003)?",
+    "options": [
+      "Meeko",
+      "Timon",
+      "Dodger",
+      "Will Turner"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-492",
+    "prompt": "Which character serves as a key sidekick or companion in 'Enchanted' (2007)?",
+    "options": [
+      "Tron",
+      "Roger Rabbit",
+      "Shane Gray",
+      "Pip"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-493",
+    "prompt": "Which character serves as a key sidekick or companion in 'The Nightmare Before Christmas' (1993)?",
+    "options": [
+      "Tess Coleman",
+      "Zero",
+      "EVE",
+      "Baymax"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-494",
+    "prompt": "Which character serves as a key sidekick or companion in 'A Goofy Movie' (1995)?",
+    "options": [
+      "Morph",
+      "Irving Blitzer",
+      "Max Goof",
+      "Roger Rabbit"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-495",
+    "prompt": "Which character serves as a key sidekick or companion in 'Who Framed Roger Rabbit' (1988)?",
+    "options": [
+      "Meeko",
+      "Sisu",
+      "Roger Rabbit",
+      "Emelius Browne"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-496",
+    "prompt": "Which character serves as a key sidekick or companion in 'National Treasure' (2004)?",
+    "options": [
+      "Vanellope von Schweetz",
+      "Riley Poole",
+      "Little John",
+      "Nick Wilde"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-497",
+    "prompt": "Which character serves as a key sidekick or companion in 'Remember the Titans' (2000)?",
+    "options": [
+      "Bill Yoast",
+      "Little John",
+      "Mushu",
+      "Thumper"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-498",
+    "prompt": "Which character serves as a key sidekick or companion in 'Hocus Pocus' (1993)?",
+    "options": [
+      "Bill Yoast",
+      "Angus",
+      "Binx",
+      "Dawson"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-499",
+    "prompt": "Which character serves as a key sidekick or companion in 'Cool Runnings' (1993)?",
+    "options": [
+      "Baymax",
+      "Irving Blitzer",
+      "Grace",
+      "Olaf"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "dis-500",
+    "prompt": "Which character serves as a key sidekick or companion in 'The Parent Trap' (1998)?",
+    "options": [
+      "Lumière",
+      "Zero",
+      "Tron",
+      "Annie James"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  }
+]

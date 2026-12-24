@@ -1,0 +1,14 @@
+[
+  {
+    "id": "mov-001",
+    "prompt": "Which 1977 film introduced the line 'Close encounters of the third kind'?",
+    "options": [
+      "Star Wars",
+      "Close Encounters of the Third Kind",
+      "E.T.",
+      "Alien"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  }
+]

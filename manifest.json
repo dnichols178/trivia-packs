@@ -27,7 +27,7 @@
       "questionCount": 500
     },
     {
-      "id": basketball",
+      "id": "basketball",
       "label": "Basketball",
       "file": "packs/basketball.json",
       "questionCount": 500

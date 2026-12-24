@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-23",
+  "topics": [
+    {
+      "id": "movies",
+      "label": "Movies & TV",
+      "file": "packs/movies.json",
+      "questionCount": 50
+    },
+    {
+      "id": "history",
+      "label": "World History",
+      "file": "packs/history.json",
+      "questionCount": 50
+    }
+  ]
+}

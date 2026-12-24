@@ -1,18 +1,36 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "topics": [
     {
-      "id": "movies",
-      "label": "Movies & TV",
-      "file": "packs/movies.json",
-      "questionCount": 50
+      "id": "disney",
+      "label": "Disney Movies",
+      "file": "paccks/disney.json",
+      "questionCount": 500
+    },
+{
+      "id": "nfl",
+      "label": "NFL Football",
+      "file": "paccks/nfl.json",
+      "questionCount": 500
+    },
+{
+      "id": "cfb",
+      "label": "College Football",
+      "file": "paccks/cfb.json",
+      "questionCount": 500
+    },
+{
+      "id": "wdw",
+      "label": "Disney World Parks",
+      "file": "paccks/wdw.json",
+      "questionCount": 500
     },
     {
-      "id": "history",
-      "label": "World History",
-      "file": "packs/history.json",
-      "questionCount": 50
+      "id": basketball",
+      "label": "Basketball",
+      "file": "packs/basketball.json",
+      "questionCount": 500
     }
   ]
 }

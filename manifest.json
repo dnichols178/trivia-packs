@@ -5,25 +5,25 @@
     {
       "id": "disney",
       "label": "Disney Movies",
-      "file": "paccks/disney.json",
+      "file": "packs/disney.json",
       "questionCount": 500
     },
 {
       "id": "nfl",
       "label": "NFL Football",
-      "file": "paccks/nfl.json",
+      "file": "packs/nfl.json",
       "questionCount": 500
     },
 {
       "id": "cfb",
       "label": "College Football",
-      "file": "paccks/cfb.json",
+      "file": "packs/cfb.json",
       "questionCount": 500
     },
 {
       "id": "wdw",
       "label": "Disney World Parks",
-      "file": "paccks/wdw.json",
+      "file": "packs/wdw.json",
       "questionCount": 500
     },
     {

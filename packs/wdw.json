@@ -1,0 +1,6002 @@
+[
+  {
+    "id": "wdw-001",
+    "prompt": "Which Walt Disney World theme park is home to 'Space Mountain'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "Magic Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-002",
+    "prompt": "Which Walt Disney World theme park is home to 'TRON Lightcycle / Run'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-003",
+    "prompt": "Which Walt Disney World theme park is home to 'Buzz Lightyear's Space Ranger Spin'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-004",
+    "prompt": "Which Walt Disney World theme park is home to 'Tomorrowland Transit Authority PeopleMover'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "EPCOT",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-005",
+    "prompt": "Which Walt Disney World theme park is home to 'Walt Disney's Carousel of Progress'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-006",
+    "prompt": "Which Walt Disney World theme park is home to 'Astro Orbiter'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-007",
+    "prompt": "Which Walt Disney World theme park is home to 'Monsters, Inc. Laugh Floor'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-008",
+    "prompt": "Which Walt Disney World theme park is home to 'Seven Dwarfs Mine Train'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-009",
+    "prompt": "Which Walt Disney World theme park is home to 'Peter Pan's Flight'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "EPCOT",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-010",
+    "prompt": "Which Walt Disney World theme park is home to 'it's a small world'?",
+    "options": [
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-011",
+    "prompt": "Which Walt Disney World theme park is home to 'The Many Adventures of Winnie the Pooh'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-012",
+    "prompt": "Which Walt Disney World theme park is home to 'Under the Sea ~ Journey of The Little Mermaid'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "EPCOT",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-013",
+    "prompt": "Which Walt Disney World theme park is home to 'Dumbo the Flying Elephant'?",
+    "options": [
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-014",
+    "prompt": "Which Walt Disney World theme park is home to 'Mad Tea Party'?",
+    "options": [
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-015",
+    "prompt": "Which Walt Disney World theme park is home to 'Mickey's PhilharMagic'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-016",
+    "prompt": "Which Walt Disney World theme park is home to 'Prince Charming Regal Carrousel'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-017",
+    "prompt": "Which Walt Disney World theme park is home to 'The Barnstormer'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "EPCOT",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-018",
+    "prompt": "Which Walt Disney World theme park is home to 'Haunted Mansion'?",
+    "options": [
+      "EPCOT",
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-019",
+    "prompt": "Which Walt Disney World theme park is home to 'The Hall of Presidents'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "EPCOT",
+      "Magic Kingdom",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-020",
+    "prompt": "Which Walt Disney World theme park is home to 'Tiana's Bayou Adventure'?",
+    "options": [
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-021",
+    "prompt": "Which Walt Disney World theme park is home to 'Big Thunder Mountain Railroad'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "Magic Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-022",
+    "prompt": "Which Walt Disney World theme park is home to 'Country Bear Musical Jamboree'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "EPCOT"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-023",
+    "prompt": "Which Walt Disney World theme park is home to 'Pirates of the Caribbean'?",
+    "options": [
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-024",
+    "prompt": "Which Walt Disney World theme park is home to 'Jungle Cruise'?",
+    "options": [
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-025",
+    "prompt": "Which Walt Disney World theme park is home to 'Walt Disney's Enchanted Tiki Room'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-026",
+    "prompt": "Which Walt Disney World theme park is home to 'The Magic Carpets of Aladdin'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "EPCOT"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-027",
+    "prompt": "Which Walt Disney World theme park is home to 'Swiss Family Treehouse'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-028",
+    "prompt": "Which Walt Disney World theme park is home to 'Walt Disney World Railroad'?",
+    "options": [
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-029",
+    "prompt": "Which Walt Disney World theme park is home to 'Guardians of the Galaxy: Cosmic Rewind'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "EPCOT"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-030",
+    "prompt": "Which Walt Disney World theme park is home to 'Test Track'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "EPCOT",
+      "Magic Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-031",
+    "prompt": "Which Walt Disney World theme park is home to 'Mission: SPACE'?",
+    "options": [
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-032",
+    "prompt": "Which Walt Disney World theme park is home to 'Spaceship Earth'?",
+    "options": [
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-033",
+    "prompt": "Which Walt Disney World theme park is home to 'Journey of Water, Inspired by Moana'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-034",
+    "prompt": "Which Walt Disney World theme park is home to 'Soarin' Around the World'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "Magic Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-035",
+    "prompt": "Which Walt Disney World theme park is home to 'Living with the Land'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom",
+      "EPCOT"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-036",
+    "prompt": "Which Walt Disney World theme park is home to 'The Seas with Nemo & Friends'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-037",
+    "prompt": "Which Walt Disney World theme park is home to 'Turtle Talk with Crush'?",
+    "options": [
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-038",
+    "prompt": "Which Walt Disney World theme park is home to 'Journey Into Imagination with Figment'?",
+    "options": [
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-039",
+    "prompt": "Which Walt Disney World theme park is home to 'Frozen Ever After'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-040",
+    "prompt": "Which Walt Disney World theme park is home to 'Remy's Ratatouille Adventure'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "EPCOT"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-041",
+    "prompt": "Which Walt Disney World theme park is home to 'Gran Fiesta Tour Starring The Three Caballeros'?",
+    "options": [
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-042",
+    "prompt": "Which Walt Disney World theme park is home to 'The American Adventure'?",
+    "options": [
+      "EPCOT",
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-043",
+    "prompt": "Which Walt Disney World theme park is home to 'Reflections of China'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "EPCOT",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-044",
+    "prompt": "Which Walt Disney World theme park is home to 'Canada Far and Wide'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-045",
+    "prompt": "Which Walt Disney World theme park is home to 'Impressions de France'?",
+    "options": [
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-046",
+    "prompt": "Which Walt Disney World theme park is home to 'Beauty and the Beast Sing-Along'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-047",
+    "prompt": "Which Walt Disney World theme park is home to 'Star Wars: Rise of the Resistance'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom",
+      "EPCOT"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-048",
+    "prompt": "Which Walt Disney World theme park is home to 'Millennium Falcon: Smugglers Run'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-049",
+    "prompt": "Which Walt Disney World theme park is home to 'Slinky Dog Dash'?",
+    "options": [
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-050",
+    "prompt": "Which Walt Disney World theme park is home to 'Toy Story Mania!'?",
+    "options": [
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-051",
+    "prompt": "Which Walt Disney World theme park is home to 'Alien Swirling Saucers'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "EPCOT"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-052",
+    "prompt": "Which Walt Disney World theme park is home to 'The Twilight Zone Tower of Terror'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-053",
+    "prompt": "Which Walt Disney World theme park is home to 'Rock 'n' Roller Coaster'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "EPCOT",
+      "Magic Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-054",
+    "prompt": "Which Walt Disney World theme park is home to 'Beauty and the Beast – Live on Stage'?",
+    "options": [
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-055",
+    "prompt": "Which Walt Disney World theme park is home to 'Fantasmic!'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-056",
+    "prompt": "Which Walt Disney World theme park is home to 'Mickey & Minnie's Runaway Railway'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-057",
+    "prompt": "Which Walt Disney World theme park is home to 'Indiana Jones Epic Stunt Spectacular!'?",
+    "options": [
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-058",
+    "prompt": "Which Walt Disney World theme park is home to 'Star Tours – The Adventures Continue'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-059",
+    "prompt": "Which Walt Disney World theme park is home to 'For the First Time in Forever: A Frozen Sing-Along'?",
+    "options": [
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-060",
+    "prompt": "Which Walt Disney World theme park is home to 'Avatar Flight of Passage'?",
+    "options": [
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-061",
+    "prompt": "Which Walt Disney World theme park is home to 'Na'vi River Journey'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-062",
+    "prompt": "Which Walt Disney World theme park is home to 'Expedition Everest'?",
+    "options": [
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-063",
+    "prompt": "Which Walt Disney World theme park is home to 'Kali River Rapids'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom",
+      "EPCOT"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-064",
+    "prompt": "Which Walt Disney World theme park is home to 'Maharajah Jungle Trek'?",
+    "options": [
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-065",
+    "prompt": "Which Walt Disney World theme park is home to 'Kilimanjaro Safaris'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-066",
+    "prompt": "Which Walt Disney World theme park is home to 'Gorilla Falls Exploration Trail'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "EPCOT",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-067",
+    "prompt": "Which Walt Disney World theme park is home to 'Festival of the Lion King'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-068",
+    "prompt": "Which Walt Disney World theme park is home to 'Finding Nemo: The Big Blue... and Beyond!'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "EPCOT",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-069",
+    "prompt": "Which Walt Disney World theme park is home to 'Wildlife Express Train'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom",
+      "EPCOT"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-070",
+    "prompt": "Which Walt Disney World theme park is home to 'Affection Section'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-071",
+    "prompt": "In which land, pavilion, or area is 'Space Mountain' located?",
+    "options": [
+      "Tomorrowland",
+      "World Celebration",
+      "Africa",
+      "World Discovery"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-072",
+    "prompt": "In which land, pavilion, or area is 'TRON Lightcycle / Run' located?",
+    "options": [
+      "Tomorrowland",
+      "Star Wars: Galaxy's Edge",
+      "Hollywood Boulevard",
+      "Asia"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-073",
+    "prompt": "In which land, pavilion, or area is 'Buzz Lightyear's Space Ranger Spin' located?",
+    "options": [
+      "Tomorrowland",
+      "Echo Lake",
+      "Toy Story Land",
+      "Mexico Pavilion"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-074",
+    "prompt": "In which land, pavilion, or area is 'Tomorrowland Transit Authority PeopleMover' located?",
+    "options": [
+      "Rafiki's Planet Watch",
+      "Tomorrowland",
+      "Sunset Boulevard",
+      "The American Adventure Pavilion"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-075",
+    "prompt": "In which land, pavilion, or area is 'Walt Disney's Carousel of Progress' located?",
+    "options": [
+      "Tomorrowland",
+      "Asia",
+      "World Celebration",
+      "Frontierland"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-076",
+    "prompt": "In which land, pavilion, or area is 'Astro Orbiter' located?",
+    "options": [
+      "The American Adventure Pavilion",
+      "Mexico Pavilion",
+      "Norway Pavilion",
+      "Tomorrowland"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-077",
+    "prompt": "In which land, pavilion, or area is 'Monsters, Inc. Laugh Floor' located?",
+    "options": [
+      "Canada Pavilion",
+      "World Discovery",
+      "Tomorrowland",
+      "Main Street, U.S.A."
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-078",
+    "prompt": "In which land, pavilion, or area is 'Seven Dwarfs Mine Train' located?",
+    "options": [
+      "Asia",
+      "The American Adventure Pavilion",
+      "Fantasyland",
+      "Tomorrowland"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-079",
+    "prompt": "In which land, pavilion, or area is 'Peter Pan's Flight' located?",
+    "options": [
+      "Storybook Circus",
+      "Asia",
+      "Fantasyland",
+      "Liberty Square"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-080",
+    "prompt": "In which land, pavilion, or area is 'it's a small world' located?",
+    "options": [
+      "Canada Pavilion",
+      "Fantasyland",
+      "Hollywood Boulevard",
+      "Frontierland"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-081",
+    "prompt": "In which land, pavilion, or area is 'The Many Adventures of Winnie the Pooh' located?",
+    "options": [
+      "Star Wars: Galaxy's Edge",
+      "Fantasyland",
+      "Sunset Boulevard",
+      "Echo Lake"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-082",
+    "prompt": "In which land, pavilion, or area is 'Under the Sea ~ Journey of The Little Mermaid' located?",
+    "options": [
+      "Toy Story Land",
+      "World Discovery",
+      "Fantasyland",
+      "Mexico Pavilion"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-083",
+    "prompt": "In which land, pavilion, or area is 'Dumbo the Flying Elephant' located?",
+    "options": [
+      "China Pavilion",
+      "Storybook Circus",
+      "World Discovery",
+      "Hollywood Boulevard"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-084",
+    "prompt": "In which land, pavilion, or area is 'Mad Tea Party' located?",
+    "options": [
+      "World Celebration",
+      "France Pavilion",
+      "Fantasyland",
+      "Norway Pavilion"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-085",
+    "prompt": "In which land, pavilion, or area is 'Mickey's PhilharMagic' located?",
+    "options": [
+      "Canada Pavilion",
+      "Mexico Pavilion",
+      "The American Adventure Pavilion",
+      "Fantasyland"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-086",
+    "prompt": "In which land, pavilion, or area is 'Prince Charming Regal Carrousel' located?",
+    "options": [
+      "Canada Pavilion",
+      "Echo Lake",
+      "Fantasyland",
+      "Adventureland"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-087",
+    "prompt": "In which land, pavilion, or area is 'The Barnstormer' located?",
+    "options": [
+      "Echo Lake",
+      "Storybook Circus",
+      "Hollywood Boulevard",
+      "Norway Pavilion"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-088",
+    "prompt": "In which land, pavilion, or area is 'Haunted Mansion' located?",
+    "options": [
+      "Adventureland",
+      "World Discovery",
+      "Liberty Square",
+      "Discovery Island"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-089",
+    "prompt": "In which land, pavilion, or area is 'The Hall of Presidents' located?",
+    "options": [
+      "The American Adventure Pavilion",
+      "Mexico Pavilion",
+      "Rafiki's Planet Watch",
+      "Liberty Square"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-090",
+    "prompt": "In which land, pavilion, or area is 'Tiana's Bayou Adventure' located?",
+    "options": [
+      "Frontierland",
+      "World Discovery",
+      "France Pavilion",
+      "Adventureland"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-091",
+    "prompt": "In which land, pavilion, or area is 'Big Thunder Mountain Railroad' located?",
+    "options": [
+      "Africa",
+      "Toy Story Land",
+      "Frontierland",
+      "Discovery Island"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-092",
+    "prompt": "In which land, pavilion, or area is 'Country Bear Musical Jamboree' located?",
+    "options": [
+      "Norway Pavilion",
+      "Liberty Square",
+      "Asia",
+      "Frontierland"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-093",
+    "prompt": "In which land, pavilion, or area is 'Pirates of the Caribbean' located?",
+    "options": [
+      "Adventureland",
+      "Mexico Pavilion",
+      "World Nature",
+      "Discovery Island"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-094",
+    "prompt": "In which land, pavilion, or area is 'Jungle Cruise' located?",
+    "options": [
+      "Mexico Pavilion",
+      "Canada Pavilion",
+      "Adventureland",
+      "Rafiki's Planet Watch"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-095",
+    "prompt": "In which land, pavilion, or area is 'Walt Disney's Enchanted Tiki Room' located?",
+    "options": [
+      "Canada Pavilion",
+      "Adventureland",
+      "Fantasyland",
+      "Liberty Square"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-096",
+    "prompt": "In which land, pavilion, or area is 'The Magic Carpets of Aladdin' located?",
+    "options": [
+      "Discovery Island",
+      "Hollywood Boulevard",
+      "Adventureland",
+      "Sunset Boulevard"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-097",
+    "prompt": "In which land, pavilion, or area is 'Swiss Family Treehouse' located?",
+    "options": [
+      "Pandora – The World of Avatar",
+      "Adventureland",
+      "World Celebration",
+      "France Pavilion"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-098",
+    "prompt": "In which land, pavilion, or area is 'Walt Disney World Railroad' located?",
+    "options": [
+      "Main Street, U.S.A.",
+      "Star Wars: Galaxy's Edge",
+      "Storybook Circus",
+      "Echo Lake"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-099",
+    "prompt": "In which land, pavilion, or area is 'Guardians of the Galaxy: Cosmic Rewind' located?",
+    "options": [
+      "World Discovery",
+      "Canada Pavilion",
+      "World Nature",
+      "France Pavilion"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-100",
+    "prompt": "In which land, pavilion, or area is 'Test Track' located?",
+    "options": [
+      "Fantasyland",
+      "World Discovery",
+      "Rafiki's Planet Watch",
+      "Mexico Pavilion"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-101",
+    "prompt": "In which land, pavilion, or area is 'Mission: SPACE' located?",
+    "options": [
+      "Main Street, U.S.A.",
+      "Canada Pavilion",
+      "Fantasyland",
+      "World Discovery"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-102",
+    "prompt": "In which land, pavilion, or area is 'Spaceship Earth' located?",
+    "options": [
+      "Fantasyland",
+      "World Celebration",
+      "World Nature",
+      "Adventureland"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-103",
+    "prompt": "In which land, pavilion, or area is 'Journey of Water, Inspired by Moana' located?",
+    "options": [
+      "Hollywood Boulevard",
+      "Frontierland",
+      "World Discovery",
+      "World Nature"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-104",
+    "prompt": "In which land, pavilion, or area is 'Soarin' Around the World' located?",
+    "options": [
+      "Africa",
+      "Frontierland",
+      "Sunset Boulevard",
+      "World Nature"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-105",
+    "prompt": "In which land, pavilion, or area is 'Living with the Land' located?",
+    "options": [
+      "World Nature",
+      "Storybook Circus",
+      "France Pavilion",
+      "Liberty Square"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-106",
+    "prompt": "In which land, pavilion, or area is 'The Seas with Nemo & Friends' located?",
+    "options": [
+      "Fantasyland",
+      "World Nature",
+      "Main Street, U.S.A.",
+      "The American Adventure Pavilion"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-107",
+    "prompt": "In which land, pavilion, or area is 'Turtle Talk with Crush' located?",
+    "options": [
+      "World Nature",
+      "World Discovery",
+      "Rafiki's Planet Watch",
+      "Asia"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-108",
+    "prompt": "In which land, pavilion, or area is 'Journey Into Imagination with Figment' located?",
+    "options": [
+      "Frontierland",
+      "Hollywood Boulevard",
+      "Sunset Boulevard",
+      "World Celebration"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-109",
+    "prompt": "In which land, pavilion, or area is 'Frozen Ever After' located?",
+    "options": [
+      "Pandora – The World of Avatar",
+      "Discovery Island",
+      "Main Street, U.S.A.",
+      "Norway Pavilion"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-110",
+    "prompt": "In which land, pavilion, or area is 'Remy's Ratatouille Adventure' located?",
+    "options": [
+      "Star Wars: Galaxy's Edge",
+      "Norway Pavilion",
+      "France Pavilion",
+      "Sunset Boulevard"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-111",
+    "prompt": "In which land, pavilion, or area is 'Gran Fiesta Tour Starring The Three Caballeros' located?",
+    "options": [
+      "Norway Pavilion",
+      "Mexico Pavilion",
+      "Echo Lake",
+      "Rafiki's Planet Watch"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-112",
+    "prompt": "In which land, pavilion, or area is 'The American Adventure' located?",
+    "options": [
+      "The American Adventure Pavilion",
+      "Africa",
+      "Echo Lake",
+      "Main Street, U.S.A."
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-113",
+    "prompt": "In which land, pavilion, or area is 'Reflections of China' located?",
+    "options": [
+      "Norway Pavilion",
+      "China Pavilion",
+      "Adventureland",
+      "Africa"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-114",
+    "prompt": "In which land, pavilion, or area is 'Canada Far and Wide' located?",
+    "options": [
+      "Frontierland",
+      "Toy Story Land",
+      "Canada Pavilion",
+      "Mexico Pavilion"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-115",
+    "prompt": "In which land, pavilion, or area is 'Impressions de France' located?",
+    "options": [
+      "France Pavilion",
+      "Norway Pavilion",
+      "Toy Story Land",
+      "Tomorrowland"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-116",
+    "prompt": "In which land, pavilion, or area is 'Beauty and the Beast Sing-Along' located?",
+    "options": [
+      "Hollywood Boulevard",
+      "Rafiki's Planet Watch",
+      "France Pavilion",
+      "Toy Story Land"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-117",
+    "prompt": "In which land, pavilion, or area is 'Star Wars: Rise of the Resistance' located?",
+    "options": [
+      "Echo Lake",
+      "Star Wars: Galaxy's Edge",
+      "Frontierland",
+      "Discovery Island"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-118",
+    "prompt": "In which land, pavilion, or area is 'Millennium Falcon: Smugglers Run' located?",
+    "options": [
+      "Tomorrowland",
+      "Storybook Circus",
+      "Echo Lake",
+      "Star Wars: Galaxy's Edge"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-119",
+    "prompt": "In which land, pavilion, or area is 'Slinky Dog Dash' located?",
+    "options": [
+      "Sunset Boulevard",
+      "Toy Story Land",
+      "China Pavilion",
+      "Norway Pavilion"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-120",
+    "prompt": "In which land, pavilion, or area is 'Toy Story Mania!' located?",
+    "options": [
+      "Toy Story Land",
+      "World Nature",
+      "The American Adventure Pavilion",
+      "World Discovery"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-121",
+    "prompt": "In which land, pavilion, or area is 'Alien Swirling Saucers' located?",
+    "options": [
+      "Toy Story Land",
+      "Pandora – The World of Avatar",
+      "Sunset Boulevard",
+      "World Celebration"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-122",
+    "prompt": "In which land, pavilion, or area is 'The Twilight Zone Tower of Terror' located?",
+    "options": [
+      "World Celebration",
+      "Sunset Boulevard",
+      "Pandora – The World of Avatar",
+      "Toy Story Land"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-123",
+    "prompt": "In which land, pavilion, or area is 'Rock 'n' Roller Coaster' located?",
+    "options": [
+      "World Celebration",
+      "Asia",
+      "Toy Story Land",
+      "Sunset Boulevard"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-124",
+    "prompt": "In which land, pavilion, or area is 'Beauty and the Beast – Live on Stage' located?",
+    "options": [
+      "France Pavilion",
+      "China Pavilion",
+      "Sunset Boulevard",
+      "Asia"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-125",
+    "prompt": "In which land, pavilion, or area is 'Fantasmic!' located?",
+    "options": [
+      "Main Street, U.S.A.",
+      "Tomorrowland",
+      "Sunset Boulevard",
+      "Echo Lake"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-126",
+    "prompt": "In which land, pavilion, or area is 'Mickey & Minnie's Runaway Railway' located?",
+    "options": [
+      "Africa",
+      "The American Adventure Pavilion",
+      "Hollywood Boulevard",
+      "Storybook Circus"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-127",
+    "prompt": "In which land, pavilion, or area is 'Indiana Jones Epic Stunt Spectacular!' located?",
+    "options": [
+      "World Celebration",
+      "Toy Story Land",
+      "The American Adventure Pavilion",
+      "Echo Lake"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-128",
+    "prompt": "In which land, pavilion, or area is 'Star Tours – The Adventures Continue' located?",
+    "options": [
+      "Discovery Island",
+      "Echo Lake",
+      "Sunset Boulevard",
+      "Norway Pavilion"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-129",
+    "prompt": "In which land, pavilion, or area is 'For the First Time in Forever: A Frozen Sing-Along' located?",
+    "options": [
+      "World Discovery",
+      "Tomorrowland",
+      "Discovery Island",
+      "Echo Lake"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-130",
+    "prompt": "In which land, pavilion, or area is 'Avatar Flight of Passage' located?",
+    "options": [
+      "Pandora – The World of Avatar",
+      "Fantasyland",
+      "The American Adventure Pavilion",
+      "Norway Pavilion"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-131",
+    "prompt": "In which land, pavilion, or area is 'Na'vi River Journey' located?",
+    "options": [
+      "Pandora – The World of Avatar",
+      "Tomorrowland",
+      "Star Wars: Galaxy's Edge",
+      "World Discovery"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-132",
+    "prompt": "In which land, pavilion, or area is 'Expedition Everest' located?",
+    "options": [
+      "Asia",
+      "Rafiki's Planet Watch",
+      "Canada Pavilion",
+      "Hollywood Boulevard"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-133",
+    "prompt": "In which land, pavilion, or area is 'Kali River Rapids' located?",
+    "options": [
+      "Asia",
+      "Sunset Boulevard",
+      "Echo Lake",
+      "World Discovery"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-134",
+    "prompt": "In which land, pavilion, or area is 'Maharajah Jungle Trek' located?",
+    "options": [
+      "Liberty Square",
+      "Storybook Circus",
+      "Asia",
+      "World Nature"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-135",
+    "prompt": "In which land, pavilion, or area is 'Kilimanjaro Safaris' located?",
+    "options": [
+      "Echo Lake",
+      "The American Adventure Pavilion",
+      "World Discovery",
+      "Africa"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-136",
+    "prompt": "In which land, pavilion, or area is 'Gorilla Falls Exploration Trail' located?",
+    "options": [
+      "Discovery Island",
+      "Africa",
+      "Sunset Boulevard",
+      "Norway Pavilion"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-137",
+    "prompt": "In which land, pavilion, or area is 'Festival of the Lion King' located?",
+    "options": [
+      "The American Adventure Pavilion",
+      "Africa",
+      "Storybook Circus",
+      "World Discovery"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-138",
+    "prompt": "In which land, pavilion, or area is 'Finding Nemo: The Big Blue... and Beyond!' located?",
+    "options": [
+      "Storybook Circus",
+      "Discovery Island",
+      "Africa",
+      "World Nature"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-139",
+    "prompt": "In which land, pavilion, or area is 'Wildlife Express Train' located?",
+    "options": [
+      "China Pavilion",
+      "Rafiki's Planet Watch",
+      "Africa",
+      "Mexico Pavilion"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-140",
+    "prompt": "In which land, pavilion, or area is 'Affection Section' located?",
+    "options": [
+      "Mexico Pavilion",
+      "Pandora – The World of Avatar",
+      "China Pavilion",
+      "Rafiki's Planet Watch"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-141",
+    "prompt": "What type of attraction is 'Space Mountain'?",
+    "options": [
+      "Indoor roller coaster",
+      "Greenhouse boat tour",
+      "Live stunt show",
+      "Interactive flight simulator"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-142",
+    "prompt": "What type of attraction is 'TRON Lightcycle / Run'?",
+    "options": [
+      "4D arcade shooting ride",
+      "Aerial spinner",
+      "Launched roller coaster",
+      "Live stunt show"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-143",
+    "prompt": "What type of attraction is 'Buzz Lightyear's Space Ranger Spin'?",
+    "options": [
+      "Guided outdoor boat tour",
+      "Outdoor theater musical",
+      "4D arcade shooting ride",
+      "Interactive shooting dark ride"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-144",
+    "prompt": "What type of attraction is 'Tomorrowland Transit Authority PeopleMover'?",
+    "options": [
+      "Suspended dark ride",
+      "Interactive flight simulator",
+      "Rotating theater show",
+      "Elevated track tour"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-145",
+    "prompt": "What type of attraction is 'Walt Disney's Carousel of Progress'?",
+    "options": [
+      "Trackless dark ride experience",
+      "Log flume ride",
+      "Panoramic film",
+      "Rotating theater show"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-146",
+    "prompt": "What type of attraction is 'Astro Orbiter'?",
+    "options": [
+      "Whitewater raft ride",
+      "Elevated rocket spinner",
+      "Interactive comedy show",
+      "Trackless dark ride experience"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-147",
+    "prompt": "What type of attraction is 'Monsters, Inc. Laugh Floor'?",
+    "options": [
+      "Interactive shooting dark ride",
+      "Interactive comedy show",
+      "Panoramic film",
+      "3D/4D musical film"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-148",
+    "prompt": "What type of attraction is 'Seven Dwarfs Mine Train'?",
+    "options": [
+      "Outdoor theater musical",
+      "Swinging mine train coaster",
+      "Trackless dark ride experience",
+      "Interactive shooting dark ride"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-149",
+    "prompt": "What type of attraction is 'Peter Pan's Flight'?",
+    "options": [
+      "Scenic train ride",
+      "Rotating theater show",
+      "Launched looping coaster",
+      "Suspended dark ride"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-150",
+    "prompt": "What type of attraction is 'it's a small world'?",
+    "options": [
+      "Live comedy musical show",
+      "Greenhouse boat tour",
+      "Indoor boat ride",
+      "Omnimover dark ride"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-151",
+    "prompt": "What type of attraction is 'The Many Adventures of Winnie the Pooh'?",
+    "options": [
+      "Walk-through attraction",
+      "Dark ride",
+      "Launched roller coaster",
+      "Whitewater raft ride"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-152",
+    "prompt": "What type of attraction is 'Under the Sea ~ Journey of The Little Mermaid'?",
+    "options": [
+      "Musical film show",
+      "Omnimover dark ride",
+      "Walk-through water trail",
+      "Omnimover aquarium ride"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-153",
+    "prompt": "What type of attraction is 'Dumbo the Flying Elephant'?",
+    "options": [
+      "Mine train roller coaster",
+      "Aerial spinner",
+      "Junior roller coaster",
+      "Circle-Vision 360 film"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-154",
+    "prompt": "What type of attraction is 'Mad Tea Party'?",
+    "options": [
+      "Interactive animated show",
+      "Musical film show",
+      "Open-air safari vehicle tour",
+      "Spinning teacup ride"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-155",
+    "prompt": "What type of attraction is 'Mickey's PhilharMagic'?",
+    "options": [
+      "Steam train tour",
+      "3D/4D musical film",
+      "Mine train roller coaster",
+      "High-speed slot car ride"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-156",
+    "prompt": "What type of attraction is 'Prince Charming Regal Carrousel'?",
+    "options": [
+      "Classic carousel",
+      "Walk-through attraction",
+      "Omnimover aquarium ride",
+      "Audio-Animatronics stage show"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-157",
+    "prompt": "What type of attraction is 'The Barnstormer'?",
+    "options": [
+      "Circle-Vision 360 film",
+      "3D banshee flight simulator",
+      "Junior roller coaster",
+      "Elevated rocket spinner"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-158",
+    "prompt": "What type of attraction is 'Haunted Mansion'?",
+    "options": [
+      "Steam train tour",
+      "Omnimover dark ride",
+      "Whitewater raft ride",
+      "Rotating theater show"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-159",
+    "prompt": "What type of attraction is 'The Hall of Presidents'?",
+    "options": [
+      "Trackless dark ride experience",
+      "Launched looping coaster",
+      "Audio-Animatronics show",
+      "Classic carousel"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-160",
+    "prompt": "What type of attraction is 'Tiana's Bayou Adventure'?",
+    "options": [
+      "Live stunt show",
+      "Audio-Animatronics musical show",
+      "Musical film show",
+      "Log flume ride"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-161",
+    "prompt": "What type of attraction is 'Big Thunder Mountain Railroad'?",
+    "options": [
+      "Elevated rocket spinner",
+      "Live stunt show",
+      "Log flume ride",
+      "Mine train roller coaster"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-162",
+    "prompt": "What type of attraction is 'Country Bear Musical Jamboree'?",
+    "options": [
+      "Audio-Animatronics musical show",
+      "Elevated track tour",
+      "Puppetry musical show",
+      "Bioluminescent boat ride"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-163",
+    "prompt": "What type of attraction is 'Pirates of the Caribbean'?",
+    "options": [
+      "Backward/forward steel coaster",
+      "Indoor boat ride",
+      "Launched looping coaster",
+      "Circle-Vision 360 film"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-164",
+    "prompt": "What type of attraction is 'Jungle Cruise'?",
+    "options": [
+      "Audio-Animatronics show",
+      "Backward/forward steel coaster",
+      "Guided outdoor boat tour",
+      "Classic carousel"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-165",
+    "prompt": "What type of attraction is 'Walt Disney's Enchanted Tiki Room'?",
+    "options": [
+      "Audio-Animatronics bird show",
+      "Hang-gliding flight simulator",
+      "Walk-through animal trail",
+      "Panoramic film"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-166",
+    "prompt": "What type of attraction is 'The Magic Carpets of Aladdin'?",
+    "options": [
+      "Audio-Animatronics bird show",
+      "Aerial spinner",
+      "Interactive comedy show",
+      "Rotating theater show"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-167",
+    "prompt": "What type of attraction is 'Swiss Family Treehouse'?",
+    "options": [
+      "Swinging mine train coaster",
+      "Launched looping coaster",
+      "Walk-through attraction",
+      "Indoor boat ride"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-168",
+    "prompt": "What type of attraction is 'Walt Disney World Railroad'?",
+    "options": [
+      "Omnimover dark ride",
+      "Centrifuge space simulator",
+      "Omnimover aquarium ride",
+      "Steam train tour"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-169",
+    "prompt": "What type of attraction is 'Guardians of the Galaxy: Cosmic Rewind'?",
+    "options": [
+      "Interactive shooting dark ride",
+      "Omnicoaster",
+      "Launched family coaster",
+      "Trackless 3D dark ride"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-170",
+    "prompt": "What type of attraction is 'Test Track'?",
+    "options": [
+      "Live stunt show",
+      "High-speed slot car ride",
+      "Whitewater raft ride",
+      "Classic carousel"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-171",
+    "prompt": "What type of attraction is 'Mission: SPACE'?",
+    "options": [
+      "Bioluminescent boat ride",
+      "Omnicoaster",
+      "Centrifuge space simulator",
+      "Drop tower ride"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-172",
+    "prompt": "What type of attraction is 'Spaceship Earth'?",
+    "options": [
+      "Suspended dark ride",
+      "Omnimover dark ride",
+      "Walk-through water trail",
+      "Dark ride"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-173",
+    "prompt": "What type of attraction is 'Journey of Water, Inspired by Moana'?",
+    "options": [
+      "Live stunt show",
+      "Whip-style spinning ride",
+      "Interactive shooting dark ride",
+      "Walk-through water trail"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-174",
+    "prompt": "What type of attraction is 'Soarin' Around the World'?",
+    "options": [
+      "Hang-gliding flight simulator",
+      "Omnimover aquarium ride",
+      "3D motion simulator",
+      "Nighttime amphitheater show"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-175",
+    "prompt": "What type of attraction is 'Living with the Land'?",
+    "options": [
+      "Greenhouse boat tour",
+      "Whitewater raft ride",
+      "Live comedy musical show",
+      "3D motion simulator"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-176",
+    "prompt": "What type of attraction is 'The Seas with Nemo & Friends'?",
+    "options": [
+      "Classic carousel",
+      "Omnimover aquarium ride",
+      "Indoor roller coaster",
+      "Backward/forward steel coaster"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-177",
+    "prompt": "What type of attraction is 'Turtle Talk with Crush'?",
+    "options": [
+      "Interactive animated show",
+      "Whip-style spinning ride",
+      "Spinning teacup ride",
+      "Audio-Animatronics bird show"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-178",
+    "prompt": "What type of attraction is 'Journey Into Imagination with Figment'?",
+    "options": [
+      "3D/4D musical film",
+      "3D banshee flight simulator",
+      "Indoor roller coaster",
+      "Dark ride"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-179",
+    "prompt": "What type of attraction is 'Frozen Ever After'?",
+    "options": [
+      "3D banshee flight simulator",
+      "Walk-through animal trail",
+      "Audio-Animatronics show",
+      "Indoor boat ride"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-180",
+    "prompt": "What type of attraction is 'Remy's Ratatouille Adventure'?",
+    "options": [
+      "Trackless 3D dark ride",
+      "Audio-Animatronics bird show",
+      "Interactive comedy show",
+      "Petting zoo"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-181",
+    "prompt": "What type of attraction is 'Gran Fiesta Tour Starring The Three Caballeros'?",
+    "options": [
+      "Omnicoaster",
+      "Open-air safari vehicle tour",
+      "Spinning teacup ride",
+      "Indoor boat ride"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-182",
+    "prompt": "What type of attraction is 'The American Adventure'?",
+    "options": [
+      "Whip-style spinning ride",
+      "Backward/forward steel coaster",
+      "Audio-Animatronics stage show",
+      "Omnimover dark ride"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-183",
+    "prompt": "What type of attraction is 'Reflections of China'?",
+    "options": [
+      "Live musical theatrical show",
+      "Trackless 3D dark ride",
+      "Drop tower ride",
+      "Circle-Vision 360 film"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-184",
+    "prompt": "What type of attraction is 'Canada Far and Wide'?",
+    "options": [
+      "Walk-through water trail",
+      "Circle-Vision 360 film",
+      "Audio-Animatronics musical show",
+      "Indoor roller coaster"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-185",
+    "prompt": "What type of attraction is 'Impressions de France'?",
+    "options": [
+      "Scenic train ride",
+      "Panoramic film",
+      "Live stunt show",
+      "Swinging mine train coaster"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-186",
+    "prompt": "What type of attraction is 'Beauty and the Beast Sing-Along'?",
+    "options": [
+      "Backward/forward steel coaster",
+      "Omnicoaster",
+      "3D/4D musical film",
+      "Musical film show"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-187",
+    "prompt": "What type of attraction is 'Star Wars: Rise of the Resistance'?",
+    "options": [
+      "Centrifuge space simulator",
+      "Puppetry musical show",
+      "Classic carousel",
+      "Trackless dark ride experience"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-188",
+    "prompt": "What type of attraction is 'Millennium Falcon: Smugglers Run'?",
+    "options": [
+      "Interactive flight simulator",
+      "Omnicoaster",
+      "Walk-through animal trail",
+      "Elevated track tour"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-189",
+    "prompt": "What type of attraction is 'Slinky Dog Dash'?",
+    "options": [
+      "Mine train roller coaster",
+      "Omnicoaster",
+      "Audio-Animatronics musical show",
+      "Launched family coaster"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-190",
+    "prompt": "What type of attraction is 'Toy Story Mania!'?",
+    "options": [
+      "Omnimover dark ride",
+      "4D arcade shooting ride",
+      "Launched family coaster",
+      "Mine train roller coaster"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-191",
+    "prompt": "What type of attraction is 'Alien Swirling Saucers'?",
+    "options": [
+      "Trackless dark ride experience",
+      "Live stunt show",
+      "Elevated rocket spinner",
+      "Whip-style spinning ride"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-192",
+    "prompt": "What type of attraction is 'The Twilight Zone Tower of Terror'?",
+    "options": [
+      "Drop tower ride",
+      "Elevated track tour",
+      "Centrifuge space simulator",
+      "High-speed slot car ride"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-193",
+    "prompt": "What type of attraction is 'Rock 'n' Roller Coaster'?",
+    "options": [
+      "Interactive comedy show",
+      "Walk-through animal trail",
+      "Launched looping coaster",
+      "Trackless 3D dark ride"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-194",
+    "prompt": "What type of attraction is 'Beauty and the Beast – Live on Stage'?",
+    "options": [
+      "Swinging mine train coaster",
+      "Spinning teacup ride",
+      "Indoor boat ride",
+      "Outdoor theater musical"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-195",
+    "prompt": "What type of attraction is 'Fantasmic!'?",
+    "options": [
+      "Interactive flight simulator",
+      "Nighttime amphitheater show",
+      "Puppetry musical show",
+      "Circle-Vision 360 film"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-196",
+    "prompt": "What type of attraction is 'Mickey & Minnie's Runaway Railway'?",
+    "options": [
+      "Circle-Vision 360 film",
+      "Outdoor theater musical",
+      "Whip-style spinning ride",
+      "Trackless dark ride"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-197",
+    "prompt": "What type of attraction is 'Indiana Jones Epic Stunt Spectacular!'?",
+    "options": [
+      "Classic carousel",
+      "Live stunt show",
+      "Musical film show",
+      "Drop tower ride"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-198",
+    "prompt": "What type of attraction is 'Star Tours – The Adventures Continue'?",
+    "options": [
+      "Petting zoo",
+      "High-speed slot car ride",
+      "3D motion simulator",
+      "Dark ride"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-199",
+    "prompt": "What type of attraction is 'For the First Time in Forever: A Frozen Sing-Along'?",
+    "options": [
+      "Launched roller coaster",
+      "Launched family coaster",
+      "Live comedy musical show",
+      "Dark ride"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-200",
+    "prompt": "What type of attraction is 'Avatar Flight of Passage'?",
+    "options": [
+      "Whip-style spinning ride",
+      "3D banshee flight simulator",
+      "Audio-Animatronics bird show",
+      "Live musical theatrical show"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-201",
+    "prompt": "What type of attraction is 'Na'vi River Journey'?",
+    "options": [
+      "Scenic train ride",
+      "4D arcade shooting ride",
+      "Bioluminescent boat ride",
+      "Dark ride"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-202",
+    "prompt": "What type of attraction is 'Expedition Everest'?",
+    "options": [
+      "Audio-Animatronics show",
+      "3D motion simulator",
+      "Whitewater raft ride",
+      "Backward/forward steel coaster"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-203",
+    "prompt": "What type of attraction is 'Kali River Rapids'?",
+    "options": [
+      "Whitewater raft ride",
+      "Nighttime amphitheater show",
+      "Omnimover aquarium ride",
+      "Launched roller coaster"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-204",
+    "prompt": "What type of attraction is 'Maharajah Jungle Trek'?",
+    "options": [
+      "Hang-gliding flight simulator",
+      "Live comedy musical show",
+      "Interactive animated show",
+      "Walk-through animal trail"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-205",
+    "prompt": "What type of attraction is 'Kilimanjaro Safaris'?",
+    "options": [
+      "Trackless 3D dark ride",
+      "Rotating theater show",
+      "Open-air safari vehicle tour",
+      "Puppetry musical show"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-206",
+    "prompt": "What type of attraction is 'Gorilla Falls Exploration Trail'?",
+    "options": [
+      "Elevated track tour",
+      "Walk-through animal trail",
+      "Live comedy musical show",
+      "Scenic train ride"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-207",
+    "prompt": "What type of attraction is 'Festival of the Lion King'?",
+    "options": [
+      "Live musical theatrical show",
+      "Trackless 3D dark ride",
+      "Live comedy musical show",
+      "Whip-style spinning ride"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-208",
+    "prompt": "What type of attraction is 'Finding Nemo: The Big Blue... and Beyond!'?",
+    "options": [
+      "Puppetry musical show",
+      "Drop tower ride",
+      "Trackless dark ride",
+      "Omnicoaster"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-209",
+    "prompt": "What type of attraction is 'Wildlife Express Train'?",
+    "options": [
+      "Centrifuge space simulator",
+      "Scenic train ride",
+      "Live stunt show",
+      "Open-air safari vehicle tour"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-210",
+    "prompt": "What type of attraction is 'Affection Section'?",
+    "options": [
+      "Interactive shooting dark ride",
+      "Petting zoo",
+      "Guided outdoor boat tour",
+      "Elevated track tour"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-211",
+    "prompt": "Which table-service restaurant is located in EPCOT's Mexico Pavilion?",
+    "options": [
+      "Akershus Royal Banquet Hall",
+      "San Angel Inn Restaurante",
+      "Teppan Edo",
+      "Spice Road Table"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-212",
+    "prompt": "The restaurant 'San Angel Inn Restaurante' is found in which EPCOT World Showcase pavilion?",
+    "options": [
+      "France",
+      "The American Adventure",
+      "Germany",
+      "Mexico"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-213",
+    "prompt": "Which architectural landmark is featured in EPCOT's Mexico Pavilion?",
+    "options": [
+      "Bavarian town square",
+      "English village pubs & gardens",
+      "Maya pyramid",
+      "Colonial Georgian architecture"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-214",
+    "prompt": "Which table-service restaurant is located in EPCOT's Norway Pavilion?",
+    "options": [
+      "Akershus Royal Banquet Hall",
+      "Le Cellier Steakhouse",
+      "Teppan Edo",
+      "Rose & Crown Dining Room"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-215",
+    "prompt": "The restaurant 'Akershus Royal Banquet Hall' is found in which EPCOT World Showcase pavilion?",
+    "options": [
+      "Norway",
+      "Canada",
+      "United Kingdom",
+      "The American Adventure"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-216",
+    "prompt": "Which architectural landmark is featured in EPCOT's Norway Pavilion?",
+    "options": [
+      "Maya pyramid",
+      "English village pubs & gardens",
+      "Eiffel Tower replica",
+      "Stave church"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-217",
+    "prompt": "Which table-service restaurant is located in EPCOT's China Pavilion?",
+    "options": [
+      "Via Napoli",
+      "Regal Eagle Smokehouse",
+      "Nine Dragons Restaurant",
+      "Biergarten Restaurant"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-218",
+    "prompt": "The restaurant 'Nine Dragons Restaurant' is found in which EPCOT World Showcase pavilion?",
+    "options": [
+      "Mexico",
+      "Germany",
+      "The American Adventure",
+      "China"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-219",
+    "prompt": "Which architectural landmark is featured in EPCOT's China Pavilion?",
+    "options": [
+      "Koutoubia Minaret replica",
+      "Temple of Heaven replica",
+      "Eiffel Tower replica",
+      "St. Mark's Campanile replica"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-220",
+    "prompt": "Which table-service restaurant is located in EPCOT's Germany Pavilion?",
+    "options": [
+      "Teppan Edo",
+      "Akershus Royal Banquet Hall",
+      "Biergarten Restaurant",
+      "Chefs de France"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-221",
+    "prompt": "The restaurant 'Biergarten Restaurant' is found in which EPCOT World Showcase pavilion?",
+    "options": [
+      "Italy",
+      "Canada",
+      "Germany",
+      "The American Adventure"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-222",
+    "prompt": "Which architectural landmark is featured in EPCOT's Germany Pavilion?",
+    "options": [
+      "Colonial Georgian architecture",
+      "Five-story pagoda",
+      "Bavarian town square",
+      "St. Mark's Campanile replica"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-223",
+    "prompt": "Which table-service restaurant is located in EPCOT's Italy Pavilion?",
+    "options": [
+      "Chefs de France",
+      "Spice Road Table",
+      "San Angel Inn Restaurante",
+      "Via Napoli"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-224",
+    "prompt": "The restaurant 'Via Napoli' is found in which EPCOT World Showcase pavilion?",
+    "options": [
+      "China",
+      "Japan",
+      "France",
+      "Italy"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-225",
+    "prompt": "Which architectural landmark is featured in EPCOT's Italy Pavilion?",
+    "options": [
+      "Maya pyramid",
+      "Five-story pagoda",
+      "Stave church",
+      "St. Mark's Campanile replica"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-226",
+    "prompt": "Which table-service restaurant is located in EPCOT's The American Adventure Pavilion?",
+    "options": [
+      "Biergarten Restaurant",
+      "Regal Eagle Smokehouse",
+      "Rose & Crown Dining Room",
+      "Chefs de France"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-227",
+    "prompt": "The restaurant 'Regal Eagle Smokehouse' is found in which EPCOT World Showcase pavilion?",
+    "options": [
+      "The American Adventure",
+      "Morocco",
+      "Italy",
+      "Norway"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-228",
+    "prompt": "Which architectural landmark is featured in EPCOT's The American Adventure Pavilion?",
+    "options": [
+      "Koutoubia Minaret replica",
+      "Stave church",
+      "Maya pyramid",
+      "Colonial Georgian architecture"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-229",
+    "prompt": "Which table-service restaurant is located in EPCOT's Japan Pavilion?",
+    "options": [
+      "Regal Eagle Smokehouse",
+      "Le Cellier Steakhouse",
+      "Biergarten Restaurant",
+      "Teppan Edo"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-230",
+    "prompt": "The restaurant 'Teppan Edo' is found in which EPCOT World Showcase pavilion?",
+    "options": [
+      "China",
+      "Germany",
+      "Japan",
+      "Canada"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-231",
+    "prompt": "Which architectural landmark is featured in EPCOT's Japan Pavilion?",
+    "options": [
+      "Stave church",
+      "Bavarian town square",
+      "Five-story pagoda",
+      "English village pubs & gardens"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-232",
+    "prompt": "Which table-service restaurant is located in EPCOT's Morocco Pavilion?",
+    "options": [
+      "Teppan Edo",
+      "Le Cellier Steakhouse",
+      "Spice Road Table",
+      "Chefs de France"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-233",
+    "prompt": "The restaurant 'Spice Road Table' is found in which EPCOT World Showcase pavilion?",
+    "options": [
+      "Italy",
+      "Mexico",
+      "Morocco",
+      "Japan"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-234",
+    "prompt": "Which architectural landmark is featured in EPCOT's Morocco Pavilion?",
+    "options": [
+      "Bavarian town square",
+      "Koutoubia Minaret replica",
+      "Maya pyramid",
+      "Temple of Heaven replica"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-235",
+    "prompt": "Which table-service restaurant is located in EPCOT's France Pavilion?",
+    "options": [
+      "San Angel Inn Restaurante",
+      "Chefs de France",
+      "Akershus Royal Banquet Hall",
+      "Spice Road Table"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-236",
+    "prompt": "The restaurant 'Chefs de France' is found in which EPCOT World Showcase pavilion?",
+    "options": [
+      "France",
+      "Mexico",
+      "Morocco",
+      "Norway"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-237",
+    "prompt": "Which architectural landmark is featured in EPCOT's France Pavilion?",
+    "options": [
+      "Eiffel Tower replica",
+      "Bavarian town square",
+      "Five-story pagoda",
+      "Colonial Georgian architecture"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-238",
+    "prompt": "Which table-service restaurant is located in EPCOT's United Kingdom Pavilion?",
+    "options": [
+      "Rose & Crown Dining Room",
+      "Spice Road Table",
+      "Akershus Royal Banquet Hall",
+      "Regal Eagle Smokehouse"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-239",
+    "prompt": "The restaurant 'Rose & Crown Dining Room' is found in which EPCOT World Showcase pavilion?",
+    "options": [
+      "Canada",
+      "United Kingdom",
+      "Japan",
+      "Italy"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-240",
+    "prompt": "Which architectural landmark is featured in EPCOT's United Kingdom Pavilion?",
+    "options": [
+      "Five-story pagoda",
+      "English village pubs & gardens",
+      "Koutoubia Minaret replica",
+      "St. Mark's Campanile replica"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-241",
+    "prompt": "Which table-service restaurant is located in EPCOT's Canada Pavilion?",
+    "options": [
+      "Biergarten Restaurant",
+      "Spice Road Table",
+      "Le Cellier Steakhouse",
+      "Chefs de France"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-242",
+    "prompt": "The restaurant 'Le Cellier Steakhouse' is found in which EPCOT World Showcase pavilion?",
+    "options": [
+      "Canada",
+      "Japan",
+      "Italy",
+      "Morocco"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-243",
+    "prompt": "Which architectural landmark is featured in EPCOT's Canada Pavilion?",
+    "options": [
+      "English village pubs & gardens",
+      "Hotel du Canada chateau",
+      "Temple of Heaven replica",
+      "Eiffel Tower replica"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-244",
+    "prompt": "Which resort category tier is Disney's Contemporary Resort?",
+    "options": [
+      "Deluxe",
+      "Deluxe Villa",
+      "Campground / Cabin",
+      "Moderate"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-245",
+    "prompt": "Which signature transportation option serves Disney's Contemporary Resort?",
+    "options": [
+      "Monorail",
+      "FriendShip Boats / Walking",
+      "Sassagoula Boat / Bus",
+      "Water Launch / Bus"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-246",
+    "prompt": "Which resort category tier is Disney's Polynesian Village Resort?",
+    "options": [
+      "Deluxe",
+      "Moderate",
+      "Value",
+      "Deluxe Villa"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-247",
+    "prompt": "Which signature transportation option serves Disney's Polynesian Village Resort?",
+    "options": [
+      "FriendShip Boats / Walking",
+      "Sassagoula Boat / Bus",
+      "Water Launch / Bus",
+      "Monorail"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-248",
+    "prompt": "Which resort category tier is Disney's Grand Floridian Resort & Spa?",
+    "options": [
+      "Moderate",
+      "Deluxe Villa",
+      "Value",
+      "Deluxe"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-249",
+    "prompt": "Which signature transportation option serves Disney's Grand Floridian Resort & Spa?",
+    "options": [
+      "Monorail",
+      "Disney Skyliner",
+      "FriendShip Boats / Walking",
+      "Sassagoula Boat / Bus"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-250",
+    "prompt": "Which resort category tier is Disney's Pop Century Resort?",
+    "options": [
+      "Deluxe",
+      "Campground / Cabin",
+      "Moderate",
+      "Value"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-251",
+    "prompt": "Which signature transportation option serves Disney's Pop Century Resort?",
+    "options": [
+      "Sassagoula Boat / Bus",
+      "Disney Skyliner",
+      "Water Launch / Bus",
+      "FriendShip Boats / Walking"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-252",
+    "prompt": "Which resort category tier is Disney's Art of Animation Resort?",
+    "options": [
+      "Moderate",
+      "Deluxe Villa",
+      "Deluxe",
+      "Value"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-253",
+    "prompt": "Which signature transportation option serves Disney's Art of Animation Resort?",
+    "options": [
+      "Bus only",
+      "FriendShip Boats / Walking",
+      "Disney Skyliner",
+      "Monorail"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-254",
+    "prompt": "Which resort category tier is Disney's Caribbean Beach Resort?",
+    "options": [
+      "Deluxe",
+      "Campground / Cabin",
+      "Deluxe Villa",
+      "Moderate"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-255",
+    "prompt": "Which signature transportation option serves Disney's Caribbean Beach Resort?",
+    "options": [
+      "Monorail",
+      "FriendShip Boats / Walking",
+      "Bus only",
+      "Disney Skyliner"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-256",
+    "prompt": "Which resort category tier is Disney's Riviera Resort?",
+    "options": [
+      "Value",
+      "Deluxe",
+      "Deluxe Villa",
+      "Campground / Cabin"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-257",
+    "prompt": "Which signature transportation option serves Disney's Riviera Resort?",
+    "options": [
+      "Water Launch / Bus",
+      "Disney Skyliner",
+      "Monorail",
+      "Bus only"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-258",
+    "prompt": "Which resort category tier is Disney's Yacht Club Resort?",
+    "options": [
+      "Value",
+      "Campground / Cabin",
+      "Deluxe Villa",
+      "Deluxe"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-259",
+    "prompt": "Which signature transportation option serves Disney's Yacht Club Resort?",
+    "options": [
+      "Disney Skyliner",
+      "Monorail",
+      "FriendShip Boats / Walking",
+      "Bus only"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-260",
+    "prompt": "Which resort category tier is Disney's Beach Club Resort?",
+    "options": [
+      "Campground / Cabin",
+      "Deluxe",
+      "Deluxe Villa",
+      "Value"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-261",
+    "prompt": "Which signature transportation option serves Disney's Beach Club Resort?",
+    "options": [
+      "FriendShip Boats / Walking",
+      "Bus only",
+      "Monorail",
+      "Water Launch / Bus"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-262",
+    "prompt": "Which resort category tier is Disney's BoardWalk Inn?",
+    "options": [
+      "Moderate",
+      "Campground / Cabin",
+      "Value",
+      "Deluxe"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-263",
+    "prompt": "Which signature transportation option serves Disney's BoardWalk Inn?",
+    "options": [
+      "Bus only",
+      "FriendShip Boats / Walking",
+      "Disney Skyliner",
+      "Sassagoula Boat / Bus"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-264",
+    "prompt": "Which resort category tier is Disney's Animal Kingdom Lodge?",
+    "options": [
+      "Deluxe",
+      "Value",
+      "Moderate",
+      "Campground / Cabin"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-265",
+    "prompt": "Which signature transportation option serves Disney's Animal Kingdom Lodge?",
+    "options": [
+      "Bus only",
+      "Sassagoula Boat / Bus",
+      "FriendShip Boats / Walking",
+      "Monorail"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-266",
+    "prompt": "Which resort category tier is Disney's Wilderness Lodge?",
+    "options": [
+      "Value",
+      "Deluxe",
+      "Deluxe Villa",
+      "Campground / Cabin"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-267",
+    "prompt": "Which signature transportation option serves Disney's Wilderness Lodge?",
+    "options": [
+      "Bus only",
+      "Sassagoula Boat / Bus",
+      "Water Launch / Bus",
+      "FriendShip Boats / Walking"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-268",
+    "prompt": "Which resort category tier is Disney's Port Orleans Resort – French Quarter?",
+    "options": [
+      "Deluxe Villa",
+      "Moderate",
+      "Campground / Cabin",
+      "Value"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-269",
+    "prompt": "Which signature transportation option serves Disney's Port Orleans Resort – French Quarter?",
+    "options": [
+      "Monorail",
+      "Sassagoula Boat / Bus",
+      "Water Launch / Bus",
+      "Disney Skyliner"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-270",
+    "prompt": "Which resort category tier is Disney's Port Orleans Resort – Riverside?",
+    "options": [
+      "Deluxe",
+      "Campground / Cabin",
+      "Moderate",
+      "Value"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-271",
+    "prompt": "Which signature transportation option serves Disney's Port Orleans Resort – Riverside?",
+    "options": [
+      "Monorail",
+      "Sassagoula Boat / Bus",
+      "Water Launch / Bus",
+      "FriendShip Boats / Walking"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-272",
+    "prompt": "Which resort category tier is Disney's Coronado Springs Resort?",
+    "options": [
+      "Moderate",
+      "Deluxe",
+      "Value",
+      "Deluxe Villa"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-273",
+    "prompt": "Which signature transportation option serves Disney's Coronado Springs Resort?",
+    "options": [
+      "FriendShip Boats / Walking",
+      "Sassagoula Boat / Bus",
+      "Water Launch / Bus",
+      "Bus only"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-274",
+    "prompt": "Which resort category tier is Disney's All-Star Movies Resort?",
+    "options": [
+      "Value",
+      "Deluxe Villa",
+      "Deluxe",
+      "Moderate"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-275",
+    "prompt": "Which signature transportation option serves Disney's All-Star Movies Resort?",
+    "options": [
+      "Bus only",
+      "FriendShip Boats / Walking",
+      "Water Launch / Bus",
+      "Sassagoula Boat / Bus"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-276",
+    "prompt": "Which resort category tier is Disney's All-Star Music Resort?",
+    "options": [
+      "Deluxe Villa",
+      "Deluxe",
+      "Value",
+      "Campground / Cabin"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-277",
+    "prompt": "Which signature transportation option serves Disney's All-Star Music Resort?",
+    "options": [
+      "FriendShip Boats / Walking",
+      "Water Launch / Bus",
+      "Sassagoula Boat / Bus",
+      "Bus only"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-278",
+    "prompt": "Which resort category tier is Disney's All-Star Sports Resort?",
+    "options": [
+      "Moderate",
+      "Value",
+      "Campground / Cabin",
+      "Deluxe Villa"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-279",
+    "prompt": "Which signature transportation option serves Disney's All-Star Sports Resort?",
+    "options": [
+      "Bus only",
+      "FriendShip Boats / Walking",
+      "Disney Skyliner",
+      "Water Launch / Bus"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-280",
+    "prompt": "Which resort category tier is Disney's Old Key West Resort?",
+    "options": [
+      "Deluxe",
+      "Deluxe Villa",
+      "Campground / Cabin",
+      "Moderate"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-281",
+    "prompt": "Which signature transportation option serves Disney's Old Key West Resort?",
+    "options": [
+      "Water Launch / Bus",
+      "FriendShip Boats / Walking",
+      "Sassagoula Boat / Bus",
+      "Bus only"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-282",
+    "prompt": "Which resort category tier is Disney's Saratoga Springs Resort & Spa?",
+    "options": [
+      "Campground / Cabin",
+      "Moderate",
+      "Deluxe",
+      "Deluxe Villa"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-283",
+    "prompt": "Which signature transportation option serves Disney's Saratoga Springs Resort & Spa?",
+    "options": [
+      "Sassagoula Boat / Bus",
+      "Bus only",
+      "Monorail",
+      "Water Launch / Bus"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-284",
+    "prompt": "Which resort category tier is Disney's Fort Wilderness Resort & Campground?",
+    "options": [
+      "Deluxe",
+      "Campground / Cabin",
+      "Value",
+      "Moderate"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-285",
+    "prompt": "Which signature transportation option serves Disney's Fort Wilderness Resort & Campground?",
+    "options": [
+      "Water Launch / Bus",
+      "Bus only",
+      "Disney Skyliner",
+      "Monorail"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-286",
+    "prompt": "Which Walt Disney World theme park formerly housed '20,000 Leagues Under the Sea'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-287",
+    "prompt": "In what year did '20,000 Leagues Under the Sea' permanently close at Walt Disney World?",
+    "options": [
+      "2016",
+      "2018",
+      "1994",
+      "1996"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-288",
+    "prompt": "Which Walt Disney World theme park formerly housed 'Mr. Toad's Wild Ride'?",
+    "options": [
+      "EPCOT",
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-289",
+    "prompt": "In what year did 'Mr. Toad's Wild Ride' permanently close at Walt Disney World?",
+    "options": [
+      "1998",
+      "1994",
+      "2023",
+      "2012"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-290",
+    "prompt": "Which Walt Disney World theme park formerly housed 'Snow White's Scary Adventures'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-291",
+    "prompt": "In what year did 'Snow White's Scary Adventures' permanently close at Walt Disney World?",
+    "options": [
+      "2016",
+      "2017",
+      "2007",
+      "2012"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-292",
+    "prompt": "Which Walt Disney World theme park formerly housed 'Tom Sawyer Island'?",
+    "options": [
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-293",
+    "prompt": "In what year did 'Tom Sawyer Island' permanently close at Walt Disney World?",
+    "options": [
+      "2016",
+      "1994",
+      "2025",
+      "2015"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-294",
+    "prompt": "Which Walt Disney World theme park formerly housed 'Splash Mountain'?",
+    "options": [
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-295",
+    "prompt": "In what year did 'Splash Mountain' permanently close at Walt Disney World?",
+    "options": [
+      "2018",
+      "2024",
+      "2003",
+      "2023"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-296",
+    "prompt": "Which Walt Disney World theme park formerly housed 'The Great Movie Ride'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "EPCOT",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-297",
+    "prompt": "In what year did 'The Great Movie Ride' permanently close at Walt Disney World?",
+    "options": [
+      "2007",
+      "2017",
+      "1994",
+      "2018"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-298",
+    "prompt": "Which Walt Disney World theme park formerly housed 'Muppet*Vision 3D'?",
+    "options": [
+      "EPCOT",
+      "Magic Kingdom",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-299",
+    "prompt": "In what year did 'Muppet*Vision 3D' permanently close at Walt Disney World?",
+    "options": [
+      "2017",
+      "2025",
+      "1996",
+      "2007"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-300",
+    "prompt": "Which Walt Disney World theme park formerly housed 'Lightning McQueen's Racing Academy'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "EPCOT",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-301",
+    "prompt": "In what year did 'Lightning McQueen's Racing Academy' permanently close at Walt Disney World?",
+    "options": [
+      "2016",
+      "2020",
+      "2024",
+      "2018"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-302",
+    "prompt": "Which Walt Disney World theme park formerly housed 'Backlot Tour'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-303",
+    "prompt": "In what year did 'Backlot Tour' permanently close at Walt Disney World?",
+    "options": [
+      "2024",
+      "2023",
+      "2003",
+      "2014"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-304",
+    "prompt": "Which Walt Disney World theme park formerly housed 'Lights, Motors, Action!'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "EPCOT"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-305",
+    "prompt": "In what year did 'Lights, Motors, Action!' permanently close at Walt Disney World?",
+    "options": [
+      "2018",
+      "2016",
+      "2014",
+      "1998"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-306",
+    "prompt": "Which Walt Disney World theme park formerly housed 'DINOSAUR'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "EPCOT"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-307",
+    "prompt": "In what year did 'DINOSAUR' permanently close at Walt Disney World?",
+    "options": [
+      "2003",
+      "2018",
+      "2020",
+      "2026"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-308",
+    "prompt": "Which Walt Disney World theme park formerly housed 'Primeval Whirl'?",
+    "options": [
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-309",
+    "prompt": "In what year did 'Primeval Whirl' permanently close at Walt Disney World?",
+    "options": [
+      "2026",
+      "1999",
+      "2003",
+      "2020"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-310",
+    "prompt": "Which Walt Disney World theme park formerly housed 'Ellen's Energy Adventure'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "EPCOT",
+      "Magic Kingdom",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-311",
+    "prompt": "In what year did 'Ellen's Energy Adventure' permanently close at Walt Disney World?",
+    "options": [
+      "2003",
+      "2016",
+      "1998",
+      "2017"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-312",
+    "prompt": "Which Walt Disney World theme park formerly housed 'Horizons'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "EPCOT",
+      "Magic Kingdom",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-313",
+    "prompt": "In what year did 'Horizons' permanently close at Walt Disney World?",
+    "options": [
+      "2007",
+      "2014",
+      "1999",
+      "1996"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-314",
+    "prompt": "Which Walt Disney World theme park formerly housed 'World of Motion'?",
+    "options": [
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-315",
+    "prompt": "In what year did 'World of Motion' permanently close at Walt Disney World?",
+    "options": [
+      "2014",
+      "2026",
+      "1996",
+      "2016"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-316",
+    "prompt": "Which Walt Disney World theme park formerly housed 'Maelstrom'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-317",
+    "prompt": "In what year did 'Maelstrom' permanently close at Walt Disney World?",
+    "options": [
+      "2026",
+      "2014",
+      "1996",
+      "1998"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-318",
+    "prompt": "Which Walt Disney World theme park formerly housed 'Body Wars'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-319",
+    "prompt": "In what year did 'Body Wars' permanently close at Walt Disney World?",
+    "options": [
+      "2014",
+      "2020",
+      "2007",
+      "2023"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-320",
+    "prompt": "Which Walt Disney World theme park formerly housed 'Captain EO'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-321",
+    "prompt": "In what year did 'Captain EO' permanently close at Walt Disney World?",
+    "options": [
+      "2023",
+      "2015",
+      "1998",
+      "2018"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-322",
+    "prompt": "Which Walt Disney World theme park formerly housed 'ExtraTERRORestrial Alien Encounter'?",
+    "options": [
+      "EPCOT",
+      "Magic Kingdom",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-323",
+    "prompt": "In what year did 'ExtraTERRORestrial Alien Encounter' permanently close at Walt Disney World?",
+    "options": [
+      "2016",
+      "1999",
+      "2020",
+      "2003"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-324",
+    "prompt": "Which Walt Disney World theme park formerly housed 'Stitch's Great Escape!'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "EPCOT",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-325",
+    "prompt": "In what year did 'Stitch's Great Escape!' permanently close at Walt Disney World?",
+    "options": [
+      "2018",
+      "1994",
+      "2023",
+      "2016"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-326",
+    "prompt": "On what exact date did Magic Kingdom officially open at Walt Disney World?",
+    "options": [
+      "October 1, 1971",
+      "October 1, 1982",
+      "July 17, 1955",
+      "May 1, 1989"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-327",
+    "prompt": "On what exact date did EPCOT Center originally open?",
+    "options": [
+      "April 22, 1998",
+      "October 1, 1971",
+      "May 1, 1989",
+      "October 1, 1982"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-328",
+    "prompt": "On what exact date did Disney-MGM Studios (now Hollywood Studios) open?",
+    "options": [
+      "October 1, 1982",
+      "May 1, 1989",
+      "October 1, 1971",
+      "April 22, 1998"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-329",
+    "prompt": "On what exact date did Disney's Animal Kingdom open?",
+    "options": [
+      "May 1, 1989",
+      "April 22, 1998",
+      "October 1, 1982",
+      "July 17, 1995"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-330",
+    "prompt": "What is the iconic centerpiece structure of Magic Kingdom?",
+    "options": [
+      "Tree of Life",
+      "Sleeping Beauty Castle",
+      "Spaceship Earth",
+      "Cinderella Castle"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-331",
+    "prompt": "What is the iconic centerpiece structure of EPCOT?",
+    "options": [
+      "Cinderella Castle",
+      "Tree of Life",
+      "Spaceship Earth",
+      "Hollywood Tower Hotel"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-332",
+    "prompt": "What is the iconic centerpiece structure of Disney's Animal Kingdom?",
+    "options": [
+      "Expedition Everest",
+      "Cinderella Castle",
+      "Tree of Life",
+      "Spaceship Earth"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-333",
+    "prompt": "What is the name of the famous '999 happy haunts' attraction in Liberty Square?",
+    "options": [
+      "Tower of Terror",
+      "Pirates of the Caribbean",
+      "It's a Small World",
+      "Haunted Mansion"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-334",
+    "prompt": "How many feet tall is Cinderella Castle at Magic Kingdom?",
+    "options": [
+      "189 feet",
+      "77 feet",
+      "150 feet",
+      "220 feet"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-335",
+    "prompt": "What does the acronym EPCOT originally stand for?",
+    "options": [
+      "Educational Park of Cultures of Tomorrow",
+      "Engineering Planet Center of Technology",
+      "Experimental Prototype Community of Tomorrow",
+      "Everlasting Paradise City of Tomorrow"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-336",
+    "prompt": "Which two water parks are part of Walt Disney World Resort?",
+    "options": [
+      "Typhoon Lagoon and Blizzard Beach",
+      "River Country and Typhoon Lagoon",
+      "Volcano Bay and Blizzard Beach",
+      "Discovery Cove and River Country"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-337",
+    "prompt": "What is the name of the shopping, dining, and entertainment district at Walt Disney World?",
+    "options": [
+      "Disney BoardWalk",
+      "CityWalk",
+      "Downtown Disney",
+      "Disney Springs"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-338",
+    "prompt": "What was the name of the very first water park at Walt Disney World, which closed in 2001?",
+    "options": [
+      "Discovery Island",
+      "Blizzard Beach",
+      "Typhoon Lagoon",
+      "River Country"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-339",
+    "prompt": "Which mode of transportation connects Magic Kingdom with the Transportation and Ticket Center across Seven Seas Lagoon?",
+    "options": [
+      "FriendShip Boats",
+      "Ferryboats and Monorail",
+      "Disney Skyliner and Buses",
+      "Minnie Vans only"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-340",
+    "prompt": "Which restaurant inside Cinderella Castle offers royal table dining?",
+    "options": [
+      "Be Our Guest Restaurant",
+      "Tony's Town Square Restaurant",
+      "Cinderella's Royal Table",
+      "Liberty Tree Tavern"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-341",
+    "prompt": "What is the name of the frozen pineapple soft-serve treat sold at Aloha Isle in Adventureland?",
+    "options": [
+      "LeFou's Brew",
+      "Churro Ice Cream",
+      "Citrus Swirl",
+      "DOLE Whip"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-342",
+    "prompt": "In Magic Kingdom's Frontierland, what replaced Splash Mountain in 2024?",
+    "options": [
+      "Country Bear Musical Jamboree",
+      "TRON Lightcycle / Run",
+      "Big Thunder Mountain Railroad",
+      "Tiana's Bayou Adventure"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-343",
+    "prompt": "How many animals are carved into the trunk of the Tree of Life at Animal Kingdom?",
+    "options": [
+      "50",
+      "Over 300",
+      "100",
+      "1,000"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-344",
+    "prompt": "What is the name of the planet where Star Wars: Galaxy's Edge is set?",
+    "options": [
+      "Naboo",
+      "Endor",
+      "Batuu",
+      "Tatooine"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-345",
+    "prompt": "What is the name of the village/outpost in Star Wars: Galaxy's Edge?",
+    "options": [
+      "Canto Bight",
+      "Black Spire Outpost",
+      "Mos Eisley",
+      "Cloud City"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-346",
+    "prompt": "Which park features the nighttime fireworks spectacular 'Happily Ever After'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-347",
+    "prompt": "Which park features the nighttime spectacular 'Luminous The Symphony of Us'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "EPCOT",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-348",
+    "prompt": "Which Animal Kingdom attraction features the yeti animatronic inside the Forbidden Mountain?",
+    "options": [
+      "Expedition Everest",
+      "Kilimanjaro Safaris",
+      "Kali River Rapids",
+      "Avatar Flight of Passage"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-349",
+    "prompt": "What is the name of the quick-service restaurant in Liberty Square known for its lobster roll and harbor theme?",
+    "options": [
+      "Casey's Corner",
+      "Cosmic Ray's Starlight Café",
+      "Pecos Bill Tall Tale Inn",
+      "Columbia Harbour House"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-350",
+    "prompt": "Which quick-service venue in Tomorrowland features audio-animatronic alien lounge singer Sonny Eclipse?",
+    "options": [
+      "Cosmic Ray's Starlight Café",
+      "Casey's Corner",
+      "Pinocchio Village Haus",
+      "Friar's Nook"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-351",
+    "prompt": "Which land in Disney's Hollywood Studios has giant backyard-sized toys?",
+    "options": [
+      "Sunset Boulevard",
+      "Echo Lake",
+      "Toy Story Land",
+      "Star Wars: Galaxy's Edge"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-352",
+    "prompt": "What is the name of the signature blue or green milk served in Star Wars: Galaxy's Edge?",
+    "options": [
+      "Porg Juice",
+      "Bantha Shake",
+      "Wookiee Brew",
+      "Batuuan Milk (Blue/Green Milk)"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-353",
+    "prompt": "Which ride at EPCOT takes guests on a journey through the history of human communication?",
+    "options": [
+      "Test Track",
+      "Spaceship Earth",
+      "Soarin'",
+      "Living with the Land"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-354",
+    "prompt": "Which iconic Magic Kingdom dark ride features the catchy song 'Yo Ho (A Pirate's Life for Me)'?",
+    "options": [
+      "Peter Pan's Flight",
+      "it's a small world",
+      "Jungle Cruise",
+      "Pirates of the Caribbean"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-355",
+    "prompt": "Which famous Magic Kingdom boat ride is known for its pun-filled Skipper commentary?",
+    "options": [
+      "Jungle Cruise",
+      "it's a small world",
+      "Living with the Land",
+      "Pirates of the Caribbean"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-356",
+    "prompt": "Which park is known for its 'Tree of Life' awakenings projection show?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-357",
+    "prompt": "Which park contains the 'World Showcase Lagoon'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "EPCOT"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-358",
+    "prompt": "Which park features the 'Twilight Zone Tower of Terror'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "EPCOT"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-359",
+    "prompt": "Which park is located furthest north on Walt Disney World property?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-360",
+    "prompt": "Which park is located across Seven Seas Lagoon from the Transportation and Ticket Center?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-361",
+    "prompt": "Which park hosts the annual 'EPCOT International Food & Wine Festival'?",
+    "options": [
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-362",
+    "prompt": "Which park hosts the annual 'EPCOT International Flower & Garden Festival'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "Magic Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-363",
+    "prompt": "Which park hosts the annual 'EPCOT International Festival of the Arts'?",
+    "options": [
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-364",
+    "prompt": "Which park hosts the annual 'EPCOT International Festival of the Holidays'?",
+    "options": [
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-365",
+    "prompt": "Which park hosts 'Mickey's Very Merry Christmas Party'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-366",
+    "prompt": "Which park hosts 'Mickey's Not-So-Scary Halloween Party'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "EPCOT"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-367",
+    "prompt": "Which park hosts 'Disney Jollywood Nights'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom",
+      "EPCOT"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-368",
+    "prompt": "Which park is home to 'Oga's Cantina'?",
+    "options": [
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-369",
+    "prompt": "Which park is home to 'Space 220 Restaurant'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-370",
+    "prompt": "Which park is home to 'Be Our Guest Restaurant'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-371",
+    "prompt": "Which park is home to 'Tiffins' and 'Nomad Lounge'?",
+    "options": [
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-372",
+    "prompt": "Which park is home to 'The Hollywood Brown Derby'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-373",
+    "prompt": "Which park is home to 'Yak & Yeti Restaurant'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "EPCOT"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-374",
+    "prompt": "Which park is home to 'Jungle Navigation Co. LTD Skipper Canteen'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-375",
+    "prompt": "Which park is home to 'Coral Reef Restaurant'?",
+    "options": [
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-376",
+    "prompt": "Which park is home to 'Sci-Fi Dine-In Theater Restaurant'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom",
+      "EPCOT"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-377",
+    "prompt": "Which park is home to '50's Prime Time Café'?",
+    "options": [
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-378",
+    "prompt": "Which park is home to 'Satu'li Canteen'?",
+    "options": [
+      "EPCOT",
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-379",
+    "prompt": "Which park is home to 'Tusker House Restaurant'?",
+    "options": [
+      "EPCOT",
+      "Magic Kingdom",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-380",
+    "prompt": "Which park is home to 'The Crystal Palace'?",
+    "options": [
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-381",
+    "prompt": "Which park is home to 'Liberty Tree Tavern'?",
+    "options": [
+      "EPCOT",
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-382",
+    "prompt": "Which park is home to 'Tony's Town Square Restaurant'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "Magic Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-383",
+    "prompt": "Which park is home to 'Garden Grill Restaurant'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "EPCOT"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-384",
+    "prompt": "Which park is home to 'Woody's Lunch Box'?",
+    "options": [
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-385",
+    "prompt": "Which park is home to 'Flame Tree Barbecue'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-386",
+    "prompt": "Which park is home to 'Casey's Corner'?",
+    "options": [
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-387",
+    "prompt": "Which park is home to 'Docking Bay 7 Food and Cargo'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-388",
+    "prompt": "Which park is home to 'Connections Café and Eatery'?",
+    "options": [
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-389",
+    "prompt": "Which park is home to 'Pizzafari'?",
+    "options": [
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-390",
+    "prompt": "Which park is home to 'Sleepy Hollow Refreshments'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "EPCOT",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-391",
+    "prompt": "Which park is home to 'Roundup Rodeo BBQ'?",
+    "options": [
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-392",
+    "prompt": "Which park is home to 'Sunshine Seasons'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "EPCOT"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-393",
+    "prompt": "Which park is home to 'Rainforest Cafe' at the park entrance?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "EPCOT"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-394",
+    "prompt": "Which park is home to 'Main Street Confectionery'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "EPCOT",
+      "Magic Kingdom",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-395",
+    "prompt": "Which park is home to 'Karamell-Küche'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-396",
+    "prompt": "Which park is home to 'Baseline Tap House'?",
+    "options": [
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-397",
+    "prompt": "Which park is home to 'Pongu Pongu'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-398",
+    "prompt": "Which park is home to 'Gaston's Tavern'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-399",
+    "prompt": "Which park is home to 'La Cava del Tequila'?",
+    "options": [
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-400",
+    "prompt": "Which park is home to 'Joffrey's Coffee' kiosk right outside Tower of Terror?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "EPCOT"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-401",
+    "prompt": "Which park is home to 'Dawa Bar'?",
+    "options": [
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-402",
+    "prompt": "Which park is home to 'Aloha Isle'?",
+    "options": [
+      "EPCOT",
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-403",
+    "prompt": "Which park is home to 'Les Halles Boulangerie-Patisserie'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-404",
+    "prompt": "Which park is home to 'Ronto Roasters'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-405",
+    "prompt": "Which park is home to 'Zuri's Sweets Shop'?",
+    "options": [
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-406",
+    "prompt": "Which park is home to 'Friar's Nook'?",
+    "options": [
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-407",
+    "prompt": "Which park is home to 'Choza de Margarita'?",
+    "options": [
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-408",
+    "prompt": "Which park is home to 'Fairfax Fare'?",
+    "options": [
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-409",
+    "prompt": "Which park is home to 'Anandapur Ice Cream Truck'?",
+    "options": [
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-410",
+    "prompt": "Which park is home to 'Pinocchio Village Haus'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "EPCOT"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-411",
+    "prompt": "Which park is home to 'Yorkshire County Fish Shop'?",
+    "options": [
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-412",
+    "prompt": "Which park is home to 'ABC Commissary'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "EPCOT"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-413",
+    "prompt": "Which park is home to 'Tamū Tamū Refreshments'?",
+    "options": [
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-414",
+    "prompt": "Which park is home to 'Pecos Bill Tall Tale Inn and Cafe'?",
+    "options": [
+      "EPCOT",
+      "Magic Kingdom",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-415",
+    "prompt": "Which park is home to 'Katsura Grill'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-416",
+    "prompt": "Which park is home to 'Backlot Express'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-417",
+    "prompt": "Which park is home to 'Harambe Market'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "EPCOT",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-418",
+    "prompt": "Which park is home to 'Cheshire Café'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-419",
+    "prompt": "Which park is home to 'Sommerfest'?",
+    "options": [
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-420",
+    "prompt": "Which park is home to 'Kat Saka's Kettle'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-421",
+    "prompt": "Which park is home to 'Drinkwallah'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-422",
+    "prompt": "Which park is home to 'Golden Oak Outpost'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-423",
+    "prompt": "Which park is home to 'Lotus Blossom Café'?",
+    "options": [
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-424",
+    "prompt": "Which park is home to 'Hollywood Scoops'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "EPCOT"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-425",
+    "prompt": "Which park is home to 'Mr. Kamal's'?",
+    "options": [
+      "EPCOT",
+      "Magic Kingdom",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-426",
+    "prompt": "Which park is home to 'Westward Ho'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-427",
+    "prompt": "Which park is home to 'L'Artisan des Glaces'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "EPCOT",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-428",
+    "prompt": "Which park is home to 'Trolley Car Café'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "EPCOT",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-429",
+    "prompt": "Which park is home to 'Creature Comforts'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-430",
+    "prompt": "Which park is home to 'Sunshine Tree Terrace'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-431",
+    "prompt": "Which park is home to 'Tangierine Café'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-432",
+    "prompt": "Which park is home to 'Catalina Eddie's'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "EPCOT",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-433",
+    "prompt": "Which park is home to 'Restaurantosaurus' (historically)?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom",
+      "EPCOT"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-434",
+    "prompt": "Which park is home to 'Auntie Gravity's Galactic Goodies'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-435",
+    "prompt": "Which park is home to 'Kabuki Cafe'?",
+    "options": [
+      "EPCOT",
+      "Magic Kingdom",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-436",
+    "prompt": "Which park is home to 'Rosie's All-American Café'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-437",
+    "prompt": "Which park is home to 'Thirsty River Bar'?",
+    "options": [
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-438",
+    "prompt": "Which park is home to 'The Plaza Restaurant'?",
+    "options": [
+      "EPCOT",
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-439",
+    "prompt": "Which park is home to 'Via Napoli Ristorante e Pizzeria'?",
+    "options": [
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-440",
+    "prompt": "Which park is home to 'Mama Melrose's Ristorante Italiano'?",
+    "options": [
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-441",
+    "prompt": "Which park is home to 'Terra Treats'?",
+    "options": [
+      "EPCOT",
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-442",
+    "prompt": "Which park is home to 'The Diamond Horseshoe'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-443",
+    "prompt": "Which park is home to 'Tutto Italia Ristorante'?",
+    "options": [
+      "EPCOT",
+      "Magic Kingdom",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-444",
+    "prompt": "Which park is home to 'Hollywood & Vine'?",
+    "options": [
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-445",
+    "prompt": "Which park is home to 'Caravan Road'?",
+    "options": [
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-446",
+    "prompt": "Which park is home to 'Cinderella's Royal Table'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-447",
+    "prompt": "Which park is home to 'Le Cellier Steakhouse'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-448",
+    "prompt": "Which park is home to 'Min and Bill's Dockside Diner'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "EPCOT"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-449",
+    "prompt": "Which park is home to 'Eight Spoon Café'?",
+    "options": [
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-450",
+    "prompt": "Which park is home to 'Plaza Ice Cream Parlor'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-451",
+    "prompt": "Which park is home to 'Club Cool'?",
+    "options": [
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-452",
+    "prompt": "Which park is home to 'Milk Stand'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "EPCOT"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-453",
+    "prompt": "Which park is home to 'Isle of Java'?",
+    "options": [
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-454",
+    "prompt": "Which park is home to 'Storybook Treats'?",
+    "options": [
+      "EPCOT",
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-455",
+    "prompt": "Which park is home to 'Kringla Bakeri Og Kafe'?",
+    "options": [
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-456",
+    "prompt": "Which park is home to 'PizzeRizzo' (historically)?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "EPCOT"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-457",
+    "prompt": "Which park is home to 'Trilo-Bites'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "EPCOT",
+      "Magic Kingdom",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-458",
+    "prompt": "Which park is home to 'Energy Bytes'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "Magic Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-459",
+    "prompt": "Which park is home to 'Joy of Tea'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-460",
+    "prompt": "Which park is home to 'Anaheim Produce'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "EPCOT"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-461",
+    "prompt": "Which park is home to 'Smiling Crocodile'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-462",
+    "prompt": "Which park is home to 'Skipper Canteen'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-463",
+    "prompt": "Which park is home to 'Sunshine Tree Terrace' in Adventureland?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "EPCOT"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-464",
+    "prompt": "Which park is home to 'Columbia Harbour House'?",
+    "options": [
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-465",
+    "prompt": "Which park is home to 'Space 220 Lounge'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "EPCOT",
+      "Magic Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-466",
+    "prompt": "Which park is home to 'Tiffins Restaurant'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "EPCOT",
+      "Magic Kingdom",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-467",
+    "prompt": "Which park is home to 'The Hollywood Brown Derby Lounge'?",
+    "options": [
+      "EPCOT",
+      "Magic Kingdom",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-468",
+    "prompt": "Which park is home to 'Joffrey's Revive' in Tomorrowland?",
+    "options": [
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-469",
+    "prompt": "Which park is home to 'Regal Eagle Smokehouse'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "EPCOT",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-470",
+    "prompt": "Which park is home to 'Docking Bay 7'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-471",
+    "prompt": "Which park is home to 'Nomad Lounge'?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-472",
+    "prompt": "Which park is home to 'Main Street Bakery'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom",
+      "EPCOT"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-473",
+    "prompt": "Which park is home to 'Chefs de France'?",
+    "options": [
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-474",
+    "prompt": "Which park is home to 'Sci-Fi Dine-In Theater'?",
+    "options": [
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-475",
+    "prompt": "Which park is home to 'Yak & Yeti Local Food Cafes'?",
+    "options": [
+      "EPCOT",
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-476",
+    "prompt": "Which park is home to 'Tortuga Tavern'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "EPCOT",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-477",
+    "prompt": "Which park is home to 'Spice Road Table'?",
+    "options": [
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-478",
+    "prompt": "Which park is home to 'Woody's Lunch Box' in Toy Story Land?",
+    "options": [
+      "EPCOT",
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-479",
+    "prompt": "Which park is home to 'Flame Tree Barbecue' on Discovery Island?",
+    "options": [
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-480",
+    "prompt": "Which park is home to 'Plaza Ice Cream Parlor' on Main Street, U.S.A.?",
+    "options": [
+      "EPCOT",
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-481",
+    "prompt": "Which park is home to 'San Angel Inn Restaurante'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "EPCOT",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-482",
+    "prompt": "Which park is home to '50's Prime Time Cafe'?",
+    "options": [
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-483",
+    "prompt": "Which park is home to 'Satu'li Canteen' in Pandora?",
+    "options": [
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-484",
+    "prompt": "Which park is home to 'Golden Oak Outpost' in Frontierland?",
+    "options": [
+      "EPCOT",
+      "Magic Kingdom",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-485",
+    "prompt": "Which park is home to 'Nine Dragons Restaurant'?",
+    "options": [
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-486",
+    "prompt": "Which park is home to 'Ronto Roasters' in Galaxy's Edge?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "EPCOT",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-487",
+    "prompt": "Which park is home to 'Harambe Market' in Africa?",
+    "options": [
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-488",
+    "prompt": "Which park is home to 'Cosmic Ray's Starlight Cafe'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom",
+      "EPCOT",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-489",
+    "prompt": "Which park is home to 'Akershus Royal Banquet Hall'?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "EPCOT",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-490",
+    "prompt": "Which park is home to 'Tusker House'?",
+    "options": [
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-491",
+    "prompt": "Which park is home to 'Liberty Tree Tavern' in Liberty Square?",
+    "options": [
+      "EPCOT",
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-492",
+    "prompt": "Which park is home to 'Biergarten Restaurant'?",
+    "options": [
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-493",
+    "prompt": "Which park is home to 'Roundup Rodeo BBQ' in Toy Story Land?",
+    "options": [
+      "Disney's Animal Kingdom",
+      "EPCOT",
+      "Magic Kingdom",
+      "Disney's Hollywood Studios"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-494",
+    "prompt": "Which park is home to 'Pizzafari' on Discovery Island?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-495",
+    "prompt": "Which park is home to 'Pinocchio Village Haus' in Fantasyland?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-496",
+    "prompt": "Which park is home to 'Rose & Crown Dining Room'?",
+    "options": [
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "EPCOT",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-497",
+    "prompt": "Which park is home to 'Hollywood & Vine' on Echo Lake?",
+    "options": [
+      "EPCOT",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-498",
+    "prompt": "Which park is home to 'Dawa Bar' in Harambe?",
+    "options": [
+      "EPCOT",
+      "Magic Kingdom",
+      "Disney's Hollywood Studios",
+      "Disney's Animal Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-499",
+    "prompt": "Which park is home to 'Tony's Town Square Restaurant' on Main Street, U.S.A.?",
+    "options": [
+      "Magic Kingdom",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "EPCOT"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "wdw-500",
+    "prompt": "Which Walt Disney World theme park contains the area 'Tomorrowland'?",
+    "options": [
+      "EPCOT",
+      "Disney's Animal Kingdom",
+      "Disney's Hollywood Studios",
+      "Magic Kingdom"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  }
+]

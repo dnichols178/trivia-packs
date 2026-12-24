@@ -1,0 +1,6002 @@
+[
+  {
+    "id": "nfl-001",
+    "prompt": "Which NFL division do the Arizona Cardinals compete in?",
+    "options": [
+      "NFC West",
+      "NFC South",
+      "AFC South",
+      "NFC North"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-002",
+    "prompt": "Which NFL division do the Atlanta Falcons compete in?",
+    "options": [
+      "NFC East",
+      "AFC East",
+      "AFC South",
+      "NFC South"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-003",
+    "prompt": "Which NFL division do the Baltimore Ravens compete in?",
+    "options": [
+      "NFC East",
+      "AFC East",
+      "AFC North",
+      "AFC West"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-004",
+    "prompt": "Which NFL division do the Buffalo Bills compete in?",
+    "options": [
+      "AFC East",
+      "AFC South",
+      "AFC North",
+      "AFC West"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-005",
+    "prompt": "Which NFL division do the Carolina Panthers compete in?",
+    "options": [
+      "AFC North",
+      "AFC South",
+      "AFC West",
+      "NFC South"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-006",
+    "prompt": "Which NFL division do the Chicago Bears compete in?",
+    "options": [
+      "NFC North",
+      "AFC North",
+      "AFC West",
+      "NFC South"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-007",
+    "prompt": "Which NFL division do the Cincinnati Bengals compete in?",
+    "options": [
+      "NFC South",
+      "NFC East",
+      "AFC South",
+      "AFC North"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-008",
+    "prompt": "Which NFL division do the Cleveland Browns compete in?",
+    "options": [
+      "AFC North",
+      "NFC East",
+      "NFC North",
+      "AFC East"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-009",
+    "prompt": "Which NFL division do the Dallas Cowboys compete in?",
+    "options": [
+      "NFC South",
+      "NFC East",
+      "NFC West",
+      "NFC North"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-010",
+    "prompt": "Which NFL division do the Denver Broncos compete in?",
+    "options": [
+      "NFC North",
+      "NFC West",
+      "AFC West",
+      "NFC East"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-011",
+    "prompt": "Which NFL division do the Detroit Lions compete in?",
+    "options": [
+      "NFC West",
+      "AFC North",
+      "NFC East",
+      "NFC North"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-012",
+    "prompt": "Which NFL division do the Green Bay Packers compete in?",
+    "options": [
+      "NFC East",
+      "NFC North",
+      "AFC South",
+      "AFC West"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-013",
+    "prompt": "Which NFL division do the Houston Texans compete in?",
+    "options": [
+      "NFC North",
+      "AFC South",
+      "AFC North",
+      "AFC East"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-014",
+    "prompt": "Which NFL division do the Indianapolis Colts compete in?",
+    "options": [
+      "AFC South",
+      "NFC North",
+      "AFC West",
+      "NFC South"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-015",
+    "prompt": "Which NFL division do the Jacksonville Jaguars compete in?",
+    "options": [
+      "NFC West",
+      "AFC West",
+      "AFC South",
+      "AFC North"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-016",
+    "prompt": "Which NFL division do the Kansas City Chiefs compete in?",
+    "options": [
+      "AFC South",
+      "AFC North",
+      "AFC West",
+      "AFC East"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-017",
+    "prompt": "Which NFL division do the Las Vegas Raiders compete in?",
+    "options": [
+      "AFC West",
+      "NFC East",
+      "NFC South",
+      "AFC East"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-018",
+    "prompt": "Which NFL division do the Los Angeles Chargers compete in?",
+    "options": [
+      "NFC South",
+      "AFC West",
+      "AFC East",
+      "AFC North"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-019",
+    "prompt": "Which NFL division do the Los Angeles Rams compete in?",
+    "options": [
+      "NFC East",
+      "AFC South",
+      "NFC West",
+      "AFC North"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-020",
+    "prompt": "Which NFL division do the Miami Dolphins compete in?",
+    "options": [
+      "AFC East",
+      "NFC South",
+      "AFC South",
+      "NFC East"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-021",
+    "prompt": "Which NFL division do the Minnesota Vikings compete in?",
+    "options": [
+      "NFC South",
+      "NFC West",
+      "AFC North",
+      "NFC North"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-022",
+    "prompt": "Which NFL division do the New England Patriots compete in?",
+    "options": [
+      "NFC West",
+      "NFC East",
+      "AFC North",
+      "AFC East"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-023",
+    "prompt": "Which NFL division do the New Orleans Saints compete in?",
+    "options": [
+      "AFC North",
+      "NFC South",
+      "AFC East",
+      "NFC East"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-024",
+    "prompt": "Which NFL division do the New York Giants compete in?",
+    "options": [
+      "AFC South",
+      "AFC West",
+      "AFC North",
+      "NFC East"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-025",
+    "prompt": "Which NFL division do the New York Jets compete in?",
+    "options": [
+      "NFC East",
+      "AFC East",
+      "AFC North",
+      "AFC West"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-026",
+    "prompt": "Which NFL division do the Philadelphia Eagles compete in?",
+    "options": [
+      "AFC North",
+      "NFC East",
+      "NFC South",
+      "AFC South"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-027",
+    "prompt": "Which NFL division do the Pittsburgh Steelers compete in?",
+    "options": [
+      "NFC East",
+      "AFC West",
+      "NFC North",
+      "AFC North"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-028",
+    "prompt": "Which NFL division do the San Francisco 49ers compete in?",
+    "options": [
+      "NFC East",
+      "NFC West",
+      "NFC North",
+      "NFC South"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-029",
+    "prompt": "Which NFL division do the Seattle Seahawks compete in?",
+    "options": [
+      "AFC East",
+      "AFC South",
+      "AFC West",
+      "NFC West"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-030",
+    "prompt": "Which NFL division do the Tampa Bay Buccaneers compete in?",
+    "options": [
+      "AFC West",
+      "AFC East",
+      "NFC South",
+      "NFC West"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-031",
+    "prompt": "Which NFL division do the Tennessee Titans compete in?",
+    "options": [
+      "AFC South",
+      "AFC West",
+      "AFC East",
+      "AFC North"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-032",
+    "prompt": "Which NFL division do the Washington Commanders compete in?",
+    "options": [
+      "NFC South",
+      "NFC West",
+      "AFC West",
+      "NFC East"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-033",
+    "prompt": "What is the home stadium of the Arizona Cardinals?",
+    "options": [
+      "State Farm Stadium",
+      "Bank of America Stadium",
+      "Lincoln Financial Field",
+      "Caesars Superdome"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-034",
+    "prompt": "What is the home stadium of the Atlanta Falcons?",
+    "options": [
+      "Allegiant Stadium",
+      "Mercedes-Benz Stadium",
+      "Caesars Superdome",
+      "Lumen Field"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-035",
+    "prompt": "What is the home stadium of the Baltimore Ravens?",
+    "options": [
+      "M&T Bank Stadium",
+      "NRG Stadium",
+      "EverBank Stadium",
+      "Lincoln Financial Field"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-036",
+    "prompt": "What is the home stadium of the Buffalo Bills?",
+    "options": [
+      "Lincoln Financial Field",
+      "Hard Rock Stadium",
+      "Highmark Stadium",
+      "State Farm Stadium"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-037",
+    "prompt": "What is the home stadium of the Carolina Panthers?",
+    "options": [
+      "Raymond James Stadium",
+      "Northwest Stadium",
+      "Bank of America Stadium",
+      "Lambeau Field"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-038",
+    "prompt": "What is the home stadium of the Chicago Bears?",
+    "options": [
+      "GEHA Field at Arrowhead Stadium",
+      "Soldier Field",
+      "Mercedes-Benz Stadium",
+      "Ford Field"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-039",
+    "prompt": "What is the home stadium of the Cincinnati Bengals?",
+    "options": [
+      "Paycor Stadium",
+      "Lincoln Financial Field",
+      "Huntington Bank Field",
+      "M&T Bank Stadium"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-040",
+    "prompt": "What is the home stadium of the Cleveland Browns?",
+    "options": [
+      "Caesars Superdome",
+      "Lincoln Financial Field",
+      "Huntington Bank Field",
+      "Northwest Stadium"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-041",
+    "prompt": "What is the home stadium of the Dallas Cowboys?",
+    "options": [
+      "Mercedes-Benz Stadium",
+      "Northwest Stadium",
+      "Gillette Stadium",
+      "AT&T Stadium"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-042",
+    "prompt": "What is the home stadium of the Denver Broncos?",
+    "options": [
+      "Empower Field at Mile High",
+      "Soldier Field",
+      "SoFi Stadium",
+      "MetLife Stadium"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-043",
+    "prompt": "What is the home stadium of the Detroit Lions?",
+    "options": [
+      "Lincoln Financial Field",
+      "Caesars Superdome",
+      "U.S. Bank Stadium",
+      "Ford Field"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-044",
+    "prompt": "What is the home stadium of the Green Bay Packers?",
+    "options": [
+      "Lucas Oil Stadium",
+      "Lambeau Field",
+      "Mercedes-Benz Stadium",
+      "Northwest Stadium"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-045",
+    "prompt": "What is the home stadium of the Houston Texans?",
+    "options": [
+      "EverBank Stadium",
+      "NRG Stadium",
+      "Lambeau Field",
+      "Levi's Stadium"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-046",
+    "prompt": "What is the home stadium of the Indianapolis Colts?",
+    "options": [
+      "Lucas Oil Stadium",
+      "Hard Rock Stadium",
+      "Empower Field at Mile High",
+      "Huntington Bank Field"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-047",
+    "prompt": "What is the home stadium of the Jacksonville Jaguars?",
+    "options": [
+      "Nissan Stadium",
+      "Empower Field at Mile High",
+      "EverBank Stadium",
+      "U.S. Bank Stadium"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-048",
+    "prompt": "What is the home stadium of the Kansas City Chiefs?",
+    "options": [
+      "Levi's Stadium",
+      "GEHA Field at Arrowhead Stadium",
+      "Lambeau Field",
+      "U.S. Bank Stadium"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-049",
+    "prompt": "What is the home stadium of the Las Vegas Raiders?",
+    "options": [
+      "Lambeau Field",
+      "Gillette Stadium",
+      "Huntington Bank Field",
+      "Allegiant Stadium"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-050",
+    "prompt": "What is the home stadium of the Los Angeles Chargers?",
+    "options": [
+      "Hard Rock Stadium",
+      "Caesars Superdome",
+      "SoFi Stadium",
+      "Acrisure Stadium"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-051",
+    "prompt": "What is the home stadium of the Los Angeles Rams?",
+    "options": [
+      "Allegiant Stadium",
+      "SoFi Stadium",
+      "Bank of America Stadium",
+      "State Farm Stadium"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-052",
+    "prompt": "What is the home stadium of the Miami Dolphins?",
+    "options": [
+      "Allegiant Stadium",
+      "M&T Bank Stadium",
+      "Hard Rock Stadium",
+      "Bank of America Stadium"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-053",
+    "prompt": "What is the home stadium of the Minnesota Vikings?",
+    "options": [
+      "Northwest Stadium",
+      "Acrisure Stadium",
+      "EverBank Stadium",
+      "U.S. Bank Stadium"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-054",
+    "prompt": "What is the home stadium of the New England Patriots?",
+    "options": [
+      "Gillette Stadium",
+      "M&T Bank Stadium",
+      "Lucas Oil Stadium",
+      "Nissan Stadium"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-055",
+    "prompt": "What is the home stadium of the New Orleans Saints?",
+    "options": [
+      "Bank of America Stadium",
+      "State Farm Stadium",
+      "Caesars Superdome",
+      "Empower Field at Mile High"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-056",
+    "prompt": "What is the home stadium of the New York Giants?",
+    "options": [
+      "GEHA Field at Arrowhead Stadium",
+      "State Farm Stadium",
+      "MetLife Stadium",
+      "EverBank Stadium"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-057",
+    "prompt": "What is the home stadium of the New York Jets?",
+    "options": [
+      "AT&T Stadium",
+      "MetLife Stadium",
+      "U.S. Bank Stadium",
+      "Nissan Stadium"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-058",
+    "prompt": "What is the home stadium of the Philadelphia Eagles?",
+    "options": [
+      "Hard Rock Stadium",
+      "Lincoln Financial Field",
+      "Acrisure Stadium",
+      "Empower Field at Mile High"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-059",
+    "prompt": "What is the home stadium of the Pittsburgh Steelers?",
+    "options": [
+      "Acrisure Stadium",
+      "Soldier Field",
+      "U.S. Bank Stadium",
+      "Lucas Oil Stadium"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-060",
+    "prompt": "What is the home stadium of the San Francisco 49ers?",
+    "options": [
+      "Allegiant Stadium",
+      "Soldier Field",
+      "U.S. Bank Stadium",
+      "Levi's Stadium"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-061",
+    "prompt": "What is the home stadium of the Seattle Seahawks?",
+    "options": [
+      "Paycor Stadium",
+      "Bank of America Stadium",
+      "U.S. Bank Stadium",
+      "Lumen Field"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-062",
+    "prompt": "What is the home stadium of the Tampa Bay Buccaneers?",
+    "options": [
+      "Raymond James Stadium",
+      "MetLife Stadium",
+      "Northwest Stadium",
+      "Allegiant Stadium"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-063",
+    "prompt": "What is the home stadium of the Tennessee Titans?",
+    "options": [
+      "Raymond James Stadium",
+      "Nissan Stadium",
+      "AT&T Stadium",
+      "Paycor Stadium"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-064",
+    "prompt": "What is the home stadium of the Washington Commanders?",
+    "options": [
+      "Northwest Stadium",
+      "Huntington Bank Field",
+      "Paycor Stadium",
+      "Lumen Field"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-065",
+    "prompt": "Which NFL team plays its home games at State Farm Stadium?",
+    "options": [
+      "Pittsburgh Steelers",
+      "Arizona Cardinals",
+      "Cincinnati Bengals",
+      "Cleveland Browns"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-066",
+    "prompt": "Which NFL team plays its home games at Mercedes-Benz Stadium?",
+    "options": [
+      "Pittsburgh Steelers",
+      "Tennessee Titans",
+      "Tampa Bay Buccaneers",
+      "Atlanta Falcons"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-067",
+    "prompt": "Which NFL team plays its home games at M&T Bank Stadium?",
+    "options": [
+      "Jacksonville Jaguars",
+      "Cleveland Browns",
+      "Baltimore Ravens",
+      "Miami Dolphins"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-068",
+    "prompt": "Which NFL team plays its home games at Highmark Stadium?",
+    "options": [
+      "San Francisco 49ers",
+      "New Orleans Saints",
+      "Denver Broncos",
+      "Buffalo Bills"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-069",
+    "prompt": "Which NFL team plays its home games at Bank of America Stadium?",
+    "options": [
+      "Miami Dolphins",
+      "Cleveland Browns",
+      "Denver Broncos",
+      "Carolina Panthers"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-070",
+    "prompt": "Which NFL team plays its home games at Soldier Field?",
+    "options": [
+      "Green Bay Packers",
+      "Tampa Bay Buccaneers",
+      "Jacksonville Jaguars",
+      "Chicago Bears"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-071",
+    "prompt": "Which NFL team plays its home games at Paycor Stadium?",
+    "options": [
+      "New England Patriots",
+      "Tennessee Titans",
+      "Chicago Bears",
+      "Cincinnati Bengals"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-072",
+    "prompt": "Which NFL team plays its home games at Huntington Bank Field?",
+    "options": [
+      "Cleveland Browns",
+      "Dallas Cowboys",
+      "Chicago Bears",
+      "Tennessee Titans"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-073",
+    "prompt": "Which NFL team plays its home games at AT&T Stadium?",
+    "options": [
+      "Los Angeles Chargers",
+      "Dallas Cowboys",
+      "Miami Dolphins",
+      "New York Giants"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-074",
+    "prompt": "Which NFL team plays its home games at Empower Field at Mile High?",
+    "options": [
+      "Denver Broncos",
+      "Dallas Cowboys",
+      "Philadelphia Eagles",
+      "Jacksonville Jaguars"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-075",
+    "prompt": "Which NFL team plays its home games at Ford Field?",
+    "options": [
+      "Buffalo Bills",
+      "New York Jets",
+      "Baltimore Ravens",
+      "Detroit Lions"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-076",
+    "prompt": "Which NFL team plays its home games at Lambeau Field?",
+    "options": [
+      "Los Angeles Chargers",
+      "Green Bay Packers",
+      "Houston Texans",
+      "Tennessee Titans"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-077",
+    "prompt": "Which NFL team plays its home games at NRG Stadium?",
+    "options": [
+      "Los Angeles Chargers",
+      "Houston Texans",
+      "Tampa Bay Buccaneers",
+      "New England Patriots"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-078",
+    "prompt": "Which NFL team plays its home games at Lucas Oil Stadium?",
+    "options": [
+      "Baltimore Ravens",
+      "Indianapolis Colts",
+      "Chicago Bears",
+      "Los Angeles Chargers"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-079",
+    "prompt": "Which NFL team plays its home games at EverBank Stadium?",
+    "options": [
+      "Las Vegas Raiders",
+      "Jacksonville Jaguars",
+      "Seattle Seahawks",
+      "San Francisco 49ers"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-080",
+    "prompt": "Which NFL team plays its home games at GEHA Field at Arrowhead Stadium?",
+    "options": [
+      "New England Patriots",
+      "Las Vegas Raiders",
+      "Kansas City Chiefs",
+      "Cleveland Browns"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-081",
+    "prompt": "Which NFL team plays its home games at Allegiant Stadium?",
+    "options": [
+      "Las Vegas Raiders",
+      "New York Giants",
+      "Philadelphia Eagles",
+      "New Orleans Saints"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-082",
+    "prompt": "Which NFL team plays its home games at Hard Rock Stadium?",
+    "options": [
+      "Buffalo Bills",
+      "Miami Dolphins",
+      "Tennessee Titans",
+      "Los Angeles Chargers"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-083",
+    "prompt": "Which NFL team plays its home games at U.S. Bank Stadium?",
+    "options": [
+      "Pittsburgh Steelers",
+      "Philadelphia Eagles",
+      "New York Jets",
+      "Minnesota Vikings"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-084",
+    "prompt": "Which NFL team plays its home games at Gillette Stadium?",
+    "options": [
+      "New England Patriots",
+      "Detroit Lions",
+      "Tennessee Titans",
+      "Washington Commanders"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-085",
+    "prompt": "Which NFL team plays its home games at Caesars Superdome?",
+    "options": [
+      "New York Jets",
+      "New Orleans Saints",
+      "San Francisco 49ers",
+      "Buffalo Bills"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-086",
+    "prompt": "Which NFL team plays its home games at Lincoln Financial Field?",
+    "options": [
+      "San Francisco 49ers",
+      "Philadelphia Eagles",
+      "Las Vegas Raiders",
+      "Carolina Panthers"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-087",
+    "prompt": "Which NFL team plays its home games at Acrisure Stadium?",
+    "options": [
+      "Carolina Panthers",
+      "Philadelphia Eagles",
+      "Pittsburgh Steelers",
+      "Detroit Lions"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-088",
+    "prompt": "Which NFL team plays its home games at Levi's Stadium?",
+    "options": [
+      "Pittsburgh Steelers",
+      "Jacksonville Jaguars",
+      "San Francisco 49ers",
+      "Dallas Cowboys"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-089",
+    "prompt": "Which NFL team plays its home games at Lumen Field?",
+    "options": [
+      "Green Bay Packers",
+      "Seattle Seahawks",
+      "Minnesota Vikings",
+      "New York Giants"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-090",
+    "prompt": "Which NFL team plays its home games at Raymond James Stadium?",
+    "options": [
+      "Tampa Bay Buccaneers",
+      "Green Bay Packers",
+      "Los Angeles Rams",
+      "Buffalo Bills"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-091",
+    "prompt": "Which NFL team plays its home games at Nissan Stadium?",
+    "options": [
+      "Seattle Seahawks",
+      "Tennessee Titans",
+      "Los Angeles Chargers",
+      "New England Patriots"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-092",
+    "prompt": "Which NFL team plays its home games at Northwest Stadium?",
+    "options": [
+      "Washington Commanders",
+      "Detroit Lions",
+      "Denver Broncos",
+      "New York Giants"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-093",
+    "prompt": "Which team won Super Bowl LX (2026)?",
+    "options": [
+      "Carolina Panthers",
+      "Atlanta Falcons",
+      "Denver Broncos",
+      "Seattle Seahawks"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-094",
+    "prompt": "Which team won Super Bowl LIX (2025)?",
+    "options": [
+      "New Orleans Saints",
+      "Buffalo Bills",
+      "Los Angeles Rams",
+      "Philadelphia Eagles"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-095",
+    "prompt": "Which team won Super Bowl LVIII (2024)?",
+    "options": [
+      "Tennessee Titans",
+      "Green Bay Packers",
+      "San Francisco 49ers",
+      "Kansas City Chiefs"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-096",
+    "prompt": "Which team won Super Bowl LVII (2023)?",
+    "options": [
+      "Los Angeles Rams",
+      "Oakland Raiders",
+      "Cincinnati Bengals",
+      "Kansas City Chiefs"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-097",
+    "prompt": "Which team won Super Bowl LVI (2022)?",
+    "options": [
+      "Tampa Bay Buccaneers",
+      "St. Louis Rams",
+      "Los Angeles Rams",
+      "Baltimore Ravens"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-098",
+    "prompt": "Which team won Super Bowl LV (2021)?",
+    "options": [
+      "Atlanta Falcons",
+      "San Francisco 49ers",
+      "Tampa Bay Buccaneers",
+      "Chicago Bears"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-099",
+    "prompt": "Which team won Super Bowl LIV (2020)?",
+    "options": [
+      "Kansas City Chiefs",
+      "San Diego Chargers",
+      "Cincinnati Bengals",
+      "Denver Broncos"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-100",
+    "prompt": "Which team won Super Bowl LIII (2019)?",
+    "options": [
+      "Oakland Raiders",
+      "New England Patriots",
+      "St. Louis Rams",
+      "San Diego Chargers"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-101",
+    "prompt": "Which team won Super Bowl LII (2018)?",
+    "options": [
+      "Buffalo Bills",
+      "Tennessee Titans",
+      "Philadelphia Eagles",
+      "Pittsburgh Steelers"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-102",
+    "prompt": "Which team won Super Bowl LI (2017)?",
+    "options": [
+      "New England Patriots",
+      "St. Louis Rams",
+      "Carolina Panthers",
+      "Chicago Bears"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-103",
+    "prompt": "Which team won Super Bowl 50 (2016)?",
+    "options": [
+      "Philadelphia Eagles",
+      "Los Angeles Rams",
+      "Denver Broncos",
+      "New Orleans Saints"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-104",
+    "prompt": "Which team won Super Bowl XLIX (2015)?",
+    "options": [
+      "Green Bay Packers",
+      "Chicago Bears",
+      "New England Patriots",
+      "Los Angeles Rams"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-105",
+    "prompt": "Which team won Super Bowl XLVIII (2014)?",
+    "options": [
+      "Baltimore Ravens",
+      "Seattle Seahawks",
+      "Pittsburgh Steelers",
+      "Chicago Bears"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-106",
+    "prompt": "Which team won Super Bowl XLVII (2013)?",
+    "options": [
+      "Chicago Bears",
+      "Philadelphia Eagles",
+      "New Orleans Saints",
+      "Baltimore Ravens"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-107",
+    "prompt": "Which team won Super Bowl XLVI (2012)?",
+    "options": [
+      "Oakland Raiders",
+      "Indianapolis Colts",
+      "Washington Redskins",
+      "New York Giants"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-108",
+    "prompt": "Which team won Super Bowl XLV (2011)?",
+    "options": [
+      "Green Bay Packers",
+      "San Diego Chargers",
+      "Atlanta Falcons",
+      "Cincinnati Bengals"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-109",
+    "prompt": "Which team won Super Bowl XLIV (2010)?",
+    "options": [
+      "Green Bay Packers",
+      "Arizona Cardinals",
+      "New Orleans Saints",
+      "St. Louis Rams"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-110",
+    "prompt": "Which team won Super Bowl XLIII (2009)?",
+    "options": [
+      "Pittsburgh Steelers",
+      "Carolina Panthers",
+      "Arizona Cardinals",
+      "Baltimore Ravens"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-111",
+    "prompt": "Which team won Super Bowl XLII (2008)?",
+    "options": [
+      "Arizona Cardinals",
+      "Pittsburgh Steelers",
+      "New York Giants",
+      "Dallas Cowboys"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-112",
+    "prompt": "Which team won Super Bowl XLI (2007)?",
+    "options": [
+      "Cincinnati Bengals",
+      "Pittsburgh Steelers",
+      "Indianapolis Colts",
+      "San Francisco 49ers"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-113",
+    "prompt": "Which team won Super Bowl XL (2006)?",
+    "options": [
+      "Chicago Bears",
+      "Kansas City Chiefs",
+      "Pittsburgh Steelers",
+      "Arizona Cardinals"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-114",
+    "prompt": "Which team won Super Bowl XXXIX (2005)?",
+    "options": [
+      "Chicago Bears",
+      "Green Bay Packers",
+      "New England Patriots",
+      "Los Angeles Rams"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-115",
+    "prompt": "Which team won Super Bowl XXXVIII (2004)?",
+    "options": [
+      "Cincinnati Bengals",
+      "Atlanta Falcons",
+      "Chicago Bears",
+      "New England Patriots"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-116",
+    "prompt": "Which team won Super Bowl XXXVII (2003)?",
+    "options": [
+      "Tampa Bay Buccaneers",
+      "Green Bay Packers",
+      "Indianapolis Colts",
+      "Carolina Panthers"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-117",
+    "prompt": "Which team won Super Bowl XXXVI (2002)?",
+    "options": [
+      "Baltimore Ravens",
+      "New England Patriots",
+      "Seattle Seahawks",
+      "Los Angeles Rams"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-118",
+    "prompt": "Which team won Super Bowl XXXV (2001)?",
+    "options": [
+      "Baltimore Ravens",
+      "Los Angeles Rams",
+      "Washington Redskins",
+      "Kansas City Chiefs"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-119",
+    "prompt": "Which team won Super Bowl XXXIV (2000)?",
+    "options": [
+      "Los Angeles Rams",
+      "St. Louis Rams",
+      "Buffalo Bills",
+      "Tennessee Titans"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-120",
+    "prompt": "Which team won Super Bowl XXXIII (1999)?",
+    "options": [
+      "Denver Broncos",
+      "Indianapolis Colts",
+      "Atlanta Falcons",
+      "Green Bay Packers"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-121",
+    "prompt": "Which team won Super Bowl XXXII (1998)?",
+    "options": [
+      "Denver Broncos",
+      "Buffalo Bills",
+      "Philadelphia Eagles",
+      "Seattle Seahawks"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-122",
+    "prompt": "Which team won Super Bowl XXXI (1997)?",
+    "options": [
+      "Kansas City Chiefs",
+      "Green Bay Packers",
+      "Buffalo Bills",
+      "Cincinnati Bengals"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-123",
+    "prompt": "Which team won Super Bowl XXX (1996)?",
+    "options": [
+      "Buffalo Bills",
+      "Dallas Cowboys",
+      "Los Angeles Rams",
+      "San Francisco 49ers"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-124",
+    "prompt": "Which team won Super Bowl XXIX (1995)?",
+    "options": [
+      "Los Angeles Rams",
+      "San Francisco 49ers",
+      "New York Giants",
+      "Oakland Raiders"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-125",
+    "prompt": "Which team won Super Bowl XXVIII (1994)?",
+    "options": [
+      "Arizona Cardinals",
+      "San Francisco 49ers",
+      "Oakland Raiders",
+      "Dallas Cowboys"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-126",
+    "prompt": "Which team won Super Bowl XXVII (1993)?",
+    "options": [
+      "St. Louis Rams",
+      "Dallas Cowboys",
+      "Indianapolis Colts",
+      "Los Angeles Rams"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-127",
+    "prompt": "Which team won Super Bowl XXVI (1992)?",
+    "options": [
+      "Seattle Seahawks",
+      "St. Louis Rams",
+      "Dallas Cowboys",
+      "Washington Redskins"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-128",
+    "prompt": "Which team won Super Bowl XXV (1991)?",
+    "options": [
+      "Buffalo Bills",
+      "Philadelphia Eagles",
+      "New York Giants",
+      "Dallas Cowboys"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-129",
+    "prompt": "Which team won Super Bowl XXIV (1990)?",
+    "options": [
+      "St. Louis Rams",
+      "Dallas Cowboys",
+      "Philadelphia Eagles",
+      "San Francisco 49ers"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-130",
+    "prompt": "Which team won Super Bowl XXIII (1989)?",
+    "options": [
+      "Denver Broncos",
+      "Washington Redskins",
+      "San Francisco 49ers",
+      "New England Patriots"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-131",
+    "prompt": "Which team won Super Bowl XXII (1988)?",
+    "options": [
+      "New York Giants",
+      "Washington Redskins",
+      "Cincinnati Bengals",
+      "Indianapolis Colts"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-132",
+    "prompt": "Which team won Super Bowl XXI (1987)?",
+    "options": [
+      "New Orleans Saints",
+      "Arizona Cardinals",
+      "Carolina Panthers",
+      "New York Giants"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-133",
+    "prompt": "Which team won Super Bowl XX (1986)?",
+    "options": [
+      "Chicago Bears",
+      "Indianapolis Colts",
+      "Cincinnati Bengals",
+      "Tampa Bay Buccaneers"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-134",
+    "prompt": "Which team did the Seattle Seahawks defeat in Super Bowl LX (2026)?",
+    "options": [
+      "New England Patriots",
+      "Tennessee Titans",
+      "Denver Broncos",
+      "Philadelphia Eagles"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-135",
+    "prompt": "Which team did the Philadelphia Eagles defeat in Super Bowl LIX (2025)?",
+    "options": [
+      "Baltimore Ravens",
+      "Kansas City Chiefs",
+      "Buffalo Bills",
+      "New Orleans Saints"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-136",
+    "prompt": "Which team did the Kansas City Chiefs defeat in Super Bowl LVIII (2024)?",
+    "options": [
+      "San Francisco 49ers",
+      "Cincinnati Bengals",
+      "New York Giants",
+      "Seattle Seahawks"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-137",
+    "prompt": "Which team did the Kansas City Chiefs defeat in Super Bowl LVII (2023)?",
+    "options": [
+      "Philadelphia Eagles",
+      "Carolina Panthers",
+      "Atlanta Falcons",
+      "St. Louis Rams"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-138",
+    "prompt": "Which team did the Los Angeles Rams defeat in Super Bowl LVI (2022)?",
+    "options": [
+      "Arizona Cardinals",
+      "Pittsburgh Steelers",
+      "Cincinnati Bengals",
+      "Oakland Raiders"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-139",
+    "prompt": "Which team did the Tampa Bay Buccaneers defeat in Super Bowl LV (2021)?",
+    "options": [
+      "Indianapolis Colts",
+      "Kansas City Chiefs",
+      "St. Louis Rams",
+      "Pittsburgh Steelers"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-140",
+    "prompt": "Which team did the Kansas City Chiefs defeat in Super Bowl LIV (2020)?",
+    "options": [
+      "Tennessee Titans",
+      "San Francisco 49ers",
+      "Buffalo Bills",
+      "Indianapolis Colts"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-141",
+    "prompt": "Which team did the New England Patriots defeat in Super Bowl LIII (2019)?",
+    "options": [
+      "Tampa Bay Buccaneers",
+      "Los Angeles Rams",
+      "Indianapolis Colts",
+      "Green Bay Packers"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-142",
+    "prompt": "Which team did the Philadelphia Eagles defeat in Super Bowl LII (2018)?",
+    "options": [
+      "Indianapolis Colts",
+      "Chicago Bears",
+      "Philadelphia Eagles",
+      "New England Patriots"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-143",
+    "prompt": "Which team did the New England Patriots defeat in Super Bowl LI (2017)?",
+    "options": [
+      "Baltimore Ravens",
+      "Oakland Raiders",
+      "New Orleans Saints",
+      "Atlanta Falcons"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-144",
+    "prompt": "Which team did the Denver Broncos defeat in Super Bowl 50 (2016)?",
+    "options": [
+      "St. Louis Rams",
+      "Carolina Panthers",
+      "Seattle Seahawks",
+      "San Diego Chargers"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-145",
+    "prompt": "Which team did the New England Patriots defeat in Super Bowl XLIX (2015)?",
+    "options": [
+      "Seattle Seahawks",
+      "San Francisco 49ers",
+      "Buffalo Bills",
+      "Baltimore Ravens"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-146",
+    "prompt": "Which team did the Seattle Seahawks defeat in Super Bowl XLVIII (2014)?",
+    "options": [
+      "Denver Broncos",
+      "Arizona Cardinals",
+      "New Orleans Saints",
+      "St. Louis Rams"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-147",
+    "prompt": "Which team did the Baltimore Ravens defeat in Super Bowl XLVII (2013)?",
+    "options": [
+      "Washington Redskins",
+      "Cincinnati Bengals",
+      "San Francisco 49ers",
+      "Philadelphia Eagles"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-148",
+    "prompt": "Which team did the New York Giants defeat in Super Bowl XLVI (2012)?",
+    "options": [
+      "Carolina Panthers",
+      "New England Patriots",
+      "Washington Redskins",
+      "Tampa Bay Buccaneers"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-149",
+    "prompt": "Which team did the Green Bay Packers defeat in Super Bowl XLV (2011)?",
+    "options": [
+      "Arizona Cardinals",
+      "Pittsburgh Steelers",
+      "Washington Redskins",
+      "Tampa Bay Buccaneers"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-150",
+    "prompt": "Which team did the New Orleans Saints defeat in Super Bowl XLIV (2010)?",
+    "options": [
+      "St. Louis Rams",
+      "Tampa Bay Buccaneers",
+      "Indianapolis Colts",
+      "Los Angeles Rams"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-151",
+    "prompt": "Which team did the Pittsburgh Steelers defeat in Super Bowl XLIII (2009)?",
+    "options": [
+      "New England Patriots",
+      "Denver Broncos",
+      "Oakland Raiders",
+      "Arizona Cardinals"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-152",
+    "prompt": "Which team did the New York Giants defeat in Super Bowl XLII (2008)?",
+    "options": [
+      "Los Angeles Rams",
+      "New England Patriots",
+      "Tennessee Titans",
+      "Baltimore Ravens"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-153",
+    "prompt": "Which team did the Indianapolis Colts defeat in Super Bowl XLI (2007)?",
+    "options": [
+      "Chicago Bears",
+      "Los Angeles Rams",
+      "Tennessee Titans",
+      "New England Patriots"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-154",
+    "prompt": "Which team did the Pittsburgh Steelers defeat in Super Bowl XL (2006)?",
+    "options": [
+      "Cincinnati Bengals",
+      "Kansas City Chiefs",
+      "Seattle Seahawks",
+      "Philadelphia Eagles"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-155",
+    "prompt": "Which team did the New England Patriots defeat in Super Bowl XXXIX (2005)?",
+    "options": [
+      "Baltimore Ravens",
+      "Oakland Raiders",
+      "New England Patriots",
+      "Philadelphia Eagles"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-156",
+    "prompt": "Which team did the New England Patriots defeat in Super Bowl XXXVIII (2004)?",
+    "options": [
+      "Cincinnati Bengals",
+      "San Diego Chargers",
+      "Carolina Panthers",
+      "San Francisco 49ers"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-157",
+    "prompt": "Which team did the Tampa Bay Buccaneers defeat in Super Bowl XXXVII (2003)?",
+    "options": [
+      "Oakland Raiders",
+      "Cincinnati Bengals",
+      "Seattle Seahawks",
+      "New York Giants"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-158",
+    "prompt": "Which team did the New England Patriots defeat in Super Bowl XXXVI (2002)?",
+    "options": [
+      "Oakland Raiders",
+      "Seattle Seahawks",
+      "Tennessee Titans",
+      "St. Louis Rams"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-159",
+    "prompt": "Which team did the Baltimore Ravens defeat in Super Bowl XXXV (2001)?",
+    "options": [
+      "Cincinnati Bengals",
+      "Oakland Raiders",
+      "Buffalo Bills",
+      "New York Giants"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-160",
+    "prompt": "Which team did the St. Louis Rams defeat in Super Bowl XXXIV (2000)?",
+    "options": [
+      "Tennessee Titans",
+      "Indianapolis Colts",
+      "New England Patriots",
+      "Washington Redskins"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-161",
+    "prompt": "Which team did the Denver Broncos defeat in Super Bowl XXXIII (1999)?",
+    "options": [
+      "San Diego Chargers",
+      "Atlanta Falcons",
+      "Oakland Raiders",
+      "St. Louis Rams"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-162",
+    "prompt": "Which team did the Denver Broncos defeat in Super Bowl XXXII (1998)?",
+    "options": [
+      "Baltimore Ravens",
+      "Tennessee Titans",
+      "Chicago Bears",
+      "Green Bay Packers"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-163",
+    "prompt": "Which team did the Green Bay Packers defeat in Super Bowl XXXI (1997)?",
+    "options": [
+      "New England Patriots",
+      "Pittsburgh Steelers",
+      "Chicago Bears",
+      "Atlanta Falcons"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-164",
+    "prompt": "Which team did the Dallas Cowboys defeat in Super Bowl XXX (1996)?",
+    "options": [
+      "Pittsburgh Steelers",
+      "Atlanta Falcons",
+      "Green Bay Packers",
+      "San Diego Chargers"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-165",
+    "prompt": "Which team did the San Francisco 49ers defeat in Super Bowl XXIX (1995)?",
+    "options": [
+      "New York Giants",
+      "San Diego Chargers",
+      "Baltimore Ravens",
+      "Los Angeles Rams"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-166",
+    "prompt": "Which team did the Dallas Cowboys defeat in Super Bowl XXVIII (1994)?",
+    "options": [
+      "Tennessee Titans",
+      "New York Giants",
+      "Buffalo Bills",
+      "Cincinnati Bengals"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-167",
+    "prompt": "Which team did the Dallas Cowboys defeat in Super Bowl XXVII (1993)?",
+    "options": [
+      "Buffalo Bills",
+      "New Orleans Saints",
+      "Tennessee Titans",
+      "Carolina Panthers"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-168",
+    "prompt": "Which team did the Washington Redskins defeat in Super Bowl XXVI (1992)?",
+    "options": [
+      "New Orleans Saints",
+      "Kansas City Chiefs",
+      "Indianapolis Colts",
+      "Buffalo Bills"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-169",
+    "prompt": "Which team did the New York Giants defeat in Super Bowl XXV (1991)?",
+    "options": [
+      "Buffalo Bills",
+      "Tennessee Titans",
+      "San Diego Chargers",
+      "Washington Redskins"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-170",
+    "prompt": "Which team did the San Francisco 49ers defeat in Super Bowl XXIV (1990)?",
+    "options": [
+      "Chicago Bears",
+      "Denver Broncos",
+      "Washington Redskins",
+      "Buffalo Bills"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-171",
+    "prompt": "Which team did the San Francisco 49ers defeat in Super Bowl XXIII (1989)?",
+    "options": [
+      "Cincinnati Bengals",
+      "New York Giants",
+      "St. Louis Rams",
+      "New Orleans Saints"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-172",
+    "prompt": "Which team did the Washington Redskins defeat in Super Bowl XXII (1988)?",
+    "options": [
+      "Cincinnati Bengals",
+      "Dallas Cowboys",
+      "Kansas City Chiefs",
+      "Denver Broncos"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-173",
+    "prompt": "Which team did the New York Giants defeat in Super Bowl XXI (1987)?",
+    "options": [
+      "Atlanta Falcons",
+      "Tennessee Titans",
+      "Denver Broncos",
+      "Cincinnati Bengals"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-174",
+    "prompt": "Which team did the Chicago Bears defeat in Super Bowl XX (1986)?",
+    "options": [
+      "Cincinnati Bengals",
+      "New England Patriots",
+      "Tennessee Titans",
+      "Dallas Cowboys"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-175",
+    "prompt": "Who was named Super Bowl LX MVP (2026)?",
+    "options": [
+      "Santonio Holmes",
+      "Emmitt Smith",
+      "Troy Aikman",
+      "Kenneth Walker III"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-176",
+    "prompt": "Who was named Super Bowl LIX MVP (2025)?",
+    "options": [
+      "Joe Flacco",
+      "Drew Brees",
+      "Joe Montana",
+      "Jalen Hurts"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-177",
+    "prompt": "Who was named Super Bowl LVIII MVP (2024)?",
+    "options": [
+      "Drew Brees",
+      "Ray Lewis",
+      "Patrick Mahomes",
+      "John Elway"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-178",
+    "prompt": "Who was named Super Bowl LVII MVP (2023)?",
+    "options": [
+      "Ottis Anderson",
+      "Joe Flacco",
+      "Doug Williams",
+      "Patrick Mahomes"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-179",
+    "prompt": "Who was named Super Bowl LVI MVP (2022)?",
+    "options": [
+      "Hines Ward",
+      "Julian Edelman",
+      "Dexter Jackson",
+      "Cooper Kupp"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-180",
+    "prompt": "Who was named Super Bowl LV MVP (2021)?",
+    "options": [
+      "Deion Branch",
+      "Joe Montana",
+      "Tom Brady",
+      "Ray Lewis"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-181",
+    "prompt": "Who was named Super Bowl LIV MVP (2020)?",
+    "options": [
+      "Jerry Rice",
+      "Patrick Mahomes",
+      "Malcolm Smith",
+      "Jalen Hurts"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-182",
+    "prompt": "Who was named Super Bowl LIII MVP (2019)?",
+    "options": [
+      "Aaron Rodgers",
+      "Kenneth Walker III",
+      "Ray Lewis",
+      "Julian Edelman"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-183",
+    "prompt": "Who was named Super Bowl LII MVP (2018)?",
+    "options": [
+      "Richard Dent",
+      "Eli Manning",
+      "Joe Montana",
+      "Nick Foles"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-184",
+    "prompt": "Who was named Super Bowl LI MVP (2017)?",
+    "options": [
+      "Tom Brady",
+      "Kenneth Walker III",
+      "Phil Simms",
+      "Hines Ward"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-185",
+    "prompt": "Who was named Super Bowl 50 MVP (2016)?",
+    "options": [
+      "Von Miller",
+      "Patrick Mahomes",
+      "Ottis Anderson",
+      "John Elway"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-186",
+    "prompt": "Who was named Super Bowl XLIX MVP (2015)?",
+    "options": [
+      "Santonio Holmes",
+      "Larry Brown",
+      "Tom Brady",
+      "Terrell Davis"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-187",
+    "prompt": "Who was named Super Bowl XLVIII MVP (2014)?",
+    "options": [
+      "Mark Rypien",
+      "Doug Williams",
+      "Malcolm Smith",
+      "Ottis Anderson"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-188",
+    "prompt": "Who was named Super Bowl XLVII MVP (2013)?",
+    "options": [
+      "Eli Manning",
+      "Steve Young",
+      "Joe Flacco",
+      "Larry Brown"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-189",
+    "prompt": "Who was named Super Bowl XLVI MVP (2012)?",
+    "options": [
+      "Julian Edelman",
+      "Aaron Rodgers",
+      "Mark Rypien",
+      "Eli Manning"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-190",
+    "prompt": "Who was named Super Bowl XLV MVP (2011)?",
+    "options": [
+      "Aaron Rodgers",
+      "Deion Branch",
+      "Jerry Rice",
+      "Kenneth Walker III"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-191",
+    "prompt": "Who was named Super Bowl XLIV MVP (2010)?",
+    "options": [
+      "Jalen Hurts",
+      "Drew Brees",
+      "Emmitt Smith",
+      "Desmond Howard"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-192",
+    "prompt": "Who was named Super Bowl XLIII MVP (2009)?",
+    "options": [
+      "Patrick Mahomes",
+      "Eli Manning",
+      "Terrell Davis",
+      "Santonio Holmes"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-193",
+    "prompt": "Who was named Super Bowl XLII MVP (2008)?",
+    "options": [
+      "Desmond Howard",
+      "Ottis Anderson",
+      "Eli Manning",
+      "Richard Dent"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-194",
+    "prompt": "Who was named Super Bowl XLI MVP (2007)?",
+    "options": [
+      "Hines Ward",
+      "Jerry Rice",
+      "Richard Dent",
+      "Peyton Manning"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-195",
+    "prompt": "Who was named Super Bowl XL MVP (2006)?",
+    "options": [
+      "Dexter Jackson",
+      "Hines Ward",
+      "Ottis Anderson",
+      "Mark Rypien"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-196",
+    "prompt": "Who was named Super Bowl XXXIX MVP (2005)?",
+    "options": [
+      "Jerry Rice",
+      "Joe Montana",
+      "Doug Williams",
+      "Deion Branch"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-197",
+    "prompt": "Who was named Super Bowl XXXVIII MVP (2004)?",
+    "options": [
+      "Jalen Hurts",
+      "Hines Ward",
+      "Tom Brady",
+      "Malcolm Smith"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-198",
+    "prompt": "Who was named Super Bowl XXXVII MVP (2003)?",
+    "options": [
+      "Dexter Jackson",
+      "Emmitt Smith",
+      "Deion Branch",
+      "Larry Brown"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-199",
+    "prompt": "Who was named Super Bowl XXXVI MVP (2002)?",
+    "options": [
+      "Drew Brees",
+      "Cooper Kupp",
+      "Santonio Holmes",
+      "Tom Brady"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-200",
+    "prompt": "Who was named Super Bowl XXXV MVP (2001)?",
+    "options": [
+      "Phil Simms",
+      "Deion Branch",
+      "Ray Lewis",
+      "Terrell Davis"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-201",
+    "prompt": "Who was named Super Bowl XXXIV MVP (2000)?",
+    "options": [
+      "Kurt Warner",
+      "Jalen Hurts",
+      "Patrick Mahomes",
+      "Santonio Holmes"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-202",
+    "prompt": "Who was named Super Bowl XXXIII MVP (1999)?",
+    "options": [
+      "Eli Manning",
+      "Ottis Anderson",
+      "Cooper Kupp",
+      "John Elway"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-203",
+    "prompt": "Who was named Super Bowl XXXII MVP (1998)?",
+    "options": [
+      "Peyton Manning",
+      "Mark Rypien",
+      "Terrell Davis",
+      "John Elway"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-204",
+    "prompt": "Who was named Super Bowl XXXI MVP (1997)?",
+    "options": [
+      "Joe Flacco",
+      "Jerry Rice",
+      "Doug Williams",
+      "Desmond Howard"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-205",
+    "prompt": "Who was named Super Bowl XXX MVP (1996)?",
+    "options": [
+      "Larry Brown",
+      "Ottis Anderson",
+      "Troy Aikman",
+      "Doug Williams"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-206",
+    "prompt": "Who was named Super Bowl XXIX MVP (1995)?",
+    "options": [
+      "Steve Young",
+      "Joe Montana",
+      "John Elway",
+      "Deion Branch"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-207",
+    "prompt": "Who was named Super Bowl XXVIII MVP (1994)?",
+    "options": [
+      "Dexter Jackson",
+      "Nick Foles",
+      "Emmitt Smith",
+      "Jerry Rice"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-208",
+    "prompt": "Who was named Super Bowl XXVII MVP (1993)?",
+    "options": [
+      "Jalen Hurts",
+      "Ray Lewis",
+      "Troy Aikman",
+      "Joe Flacco"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-209",
+    "prompt": "Who was named Super Bowl XXVI MVP (1992)?",
+    "options": [
+      "Ray Lewis",
+      "Ottis Anderson",
+      "Hines Ward",
+      "Mark Rypien"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-210",
+    "prompt": "Who was named Super Bowl XXV MVP (1991)?",
+    "options": [
+      "Ray Lewis",
+      "Kenneth Walker III",
+      "Ottis Anderson",
+      "Drew Brees"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-211",
+    "prompt": "Who was named Super Bowl XXIV MVP (1990)?",
+    "options": [
+      "Drew Brees",
+      "Joe Montana",
+      "Desmond Howard",
+      "Jalen Hurts"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-212",
+    "prompt": "Who was named Super Bowl XXIII MVP (1989)?",
+    "options": [
+      "Joe Montana",
+      "Von Miller",
+      "Jerry Rice",
+      "Terrell Davis"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-213",
+    "prompt": "Who was named Super Bowl XXII MVP (1988)?",
+    "options": [
+      "Patrick Mahomes",
+      "Terrell Davis",
+      "Doug Williams",
+      "Deion Branch"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-214",
+    "prompt": "Who was named Super Bowl XXI MVP (1987)?",
+    "options": [
+      "Jerry Rice",
+      "Phil Simms",
+      "Tom Brady",
+      "Julian Edelman"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-215",
+    "prompt": "Who was named Super Bowl XX MVP (1986)?",
+    "options": [
+      "Joe Flacco",
+      "Kurt Warner",
+      "Richard Dent",
+      "Nick Foles"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-216",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 2025 season?",
+    "options": [
+      "Steve Young",
+      "Brett Favre",
+      "Matthew Stafford",
+      "Mark Moseley"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-217",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 2024 season?",
+    "options": [
+      "Brian Sipe",
+      "Josh Allen",
+      "Joe Theismann",
+      "Boomer Esiason"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-218",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 2023 season?",
+    "options": [
+      "Josh Allen",
+      "Marcus Allen",
+      "Lamar Jackson",
+      "Peyton Manning"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-219",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 2022 season?",
+    "options": [
+      "Terrell Davis",
+      "Patrick Mahomes",
+      "Tom Brady",
+      "Boomer Esiason"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-220",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 2021 season?",
+    "options": [
+      "Brian Sipe",
+      "Aaron Rodgers",
+      "Lawrence Taylor",
+      "Rich Gannon"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-221",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 2020 season?",
+    "options": [
+      "Adrian Peterson",
+      "Matthew Stafford",
+      "LaDainian Tomlinson",
+      "Aaron Rodgers"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-222",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 2019 season?",
+    "options": [
+      "Brett Favre",
+      "Shaun Alexander",
+      "Lamar Jackson",
+      "Mark Moseley"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-223",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 2018 season?",
+    "options": [
+      "Peyton Manning",
+      "Ken Anderson",
+      "Patrick Mahomes",
+      "Kurt Warner"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-224",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 2017 season?",
+    "options": [
+      "Dan Marino",
+      "Patrick Mahomes",
+      "Tom Brady",
+      "Thurman Thomas"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-225",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 2016 season?",
+    "options": [
+      "Ken Anderson",
+      "Adrian Peterson",
+      "Matt Ryan",
+      "Dan Marino"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-226",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 2015 season?",
+    "options": [
+      "Matt Ryan",
+      "Tom Brady",
+      "Cam Newton",
+      "Emmitt Smith"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-227",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 2014 season?",
+    "options": [
+      "Brett Favre",
+      "Josh Allen",
+      "Aaron Rodgers",
+      "Mark Moseley"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-228",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 2013 season?",
+    "options": [
+      "Kurt Warner",
+      "Joe Montana",
+      "Adrian Peterson",
+      "Peyton Manning"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-229",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 2012 season?",
+    "options": [
+      "Aaron Rodgers",
+      "Peyton Manning",
+      "Ken Anderson",
+      "Adrian Peterson"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-230",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 2011 season?",
+    "options": [
+      "Joe Theismann",
+      "Aaron Rodgers",
+      "Kurt Warner",
+      "Mark Moseley"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-231",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 2010 season?",
+    "options": [
+      "Marshall Faulk",
+      "Tom Brady",
+      "Lawrence Taylor",
+      "Brian Sipe"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-232",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 2009 season?",
+    "options": [
+      "Mark Moseley",
+      "Matthew Stafford",
+      "Peyton Manning",
+      "Rich Gannon"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-233",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 2008 season?",
+    "options": [
+      "LaDainian Tomlinson",
+      "Patrick Mahomes",
+      "Brett Favre",
+      "Peyton Manning"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-234",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 2007 season?",
+    "options": [
+      "Shaun Alexander",
+      "Mark Moseley",
+      "Tom Brady",
+      "Matt Ryan"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-235",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 2006 season?",
+    "options": [
+      "Brett Favre",
+      "Boomer Esiason",
+      "LaDainian Tomlinson",
+      "Peyton Manning"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-236",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 2005 season?",
+    "options": [
+      "Shaun Alexander",
+      "Emmitt Smith",
+      "Brett Favre",
+      "LaDainian Tomlinson"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-237",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 2004 season?",
+    "options": [
+      "John Elway",
+      "Peyton Manning",
+      "Josh Allen",
+      "Tom Brady"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-238",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 2002 season?",
+    "options": [
+      "Rich Gannon",
+      "Patrick Mahomes",
+      "Cam Newton",
+      "John Elway"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-239",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 2001 season?",
+    "options": [
+      "Kurt Warner",
+      "Matthew Stafford",
+      "Emmitt Smith",
+      "Shaun Alexander"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-240",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 2000 season?",
+    "options": [
+      "Aaron Rodgers",
+      "Joe Theismann",
+      "Marshall Faulk",
+      "Rich Gannon"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-241",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 1999 season?",
+    "options": [
+      "Mark Moseley",
+      "Kurt Warner",
+      "Adrian Peterson",
+      "Peyton Manning"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-242",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 1998 season?",
+    "options": [
+      "Lamar Jackson",
+      "Marcus Allen",
+      "Shaun Alexander",
+      "Terrell Davis"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-243",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 1996 season?",
+    "options": [
+      "Brett Favre",
+      "Steve Young",
+      "Boomer Esiason",
+      "Brian Sipe"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-244",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 1995 season?",
+    "options": [
+      "Aaron Rodgers",
+      "Brett Favre",
+      "Brian Sipe",
+      "Thurman Thomas"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-245",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 1994 season?",
+    "options": [
+      "LaDainian Tomlinson",
+      "Emmitt Smith",
+      "Steve Young",
+      "Ken Anderson"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-246",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 1993 season?",
+    "options": [
+      "Marshall Faulk",
+      "Emmitt Smith",
+      "Joe Theismann",
+      "Josh Allen"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-247",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 1992 season?",
+    "options": [
+      "Mark Moseley",
+      "Joe Theismann",
+      "Tom Brady",
+      "Steve Young"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-248",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 1991 season?",
+    "options": [
+      "Thurman Thomas",
+      "Brett Favre",
+      "Adrian Peterson",
+      "Terrell Davis"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-249",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 1990 season?",
+    "options": [
+      "Joe Montana",
+      "Tom Brady",
+      "Rich Gannon",
+      "Marcus Allen"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-250",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 1989 season?",
+    "options": [
+      "Mark Moseley",
+      "Adrian Peterson",
+      "Marcus Allen",
+      "Joe Montana"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-251",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 1988 season?",
+    "options": [
+      "Tom Brady",
+      "Boomer Esiason",
+      "LaDainian Tomlinson",
+      "Ken Anderson"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-252",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 1987 season?",
+    "options": [
+      "Patrick Mahomes",
+      "Terrell Davis",
+      "Shaun Alexander",
+      "John Elway"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-253",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 1986 season?",
+    "options": [
+      "Boomer Esiason",
+      "Rich Gannon",
+      "Lawrence Taylor",
+      "Matthew Stafford"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-254",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 1985 season?",
+    "options": [
+      "Rich Gannon",
+      "Joe Montana",
+      "Marcus Allen",
+      "Steve Young"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-255",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 1984 season?",
+    "options": [
+      "Rich Gannon",
+      "Matthew Stafford",
+      "Dan Marino",
+      "Thurman Thomas"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-256",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 1983 season?",
+    "options": [
+      "Kurt Warner",
+      "Joe Theismann",
+      "Josh Allen",
+      "Lamar Jackson"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-257",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 1982 season?",
+    "options": [
+      "Matthew Stafford",
+      "Mark Moseley",
+      "Shaun Alexander",
+      "Kurt Warner"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-258",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 1981 season?",
+    "options": [
+      "Shaun Alexander",
+      "Kurt Warner",
+      "Ken Anderson",
+      "Matt Ryan"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-259",
+    "prompt": "Who won the AP NFL Most Valuable Player (MVP) award for the 1980 season?",
+    "options": [
+      "Brian Sipe",
+      "Patrick Mahomes",
+      "Dan Marino",
+      "John Elway"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-260",
+    "prompt": "Which team did 2025 AP NFL MVP Matthew Stafford play for during that season?",
+    "options": [
+      "Minnesota Vikings",
+      "New England Patriots",
+      "Los Angeles Rams",
+      "Denver Broncos"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-261",
+    "prompt": "Which team did 2024 AP NFL MVP Josh Allen play for during that season?",
+    "options": [
+      "Baltimore Ravens",
+      "Buffalo Bills",
+      "Atlanta Falcons",
+      "San Diego Chargers"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-262",
+    "prompt": "Which team did 2023 AP NFL MVP Lamar Jackson play for during that season?",
+    "options": [
+      "Denver Broncos",
+      "San Diego Chargers",
+      "Baltimore Ravens",
+      "Oakland Raiders"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-263",
+    "prompt": "Which team did 2022 AP NFL MVP Patrick Mahomes play for during that season?",
+    "options": [
+      "Kansas City Chiefs",
+      "Cincinnati Bengals",
+      "St. Louis Rams",
+      "New England Patriots"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-264",
+    "prompt": "Which team did 2021 AP NFL MVP Aaron Rodgers play for during that season?",
+    "options": [
+      "Denver Broncos",
+      "San Francisco 49ers",
+      "Los Angeles Raiders",
+      "Green Bay Packers"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-265",
+    "prompt": "Which team did 2020 AP NFL MVP Aaron Rodgers play for during that season?",
+    "options": [
+      "New England Patriots",
+      "Green Bay Packers",
+      "Minnesota Vikings",
+      "San Francisco 49ers"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-266",
+    "prompt": "Which team did 2019 AP NFL MVP Lamar Jackson play for during that season?",
+    "options": [
+      "Indianapolis Colts",
+      "Green Bay Packers",
+      "Oakland Raiders",
+      "Baltimore Ravens"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-267",
+    "prompt": "Which team did 2018 AP NFL MVP Patrick Mahomes play for during that season?",
+    "options": [
+      "Carolina Panthers",
+      "Buffalo Bills",
+      "Green Bay Packers",
+      "Kansas City Chiefs"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-268",
+    "prompt": "Which team did 2017 AP NFL MVP Tom Brady play for during that season?",
+    "options": [
+      "Carolina Panthers",
+      "New England Patriots",
+      "New York Giants",
+      "Baltimore Ravens"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-269",
+    "prompt": "Which team did 2016 AP NFL MVP Matt Ryan play for during that season?",
+    "options": [
+      "Atlanta Falcons",
+      "San Francisco 49ers",
+      "Oakland Raiders",
+      "Washington Redskins"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-270",
+    "prompt": "Which team did 2015 AP NFL MVP Cam Newton play for during that season?",
+    "options": [
+      "New York Giants",
+      "St. Louis Rams",
+      "Kansas City Chiefs",
+      "Carolina Panthers"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-271",
+    "prompt": "Which team did 2014 AP NFL MVP Aaron Rodgers play for during that season?",
+    "options": [
+      "Los Angeles Raiders",
+      "Indianapolis Colts",
+      "Green Bay Packers",
+      "Carolina Panthers"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-272",
+    "prompt": "Which team did 2013 AP NFL MVP Peyton Manning play for during that season?",
+    "options": [
+      "Cleveland Browns",
+      "Denver Broncos",
+      "Carolina Panthers",
+      "Washington Redskins"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-273",
+    "prompt": "Which team did 2012 AP NFL MVP Adrian Peterson play for during that season?",
+    "options": [
+      "Minnesota Vikings",
+      "Los Angeles Raiders",
+      "Los Angeles Rams",
+      "Indianapolis Colts"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-274",
+    "prompt": "Which team did 2011 AP NFL MVP Aaron Rodgers play for during that season?",
+    "options": [
+      "Miami Dolphins",
+      "Dallas Cowboys",
+      "Kansas City Chiefs",
+      "Green Bay Packers"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-275",
+    "prompt": "Which team did 2010 AP NFL MVP Tom Brady play for during that season?",
+    "options": [
+      "Cleveland Browns",
+      "Cincinnati Bengals",
+      "New England Patriots",
+      "Los Angeles Rams"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-276",
+    "prompt": "Which team did 2009 AP NFL MVP Peyton Manning play for during that season?",
+    "options": [
+      "Denver Broncos",
+      "New England Patriots",
+      "San Diego Chargers",
+      "Indianapolis Colts"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-277",
+    "prompt": "Which team did 2008 AP NFL MVP Peyton Manning play for during that season?",
+    "options": [
+      "Indianapolis Colts",
+      "Green Bay Packers",
+      "Denver Broncos",
+      "San Diego Chargers"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-278",
+    "prompt": "Which team did 2007 AP NFL MVP Tom Brady play for during that season?",
+    "options": [
+      "Minnesota Vikings",
+      "New England Patriots",
+      "Cincinnati Bengals",
+      "Green Bay Packers"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-279",
+    "prompt": "Which team did 2006 AP NFL MVP LaDainian Tomlinson play for during that season?",
+    "options": [
+      "Minnesota Vikings",
+      "Indianapolis Colts",
+      "Green Bay Packers",
+      "San Diego Chargers"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-280",
+    "prompt": "Which team did 2005 AP NFL MVP Shaun Alexander play for during that season?",
+    "options": [
+      "Indianapolis Colts",
+      "Seattle Seahawks",
+      "Washington Redskins",
+      "Cincinnati Bengals"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-281",
+    "prompt": "Which team did 2004 AP NFL MVP Peyton Manning play for during that season?",
+    "options": [
+      "Los Angeles Raiders",
+      "Washington Redskins",
+      "Indianapolis Colts",
+      "Carolina Panthers"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-282",
+    "prompt": "Which team did 2002 AP NFL MVP Rich Gannon play for during that season?",
+    "options": [
+      "Green Bay Packers",
+      "Buffalo Bills",
+      "Oakland Raiders",
+      "St. Louis Rams"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-283",
+    "prompt": "Which team did 2001 AP NFL MVP Kurt Warner play for during that season?",
+    "options": [
+      "Washington Redskins",
+      "St. Louis Rams",
+      "Kansas City Chiefs",
+      "Minnesota Vikings"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-284",
+    "prompt": "Which team did 2000 AP NFL MVP Marshall Faulk play for during that season?",
+    "options": [
+      "Carolina Panthers",
+      "Miami Dolphins",
+      "St. Louis Rams",
+      "Atlanta Falcons"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-285",
+    "prompt": "Which team did 1999 AP NFL MVP Kurt Warner play for during that season?",
+    "options": [
+      "Buffalo Bills",
+      "St. Louis Rams",
+      "Carolina Panthers",
+      "Oakland Raiders"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-286",
+    "prompt": "Which team did 1998 AP NFL MVP Terrell Davis play for during that season?",
+    "options": [
+      "Denver Broncos",
+      "San Diego Chargers",
+      "Oakland Raiders",
+      "Carolina Panthers"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-287",
+    "prompt": "Which team did 1996 AP NFL MVP Brett Favre play for during that season?",
+    "options": [
+      "Green Bay Packers",
+      "New York Giants",
+      "St. Louis Rams",
+      "Denver Broncos"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-288",
+    "prompt": "Which team did 1995 AP NFL MVP Brett Favre play for during that season?",
+    "options": [
+      "Cleveland Browns",
+      "Washington Redskins",
+      "Minnesota Vikings",
+      "Green Bay Packers"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-289",
+    "prompt": "Which team did 1994 AP NFL MVP Steve Young play for during that season?",
+    "options": [
+      "Seattle Seahawks",
+      "Atlanta Falcons",
+      "San Francisco 49ers",
+      "Minnesota Vikings"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-290",
+    "prompt": "Which team did 1993 AP NFL MVP Emmitt Smith play for during that season?",
+    "options": [
+      "Carolina Panthers",
+      "Dallas Cowboys",
+      "Buffalo Bills",
+      "St. Louis Rams"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-291",
+    "prompt": "Which team did 1992 AP NFL MVP Steve Young play for during that season?",
+    "options": [
+      "New York Giants",
+      "San Francisco 49ers",
+      "Seattle Seahawks",
+      "Atlanta Falcons"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-292",
+    "prompt": "Which team did 1991 AP NFL MVP Thurman Thomas play for during that season?",
+    "options": [
+      "Buffalo Bills",
+      "Kansas City Chiefs",
+      "Green Bay Packers",
+      "Dallas Cowboys"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-293",
+    "prompt": "Which team did 1990 AP NFL MVP Joe Montana play for during that season?",
+    "options": [
+      "Seattle Seahawks",
+      "San Francisco 49ers",
+      "Los Angeles Rams",
+      "Cleveland Browns"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-294",
+    "prompt": "Which team did 1989 AP NFL MVP Joe Montana play for during that season?",
+    "options": [
+      "Cincinnati Bengals",
+      "San Francisco 49ers",
+      "Indianapolis Colts",
+      "Miami Dolphins"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-295",
+    "prompt": "Which team did 1988 AP NFL MVP Boomer Esiason play for during that season?",
+    "options": [
+      "Cincinnati Bengals",
+      "Dallas Cowboys",
+      "Green Bay Packers",
+      "Atlanta Falcons"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-296",
+    "prompt": "Which team did 1987 AP NFL MVP John Elway play for during that season?",
+    "options": [
+      "Cleveland Browns",
+      "Kansas City Chiefs",
+      "Denver Broncos",
+      "Atlanta Falcons"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-297",
+    "prompt": "Which team did 1986 AP NFL MVP Lawrence Taylor play for during that season?",
+    "options": [
+      "St. Louis Rams",
+      "Denver Broncos",
+      "Kansas City Chiefs",
+      "New York Giants"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-298",
+    "prompt": "Which team did 1985 AP NFL MVP Marcus Allen play for during that season?",
+    "options": [
+      "Minnesota Vikings",
+      "Dallas Cowboys",
+      "Los Angeles Raiders",
+      "Green Bay Packers"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-299",
+    "prompt": "Which team did 1984 AP NFL MVP Dan Marino play for during that season?",
+    "options": [
+      "Atlanta Falcons",
+      "San Diego Chargers",
+      "St. Louis Rams",
+      "Miami Dolphins"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-300",
+    "prompt": "Which team did 1983 AP NFL MVP Joe Theismann play for during that season?",
+    "options": [
+      "Washington Redskins",
+      "San Francisco 49ers",
+      "Miami Dolphins",
+      "Los Angeles Raiders"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-301",
+    "prompt": "Which team did 1982 AP NFL MVP Mark Moseley play for during that season?",
+    "options": [
+      "Washington Redskins",
+      "Kansas City Chiefs",
+      "Minnesota Vikings",
+      "Miami Dolphins"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-302",
+    "prompt": "Which team did 1981 AP NFL MVP Ken Anderson play for during that season?",
+    "options": [
+      "San Francisco 49ers",
+      "Dallas Cowboys",
+      "Cincinnati Bengals",
+      "New York Giants"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-303",
+    "prompt": "Which team did 1980 AP NFL MVP Brian Sipe play for during that season?",
+    "options": [
+      "Cleveland Browns",
+      "Green Bay Packers",
+      "New York Giants",
+      "Buffalo Bills"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-304",
+    "prompt": "Who was selected 1st overall in the 2025 NFL Draft?",
+    "options": [
+      "Jared Goff",
+      "Caleb Williams",
+      "Cam Ward",
+      "Myles Garrett"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-305",
+    "prompt": "Who was selected 1st overall in the 2024 NFL Draft?",
+    "options": [
+      "Joe Burrow",
+      "Caleb Williams",
+      "Myles Garrett",
+      "Matthew Stafford"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-306",
+    "prompt": "Who was selected 1st overall in the 2023 NFL Draft?",
+    "options": [
+      "Eric Fisher",
+      "Myles Garrett",
+      "Peyton Manning",
+      "Bryce Young"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-307",
+    "prompt": "Who was selected 1st overall in the 2022 NFL Draft?",
+    "options": [
+      "Travon Walker",
+      "Peyton Manning",
+      "Myles Garrett",
+      "Baker Mayfield"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-308",
+    "prompt": "Who was selected 1st overall in the 2021 NFL Draft?",
+    "options": [
+      "Trevor Lawrence",
+      "Michael Vick",
+      "Jake Long",
+      "Jameis Winston"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-309",
+    "prompt": "Who was selected 1st overall in the 2020 NFL Draft?",
+    "options": [
+      "Mario Williams",
+      "Trevor Lawrence",
+      "Eli Manning",
+      "Joe Burrow"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-310",
+    "prompt": "Who was selected 1st overall in the 2019 NFL Draft?",
+    "options": [
+      "Kyler Murray",
+      "Matthew Stafford",
+      "Carson Palmer",
+      "Mario Williams"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-311",
+    "prompt": "Who was selected 1st overall in the 2018 NFL Draft?",
+    "options": [
+      "Baker Mayfield",
+      "Andrew Luck",
+      "Jadeveon Clowney",
+      "Cam Ward"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-312",
+    "prompt": "Who was selected 1st overall in the 2017 NFL Draft?",
+    "options": [
+      "Jake Long",
+      "Cam Newton",
+      "Bryce Young",
+      "Myles Garrett"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-313",
+    "prompt": "Who was selected 1st overall in the 2016 NFL Draft?",
+    "options": [
+      "Mario Williams",
+      "Eric Fisher",
+      "Alex Smith",
+      "Jared Goff"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-314",
+    "prompt": "Who was selected 1st overall in the 2015 NFL Draft?",
+    "options": [
+      "Michael Vick",
+      "Jameis Winston",
+      "Cam Newton",
+      "Jake Long"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-315",
+    "prompt": "Who was selected 1st overall in the 2014 NFL Draft?",
+    "options": [
+      "Bryce Young",
+      "Carson Palmer",
+      "Sam Bradford",
+      "Jadeveon Clowney"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-316",
+    "prompt": "Who was selected 1st overall in the 2013 NFL Draft?",
+    "options": [
+      "Tim Couch",
+      "Eric Fisher",
+      "Myles Garrett",
+      "Eli Manning"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-317",
+    "prompt": "Who was selected 1st overall in the 2012 NFL Draft?",
+    "options": [
+      "Eli Manning",
+      "Andrew Luck",
+      "Carson Palmer",
+      "Kyler Murray"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-318",
+    "prompt": "Who was selected 1st overall in the 2011 NFL Draft?",
+    "options": [
+      "Cam Newton",
+      "Caleb Williams",
+      "Joe Burrow",
+      "Ki-Jana Carter"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-319",
+    "prompt": "Who was selected 1st overall in the 2010 NFL Draft?",
+    "options": [
+      "Andrew Luck",
+      "Sam Bradford",
+      "Ki-Jana Carter",
+      "Caleb Williams"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-320",
+    "prompt": "Who was selected 1st overall in the 2009 NFL Draft?",
+    "options": [
+      "Matthew Stafford",
+      "David Carr",
+      "Jake Long",
+      "Baker Mayfield"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-321",
+    "prompt": "Who was selected 1st overall in the 2008 NFL Draft?",
+    "options": [
+      "Tim Couch",
+      "Jake Long",
+      "Matthew Stafford",
+      "Courtney Brown"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-322",
+    "prompt": "Who was selected 1st overall in the 2007 NFL Draft?",
+    "options": [
+      "Carson Palmer",
+      "Jadeveon Clowney",
+      "JaMarcus Russell",
+      "Mario Williams"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-323",
+    "prompt": "Who was selected 1st overall in the 2006 NFL Draft?",
+    "options": [
+      "Michael Vick",
+      "Mario Williams",
+      "Jadeveon Clowney",
+      "Caleb Williams"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-324",
+    "prompt": "Who was selected 1st overall in the 2005 NFL Draft?",
+    "options": [
+      "Jadeveon Clowney",
+      "Alex Smith",
+      "Orlando Pace",
+      "Cam Newton"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-325",
+    "prompt": "Who was selected 1st overall in the 2004 NFL Draft?",
+    "options": [
+      "Matthew Stafford",
+      "Joe Burrow",
+      "Eric Fisher",
+      "Eli Manning"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-326",
+    "prompt": "Who was selected 1st overall in the 2003 NFL Draft?",
+    "options": [
+      "Orlando Pace",
+      "Carson Palmer",
+      "Jake Long",
+      "Courtney Brown"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-327",
+    "prompt": "Who was selected 1st overall in the 2002 NFL Draft?",
+    "options": [
+      "Eric Fisher",
+      "Caleb Williams",
+      "Eli Manning",
+      "David Carr"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-328",
+    "prompt": "Who was selected 1st overall in the 2001 NFL Draft?",
+    "options": [
+      "Myles Garrett",
+      "Michael Vick",
+      "Eric Fisher",
+      "Sam Bradford"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-329",
+    "prompt": "Who was selected 1st overall in the 2000 NFL Draft?",
+    "options": [
+      "Eric Fisher",
+      "Jadeveon Clowney",
+      "Courtney Brown",
+      "Alex Smith"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-330",
+    "prompt": "Who was selected 1st overall in the 1999 NFL Draft?",
+    "options": [
+      "Tim Couch",
+      "Jadeveon Clowney",
+      "Sam Bradford",
+      "Joe Burrow"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-331",
+    "prompt": "Who was selected 1st overall in the 1998 NFL Draft?",
+    "options": [
+      "Peyton Manning",
+      "Michael Vick",
+      "Cam Ward",
+      "Orlando Pace"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-332",
+    "prompt": "Who was selected 1st overall in the 1997 NFL Draft?",
+    "options": [
+      "Tim Couch",
+      "Orlando Pace",
+      "David Carr",
+      "Michael Vick"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-333",
+    "prompt": "Who was selected 1st overall in the 1996 NFL Draft?",
+    "options": [
+      "Peyton Manning",
+      "Keyshawn Johnson",
+      "Myles Garrett",
+      "Baker Mayfield"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-334",
+    "prompt": "Who was selected 1st overall in the 1995 NFL Draft?",
+    "options": [
+      "Jameis Winston",
+      "Jake Long",
+      "Ki-Jana Carter",
+      "Kyler Murray"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-335",
+    "prompt": "Which NFL team originally drafted Cam Ward 1st overall in 2025?",
+    "options": [
+      "Carolina Panthers",
+      "Tennessee Titans",
+      "Detroit Lions",
+      "San Francisco 49ers"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-336",
+    "prompt": "Which NFL team originally drafted Caleb Williams 1st overall in 2024?",
+    "options": [
+      "San Diego Chargers",
+      "New York Jets",
+      "Houston Texans",
+      "Chicago Bears"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-337",
+    "prompt": "Which NFL team originally drafted Bryce Young 1st overall in 2023?",
+    "options": [
+      "Los Angeles Rams",
+      "Kansas City Chiefs",
+      "Carolina Panthers",
+      "Cleveland Browns"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-338",
+    "prompt": "Which NFL team originally drafted Travon Walker 1st overall in 2022?",
+    "options": [
+      "Carolina Panthers",
+      "New York Jets",
+      "Houston Texans",
+      "Jacksonville Jaguars"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-339",
+    "prompt": "Which NFL team originally drafted Trevor Lawrence 1st overall in 2021?",
+    "options": [
+      "Jacksonville Jaguars",
+      "Tennessee Titans",
+      "Atlanta Falcons",
+      "Detroit Lions"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-340",
+    "prompt": "Which NFL team originally drafted Joe Burrow 1st overall in 2020?",
+    "options": [
+      "Atlanta Falcons",
+      "Cincinnati Bengals",
+      "Carolina Panthers",
+      "San Diego Chargers"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-341",
+    "prompt": "Which NFL team originally drafted Kyler Murray 1st overall in 2019?",
+    "options": [
+      "San Francisco 49ers",
+      "Cincinnati Bengals",
+      "Arizona Cardinals",
+      "Chicago Bears"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-342",
+    "prompt": "Which NFL team originally drafted Baker Mayfield 1st overall in 2018?",
+    "options": [
+      "Cleveland Browns",
+      "Kansas City Chiefs",
+      "Arizona Cardinals",
+      "Carolina Panthers"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-343",
+    "prompt": "Which NFL team originally drafted Myles Garrett 1st overall in 2017?",
+    "options": [
+      "Arizona Cardinals",
+      "Cincinnati Bengals",
+      "Miami Dolphins",
+      "Cleveland Browns"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-344",
+    "prompt": "Which NFL team originally drafted Jared Goff 1st overall in 2016?",
+    "options": [
+      "Los Angeles Rams",
+      "Carolina Panthers",
+      "Miami Dolphins",
+      "San Francisco 49ers"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-345",
+    "prompt": "Which NFL team originally drafted Jameis Winston 1st overall in 2015?",
+    "options": [
+      "Detroit Lions",
+      "Tampa Bay Buccaneers",
+      "San Diego Chargers",
+      "Tennessee Titans"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-346",
+    "prompt": "Which NFL team originally drafted Jadeveon Clowney 1st overall in 2014?",
+    "options": [
+      "Jacksonville Jaguars",
+      "Los Angeles Rams",
+      "Carolina Panthers",
+      "Houston Texans"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-347",
+    "prompt": "Which NFL team originally drafted Eric Fisher 1st overall in 2013?",
+    "options": [
+      "Los Angeles Rams",
+      "Atlanta Falcons",
+      "Kansas City Chiefs",
+      "San Francisco 49ers"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-348",
+    "prompt": "Which NFL team originally drafted Andrew Luck 1st overall in 2012?",
+    "options": [
+      "Indianapolis Colts",
+      "Atlanta Falcons",
+      "Cleveland Browns",
+      "Miami Dolphins"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-349",
+    "prompt": "Which NFL team originally drafted Cam Newton 1st overall in 2011?",
+    "options": [
+      "Tennessee Titans",
+      "Atlanta Falcons",
+      "Carolina Panthers",
+      "Tampa Bay Buccaneers"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-350",
+    "prompt": "Which NFL team originally drafted Sam Bradford 1st overall in 2010?",
+    "options": [
+      "Los Angeles Rams",
+      "Cincinnati Bengals",
+      "St. Louis Rams",
+      "Detroit Lions"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-351",
+    "prompt": "Which NFL team originally drafted Matthew Stafford 1st overall in 2009?",
+    "options": [
+      "Chicago Bears",
+      "Detroit Lions",
+      "Arizona Cardinals",
+      "Miami Dolphins"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-352",
+    "prompt": "Which NFL team originally drafted Jake Long 1st overall in 2008?",
+    "options": [
+      "St. Louis Rams",
+      "San Diego Chargers",
+      "Chicago Bears",
+      "Miami Dolphins"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-353",
+    "prompt": "Which NFL team originally drafted JaMarcus Russell 1st overall in 2007?",
+    "options": [
+      "Atlanta Falcons",
+      "Arizona Cardinals",
+      "Los Angeles Rams",
+      "Oakland Raiders"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-354",
+    "prompt": "Which NFL team originally drafted Mario Williams 1st overall in 2006?",
+    "options": [
+      "St. Louis Rams",
+      "Houston Texans",
+      "Cincinnati Bengals",
+      "Tennessee Titans"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-355",
+    "prompt": "Which NFL team originally drafted Alex Smith 1st overall in 2005?",
+    "options": [
+      "Carolina Panthers",
+      "Los Angeles Rams",
+      "Atlanta Falcons",
+      "San Francisco 49ers"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-356",
+    "prompt": "Which NFL team originally drafted Eli Manning 1st overall in 2004?",
+    "options": [
+      "San Diego Chargers",
+      "Miami Dolphins",
+      "Cincinnati Bengals",
+      "Atlanta Falcons"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-357",
+    "prompt": "Which NFL team originally drafted Carson Palmer 1st overall in 2003?",
+    "options": [
+      "Cincinnati Bengals",
+      "Tampa Bay Buccaneers",
+      "Houston Texans",
+      "Jacksonville Jaguars"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-358",
+    "prompt": "Which NFL team originally drafted David Carr 1st overall in 2002?",
+    "options": [
+      "Houston Texans",
+      "Los Angeles Rams",
+      "Carolina Panthers",
+      "St. Louis Rams"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-359",
+    "prompt": "Which NFL team originally drafted Michael Vick 1st overall in 2001?",
+    "options": [
+      "Carolina Panthers",
+      "Atlanta Falcons",
+      "Houston Texans",
+      "Kansas City Chiefs"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-360",
+    "prompt": "Which NFL team originally drafted Courtney Brown 1st overall in 2000?",
+    "options": [
+      "Cleveland Browns",
+      "Indianapolis Colts",
+      "Carolina Panthers",
+      "San Francisco 49ers"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-361",
+    "prompt": "Which NFL team originally drafted Tim Couch 1st overall in 1999?",
+    "options": [
+      "Oakland Raiders",
+      "San Diego Chargers",
+      "Cleveland Browns",
+      "Tennessee Titans"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-362",
+    "prompt": "Which NFL team originally drafted Peyton Manning 1st overall in 1998?",
+    "options": [
+      "Indianapolis Colts",
+      "Los Angeles Rams",
+      "Oakland Raiders",
+      "New York Jets"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-363",
+    "prompt": "Which NFL team originally drafted Orlando Pace 1st overall in 1997?",
+    "options": [
+      "Kansas City Chiefs",
+      "Cleveland Browns",
+      "St. Louis Rams",
+      "Tampa Bay Buccaneers"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-364",
+    "prompt": "Which NFL team originally drafted Keyshawn Johnson 1st overall in 1996?",
+    "options": [
+      "San Francisco 49ers",
+      "Los Angeles Rams",
+      "New York Jets",
+      "Oakland Raiders"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-365",
+    "prompt": "Which NFL team originally drafted Ki-Jana Carter 1st overall in 1995?",
+    "options": [
+      "New York Jets",
+      "Houston Texans",
+      "Cincinnati Bengals",
+      "Chicago Bears"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-366",
+    "prompt": "What position is NFL star Jerry Rice best known for playing?",
+    "options": [
+      "Center",
+      "Fullback / Running Back",
+      "Running Back",
+      "Wide Receiver"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-367",
+    "prompt": "What position is NFL star Walter Payton best known for playing?",
+    "options": [
+      "Defensive Back",
+      "Running Back",
+      "Linebacker / Edge",
+      "Wide Receiver"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-368",
+    "prompt": "What position is NFL star Jim Brown best known for playing?",
+    "options": [
+      "Defensive End",
+      "Return Specialist / WR",
+      "Tight End",
+      "Fullback / Running Back"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-369",
+    "prompt": "What position is NFL star Lawrence Taylor best known for playing?",
+    "options": [
+      "Return Specialist / WR",
+      "Offensive Tackle",
+      "Defensive End",
+      "Linebacker"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-370",
+    "prompt": "What position is NFL star Reggie White best known for playing?",
+    "options": [
+      "Defensive Tackle",
+      "Fullback / Running Back",
+      "Wide Receiver",
+      "Defensive End"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-371",
+    "prompt": "What position is NFL star Deion Sanders best known for playing?",
+    "options": [
+      "Offensive Tackle",
+      "Defensive End",
+      "Linebacker / Edge",
+      "Cornerback"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-372",
+    "prompt": "What position is NFL star Barry Sanders best known for playing?",
+    "options": [
+      "Quarterback",
+      "Running Back",
+      "Defensive Back",
+      "Kicker"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-373",
+    "prompt": "What position is NFL star Tom Brady best known for playing?",
+    "options": [
+      "Quarterback",
+      "Defensive Tackle",
+      "Linebacker",
+      "Kicker"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-374",
+    "prompt": "What position is NFL star Joe Montana best known for playing?",
+    "options": [
+      "Quarterback",
+      "Safety",
+      "Linebacker / Edge",
+      "Running Back"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-375",
+    "prompt": "What position is NFL star Peyton Manning best known for playing?",
+    "options": [
+      "Quarterback",
+      "Wide Receiver",
+      "Fullback / Running Back",
+      "Linebacker"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-376",
+    "prompt": "What position is NFL star Randy Moss best known for playing?",
+    "options": [
+      "Return Specialist / WR",
+      "Kicker",
+      "Wide Receiver",
+      "Linebacker / Edge"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-377",
+    "prompt": "What position is NFL star Ray Lewis best known for playing?",
+    "options": [
+      "Return Specialist / WR",
+      "Offensive Tackle",
+      "Linebacker",
+      "Wide Receiver"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-378",
+    "prompt": "What position is NFL star Ed Reed best known for playing?",
+    "options": [
+      "Tight End",
+      "Offensive Tackle",
+      "Safety",
+      "Kicker"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-379",
+    "prompt": "What position is NFL star Troy Polamalu best known for playing?",
+    "options": [
+      "Return Specialist / WR",
+      "Linebacker",
+      "Safety",
+      "Kicker"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-380",
+    "prompt": "What position is NFL star Aaron Donald best known for playing?",
+    "options": [
+      "Running Back",
+      "Defensive Tackle",
+      "Center",
+      "Defensive End"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-381",
+    "prompt": "What position is NFL star J.J. Watt best known for playing?",
+    "options": [
+      "Defensive End",
+      "Tight End",
+      "Quarterback",
+      "Defensive Back"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-382",
+    "prompt": "What position is NFL star Myles Garrett best known for playing?",
+    "options": [
+      "Cornerback",
+      "Defensive End",
+      "Quarterback",
+      "Kicker"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-383",
+    "prompt": "What position is NFL star Tony Gonzalez best known for playing?",
+    "options": [
+      "Tight End",
+      "Running Back",
+      "Defensive End",
+      "Offensive Tackle"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-384",
+    "prompt": "What position is NFL star Rob Gronkowski best known for playing?",
+    "options": [
+      "Running Back",
+      "Tight End",
+      "Cornerback",
+      "Safety"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-385",
+    "prompt": "What position is NFL star Travis Kelce best known for playing?",
+    "options": [
+      "Defensive Tackle",
+      "Linebacker",
+      "Tight End",
+      "Offensive Tackle"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-386",
+    "prompt": "What position is NFL star Anthony Muñoz best known for playing?",
+    "options": [
+      "Offensive Tackle",
+      "Wide Receiver",
+      "Return Specialist / WR",
+      "Defensive Tackle"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-387",
+    "prompt": "What position is NFL star Joe Thomas best known for playing?",
+    "options": [
+      "Tight End",
+      "Defensive End",
+      "Offensive Tackle",
+      "Linebacker"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-388",
+    "prompt": "What position is NFL star Jason Kelce best known for playing?",
+    "options": [
+      "Defensive Back",
+      "Center",
+      "Fullback / Running Back",
+      "Quarterback"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-389",
+    "prompt": "What position is NFL star Adam Vinatieri best known for playing?",
+    "options": [
+      "Running Back",
+      "Kicker",
+      "Wide Receiver",
+      "Tight End"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-390",
+    "prompt": "What position is NFL star Devin Hester best known for playing?",
+    "options": [
+      "Offensive Tackle",
+      "Safety",
+      "Return Specialist / WR",
+      "Tight End"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-391",
+    "prompt": "What position is NFL star Darrelle Revis best known for playing?",
+    "options": [
+      "Defensive End",
+      "Kicker",
+      "Running Back",
+      "Cornerback"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-392",
+    "prompt": "What position is NFL star Charles Woodson best known for playing?",
+    "options": [
+      "Cornerback",
+      "Fullback / Running Back",
+      "Defensive Back",
+      "Tight End"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-393",
+    "prompt": "What position is NFL star Patrick Willis best known for playing?",
+    "options": [
+      "Defensive End",
+      "Defensive Back",
+      "Linebacker",
+      "Running Back"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-394",
+    "prompt": "What position is NFL star Luke Kuechly best known for playing?",
+    "options": [
+      "Fullback / Running Back",
+      "Linebacker",
+      "Defensive Tackle",
+      "Defensive End"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-395",
+    "prompt": "What position is NFL star Brett Favre best known for playing?",
+    "options": [
+      "Tight End",
+      "Quarterback",
+      "Wide Receiver",
+      "Return Specialist / WR"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-396",
+    "prompt": "What position is NFL star Drew Brees best known for playing?",
+    "options": [
+      "Fullback / Running Back",
+      "Offensive Tackle",
+      "Quarterback",
+      "Defensive Back"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-397",
+    "prompt": "What position is NFL star Larry Fitzgerald best known for playing?",
+    "options": [
+      "Linebacker",
+      "Defensive Tackle",
+      "Wide Receiver",
+      "Offensive Tackle"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-398",
+    "prompt": "What position is NFL star Calvin Johnson best known for playing?",
+    "options": [
+      "Return Specialist / WR",
+      "Quarterback",
+      "Linebacker / Edge",
+      "Wide Receiver"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-399",
+    "prompt": "What position is NFL star Adrian Peterson best known for playing?",
+    "options": [
+      "Cornerback",
+      "Running Back",
+      "Center",
+      "Defensive Tackle"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-400",
+    "prompt": "What position is NFL star Derrick Henry best known for playing?",
+    "options": [
+      "Safety",
+      "Defensive End",
+      "Kicker",
+      "Running Back"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-401",
+    "prompt": "What position is NFL star Saquon Barkley best known for playing?",
+    "options": [
+      "Defensive End",
+      "Center",
+      "Running Back",
+      "Quarterback"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-402",
+    "prompt": "What position is NFL star Justin Jefferson best known for playing?",
+    "options": [
+      "Tight End",
+      "Wide Receiver",
+      "Defensive Tackle",
+      "Kicker"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-403",
+    "prompt": "What position is NFL star Ja'Marr Chase best known for playing?",
+    "options": [
+      "Wide Receiver",
+      "Safety",
+      "Linebacker",
+      "Defensive Tackle"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-404",
+    "prompt": "What position is NFL star Micah Parsons best known for playing?",
+    "options": [
+      "Return Specialist / WR",
+      "Linebacker / Edge",
+      "Kicker",
+      "Defensive Back"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-405",
+    "prompt": "What position is NFL star T.J. Watt best known for playing?",
+    "options": [
+      "Linebacker",
+      "Center",
+      "Defensive Tackle",
+      "Fullback / Running Back"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-406",
+    "prompt": "Which team defeated the New England Patriots 29-13 in Super Bowl LX on February 8, 2026?",
+    "options": [
+      "San Francisco 49ers",
+      "Seattle Seahawks",
+      "Los Angeles Rams",
+      "Kansas City Chiefs"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-407",
+    "prompt": "Who won Super Bowl LX MVP in February 2026 after rushing for 135 yards?",
+    "options": [
+      "Jaxon Smith-Njigba",
+      "Kenneth Walker III",
+      "Jason Myers",
+      "Sam Darnold"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-408",
+    "prompt": "Who won the 2025 AP NFL Defensive Player of the Year award (announced February 2026)?",
+    "options": [
+      "Myles Garrett",
+      "Micah Parsons",
+      "Patrick Surtain II",
+      "T.J. Watt"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-409",
+    "prompt": "Who won the 2025 AP NFL Offensive Player of the Year award (announced February 2026)?",
+    "options": [
+      "Ja'Marr Chase",
+      "Jaxon Smith-Njigba",
+      "Puka Nacua",
+      "Christian McCaffrey"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-410",
+    "prompt": "Who won the 2025 AP NFL Coach of the Year award (announced February 2026)?",
+    "options": [
+      "Dan Campbell",
+      "Andy Reid",
+      "Mike Macdonald",
+      "Mike Vrabel"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-411",
+    "prompt": "Who won the 2025 AP NFL Offensive Rookie of the Year award (announced February 2026)?",
+    "options": [
+      "Ashton Jeanty",
+      "Drake Maye",
+      "Tetairoa McMillan",
+      "Cam Ward"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-412",
+    "prompt": "Who won the 2025 AP NFL Defensive Rookie of the Year award (announced February 2026)?",
+    "options": [
+      "Travis Hunter",
+      "Abdul Carter",
+      "Mason Graham",
+      "Carson Schwesinger"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-413",
+    "prompt": "Who won the 2025 AP NFL Comeback Player of the Year award (announced February 2026)?",
+    "options": [
+      "Christian McCaffrey",
+      "Nick Chubb",
+      "Kirk Cousins",
+      "Aaron Rodgers"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-414",
+    "prompt": "Who won the 2025 Walter Payton NFL Man of the Year award (announced February 2026)?",
+    "options": [
+      "Russell Wilson",
+      "Dak Prescott",
+      "Derrick Henry",
+      "Bobby Wagner"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-415",
+    "prompt": "Which kicker made a Super Bowl-record 5 field goals for Seattle in Super Bowl LX?",
+    "options": [
+      "Harrison Butker",
+      "Jake Elliott",
+      "Justin Tucker",
+      "Jason Myers"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-416",
+    "prompt": "Which quarterback became the oldest first-time AP NFL MVP in league history at age 37 (2025 season)?",
+    "options": [
+      "Drew Brees",
+      "Aaron Rodgers",
+      "Tom Brady",
+      "Matthew Stafford"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-417",
+    "prompt": "Who performed the halftime show at Super Bowl LX in Santa Clara, California?",
+    "options": [
+      "Rihanna",
+      "Kendrick Lamar",
+      "Bad Bunny",
+      "Usher"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-418",
+    "prompt": "Which player holds the NFL all-time career receiving yards record (22,895 yards)?",
+    "options": [
+      "Larry Fitzgerald",
+      "Terrell Owens",
+      "Jerry Rice",
+      "Randy Moss"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-419",
+    "prompt": "Which running back holds the NFL all-time career rushing yards record (18,355 yards)?",
+    "options": [
+      "Emmitt Smith",
+      "Barry Sanders",
+      "Walter Payton",
+      "Frank Gore"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-420",
+    "prompt": "Which quarterback holds the NFL all-time career passing yards and touchdown records?",
+    "options": [
+      "Tom Brady",
+      "Brett Favre",
+      "Drew Brees",
+      "Peyton Manning"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-421",
+    "prompt": "Which two NFL franchises share the all-time record for the most Super Bowl wins (6)?",
+    "options": [
+      "Cowboys and 49ers",
+      "Patriots and Steelers",
+      "Ravens and Giants",
+      "Packers and Chiefs"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-422",
+    "prompt": "Which team completed the only undefeated regular season and Super Bowl victory in NFL history (1972)?",
+    "options": [
+      "San Francisco 49ers",
+      "Chicago Bears",
+      "New England Patriots",
+      "Miami Dolphins"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-423",
+    "prompt": "Which wide receiver set the single-season NFL receiving touchdowns record with 23 in 2007?",
+    "options": [
+      "Randy Moss",
+      "Jerry Rice",
+      "Calvin Johnson",
+      "Davante Adams"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-424",
+    "prompt": "Which running back set the single-season NFL rushing yards record with 2,105 in 1984?",
+    "options": [
+      "Jamal Lewis",
+      "Barry Sanders",
+      "Adrian Peterson",
+      "Eric Dickerson"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-425",
+    "prompt": "Which quarterback holds the NFL record for most consecutive starts by a QB (297)?",
+    "options": [
+      "Brett Favre",
+      "Tom Brady",
+      "Peyton Manning",
+      "Eli Manning"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-426",
+    "prompt": "Which defensive player won the 2025 Deacon Jones Sack Leader Award?",
+    "options": [
+      "Myles Garrett",
+      "T.J. Watt",
+      "Trey Hendrickson",
+      "Danielle Hunter"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-427",
+    "prompt": "Who won the 2025 NFL Jim Brown Award as the league's rushing leader?",
+    "options": [
+      "James Cook",
+      "Derrick Henry",
+      "Saquon Barkley",
+      "Bijan Robinson"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-428",
+    "prompt": "Which quarterback was inducted into the Pro Football Hall of Fame Class of 2026?",
+    "options": [
+      "Philip Rivers",
+      "Eli Manning",
+      "Ben Roethlisberger",
+      "Drew Brees"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-429",
+    "prompt": "Which kicker was inducted into the Pro Football Hall of Fame Class of 2026?",
+    "options": [
+      "Jason Hanson",
+      "Adam Vinatieri",
+      "Justin Tucker",
+      "Stephen Gostkowski"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-430",
+    "prompt": "Which linebacker was inducted into the Pro Football Hall of Fame Class of 2026?",
+    "options": [
+      "Patrick Willis",
+      "Zach Thomas",
+      "Bobby Wagner",
+      "Luke Kuechly"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-431",
+    "prompt": "Which wide receiver was inducted into the Pro Football Hall of Fame Class of 2026?",
+    "options": [
+      "Torry Holt",
+      "Andre Johnson",
+      "Reggie Wayne",
+      "Larry Fitzgerald"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-432",
+    "prompt": "Which running back was inducted into the Pro Football Hall of Fame Class of 2026 as a Senior finalist?",
+    "options": [
+      "Tiki Barber",
+      "Corey Dillon",
+      "Shaun Alexander",
+      "Roger Craig"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-433",
+    "prompt": "Which team did head coach Mike Macdonald lead to a Super Bowl LX title at age 38?",
+    "options": [
+      "Detroit Lions",
+      "Baltimore Ravens",
+      "New England Patriots",
+      "Seattle Seahawks"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-434",
+    "prompt": "Which Patriots offensive coordinator won the 2025 AP NFL Assistant Coach of the Year award?",
+    "options": [
+      "Ben Johnson",
+      "Joe Brady",
+      "Todd Monken",
+      "Josh McDaniels"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-435",
+    "prompt": "Which guard for the Chicago Bears won the inaugural 2025 Protector of the Year award?",
+    "options": [
+      "Trent Williams",
+      "Penei Sewell",
+      "Joe Thuney",
+      "Creed Humphrey"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-436",
+    "prompt": "Which quarterback finished second to Matthew Stafford in the close 2025 AP NFL MVP vote?",
+    "options": [
+      "Drake Maye",
+      "Sam Darnold",
+      "Josh Allen",
+      "Lamar Jackson"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-437",
+    "prompt": "Which Seattle linebacker returned an interception 45 yards for a TD in Super Bowl LX?",
+    "options": [
+      "Ernest Jones",
+      "Bobby Wagner",
+      "Uchenna Nwosu",
+      "Boye Mafe"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-438",
+    "prompt": "Which Patriots wide receiver caught a 35-yard touchdown pass from Drake Maye in Super Bowl LX?",
+    "options": [
+      "DeMario Douglas",
+      "Mack Hollins",
+      "Stefon Diggs",
+      "Kendrick Bourne"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-439",
+    "prompt": "How many regular-season games does each NFL team play since the 2021 schedule expansion?",
+    "options": [
+      "17",
+      "16",
+      "18",
+      "14"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-440",
+    "prompt": "How many teams qualify for the NFL postseason each year (expanded in 2020)?",
+    "options": [
+      "14",
+      "10",
+      "16",
+      "12"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-441",
+    "prompt": "What is the regulation length of an NFL field from goal line to goal line?",
+    "options": [
+      "110 yards",
+      "90 yards",
+      "100 yards",
+      "120 yards"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-442",
+    "prompt": "How many points is a safety worth in the NFL?",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "6"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-443",
+    "prompt": "How long is each quarter in a regulation NFL game?",
+    "options": [
+      "20 minutes",
+      "15 minutes",
+      "12 minutes",
+      "10 minutes"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-444",
+    "prompt": "What is the maximum number of players one NFL team can have on the field during a play?",
+    "options": [
+      "9",
+      "12",
+      "11",
+      "10"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-445",
+    "prompt": "What is the name of the trophy awarded annually to the Super Bowl champion?",
+    "options": [
+      "Pete Rozelle Trophy",
+      "George Halas Trophy",
+      "Vince Lombardi Trophy",
+      "Lamar Hunt Trophy"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-446",
+    "prompt": "What is the name of the trophy awarded annually to the AFC Champion?",
+    "options": [
+      "Lamar Hunt Trophy",
+      "Vince Lombardi Trophy",
+      "Paul Brown Trophy",
+      "George Halas Trophy"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-447",
+    "prompt": "What is the name of the trophy awarded annually to the NFC Champion?",
+    "options": [
+      "Walter Payton Trophy",
+      "Vince Lombardi Trophy",
+      "George Halas Trophy",
+      "Lamar Hunt Trophy"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-448",
+    "prompt": "Which NFL team is the only publicly owned, non-profit major professional sports team in the U.S.?",
+    "options": [
+      "Chicago Bears",
+      "Pittsburgh Steelers",
+      "Cleveland Browns",
+      "Green Bay Packers"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-449",
+    "prompt": "Which city hosted Super Bowl LX in February 2026?",
+    "options": [
+      "Las Vegas, Nevada",
+      "New Orleans, Louisiana",
+      "Phoenix, Arizona",
+      "Santa Clara, California"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-450",
+    "prompt": "Which city hosted Super Bowl LIX in February 2025?",
+    "options": [
+      "Santa Clara, California",
+      "Miami, Florida",
+      "New Orleans, Louisiana",
+      "Las Vegas, Nevada"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-451",
+    "prompt": "Which NFL franchise relocated from Oakland to Las Vegas in 2020?",
+    "options": [
+      "Rams",
+      "Cardinals",
+      "Raiders",
+      "Chargers"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-452",
+    "prompt": "Which NFL franchise has won the most NFL championships overall (including pre-Super Bowl era, 13)?",
+    "options": [
+      "New York Giants",
+      "Chicago Bears",
+      "Green Bay Packers",
+      "Pittsburgh Steelers"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-453",
+    "prompt": "Which wide receiver was drafted 1st overall in 1996—the last WR taken #1 overall?",
+    "options": [
+      "Keyshawn Johnson",
+      "Randy Moss",
+      "Marvin Harrison",
+      "Calvin Johnson"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-454",
+    "prompt": "Who was the only pure placekicker ever to win the AP NFL MVP award (1982)?",
+    "options": [
+      "Jan Stenerud",
+      "Morten Andersen",
+      "Mark Moseley",
+      "Adam Vinatieri"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-455",
+    "prompt": "Which linebacker is the most recent defensive player to win AP NFL MVP (1986)?",
+    "options": [
+      "Ray Lewis",
+      "Reggie White",
+      "Lawrence Taylor",
+      "Aaron Donald"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-456",
+    "prompt": "In what city do the Buffalo Bills play their home games?",
+    "options": [
+      "Syracuse, New York",
+      "Orchard Park, New York",
+      "Albany, New York",
+      "Rochester, New York"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-457",
+    "prompt": "What is the nickname of the famous Cleveland Browns end-zone cheering section?",
+    "options": [
+      "Black Hole",
+      "12th Man",
+      "Cheeseheads",
+      "Dawg Pound"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-458",
+    "prompt": "What is the nickname of the Pittsburgh Steelers' iconic yellow towel waved by fans?",
+    "options": [
+      "Iron Banner",
+      "Terrible Towel",
+      "Steel Curtain",
+      "Rally Rag"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-459",
+    "prompt": "Which team uses the 'Skol' clap chant before home games?",
+    "options": [
+      "Minnesota Vikings",
+      "Detroit Lions",
+      "Green Bay Packers",
+      "Chicago Bears"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-460",
+    "prompt": "Which team is known for fans jumping through folding tables in parking lots?",
+    "options": [
+      "Cleveland Browns",
+      "Philadelphia Eagles",
+      "Buffalo Bills",
+      "Kansas City Chiefs"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-461",
+    "prompt": "Which NFL team plays its home games at 'The Frozen Tundra'?",
+    "options": [
+      "Buffalo Bills",
+      "Minnesota Vikings",
+      "Green Bay Packers",
+      "Chicago Bears"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-462",
+    "prompt": "Which quarterback led the NFL in passing yards with the 'Air Coryell' offense for the Chargers?",
+    "options": [
+      "Justin Herbert",
+      "Stan Humphries",
+      "Philip Rivers",
+      "Dan Fouts"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-463",
+    "prompt": "Which NFL team's fans are famously known as the '12s'?",
+    "options": [
+      "Denver Broncos",
+      "Kansas City Chiefs",
+      "Seattle Seahawks",
+      "New Orleans Saints"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-464",
+    "prompt": "Which running back famously broke the NFL single-season touchdown record with 31 in 2006?",
+    "options": [
+      "Priest Holmes",
+      "Marshall Faulk",
+      "LaDainian Tomlinson",
+      "Shaun Alexander"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-465",
+    "prompt": "What is the name of the famous 1972 playoff catch by Franco Harris for the Steelers?",
+    "options": [
+      "Helmet Catch",
+      "Minneapolis Miracle",
+      "The Catch",
+      "Immaculate Reception"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-466",
+    "prompt": "What is the name of the famous 1982 NFC Championship catch by Dwight Clark for the 49ers?",
+    "options": [
+      "Immaculate Reception",
+      "Music City Miracle",
+      "The Catch",
+      "Minneapolis Miracle"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-467",
+    "prompt": "What is the name of the 2008 Super Bowl catch by David Tyree against the undefeated Patriots?",
+    "options": [
+      "Helmet Catch",
+      "The Catch",
+      "Minneapolis Miracle",
+      "Philly Special"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-468",
+    "prompt": "What is the name of the 4th-down trick play touchdown pass to Nick Foles in Super Bowl LII?",
+    "options": [
+      "Flea Flicker",
+      "Annexation of Puerto Rico",
+      "Philly Special",
+      "Tush Push"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-469",
+    "prompt": "What is the name of the Eagles' short-yardage quarterback sneak play?",
+    "options": [
+      "Tush Push",
+      "Wildcat",
+      "Spider 2 Y Banana",
+      "Philly Special"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-470",
+    "prompt": "Which NFL team drafted Eli Manning 1st overall in 2004 before trading him to the Giants?",
+    "options": [
+      "New York Giants",
+      "San Diego Chargers",
+      "Indianapolis Colts",
+      "Pittsburgh Steelers"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-471",
+    "prompt": "Which team won the 2019 NFC Wild Card game on Stefon Diggs' walk-off TD called the 'Minneapolis Miracle'?",
+    "options": [
+      "Green Bay Packers",
+      "New Orleans Saints",
+      "Minnesota Vikings",
+      "Seattle Seahawks"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-472",
+    "prompt": "What is the distance from the goal line to the spot of the ball on a standard extra-point kick in the NFL?",
+    "options": [
+      "15-yard line",
+      "20-yard line",
+      "2-yard line",
+      "10-yard line"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-473",
+    "prompt": "From which yard line are NFL two-point conversion attempts snapped?",
+    "options": [
+      "15-yard line",
+      "5-yard line",
+      "1-yard line",
+      "2-yard line"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-474",
+    "prompt": "How many challenges does an NFL head coach receive at the start of a game?",
+    "options": [
+      "4",
+      "1",
+      "2",
+      "3"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-475",
+    "prompt": "What is the penalty yardage for a standard offensive holding call in the NFL?",
+    "options": [
+      "10 yards",
+      "15 yards",
+      "Loss of down",
+      "5 yards"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-476",
+    "prompt": "What is the penalty yardage for a false start in the NFL?",
+    "options": [
+      "10 yards",
+      "15 yards",
+      "5 yards",
+      "Loss of down"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-477",
+    "prompt": "What is the penalty yardage for roughing the passer in the NFL?",
+    "options": [
+      "5 yards",
+      "10 yards",
+      "Spot foul",
+      "15 yards"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-478",
+    "prompt": "How many timeouts does each NFL team receive per half?",
+    "options": [
+      "1",
+      "3",
+      "4",
+      "2"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-479",
+    "prompt": "At what time on the clock does the NFL Two-Minute Warning stop play?",
+    "options": [
+      "1:59",
+      "1:00",
+      "2:00",
+      "3:00"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-480",
+    "prompt": "What is the name of the annual NFL scouting event held in Indianapolis each spring?",
+    "options": [
+      "Pro Day Invitational",
+      "NFL Scouting Combine",
+      "Senior Bowl",
+      "NFL Draft Showcase"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-481",
+    "prompt": "Where is the Pro Football Hall of Fame located?",
+    "options": [
+      "Cooperstown, New York",
+      "Springfield, Massachusetts",
+      "Green Bay, Wisconsin",
+      "Canton, Ohio"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-482",
+    "prompt": "In what year was the NFL originally founded (as the APFA)?",
+    "options": [
+      "1933",
+      "1967",
+      "1960",
+      "1920"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-483",
+    "prompt": "In what year did the AFL-NFL merger officially take effect?",
+    "options": [
+      "1972",
+      "1970",
+      "1969",
+      "1966"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-484",
+    "prompt": "Which franchise is the oldest continuous franchise in the NFL (founded in Chicago in 1898 as the Morgan Athletic Club)?",
+    "options": [
+      "New York Giants",
+      "Chicago Bears",
+      "Arizona Cardinals",
+      "Green Bay Packers"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-485",
+    "prompt": "Which city is known as the birthplace of the NFL?",
+    "options": [
+      "Canton, Ohio",
+      "Pittsburgh, Pennsylvania",
+      "Chicago, Illinois",
+      "Green Bay, Wisconsin"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-486",
+    "prompt": "Which NFL team's logo features a star inside a blue circle?",
+    "options": [
+      "Indianapolis Colts",
+      "Houston Texans",
+      "Tennessee Titans",
+      "Dallas Cowboys"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-487",
+    "prompt": "Which NFL team's helmet has a logo on only ONE side?",
+    "options": [
+      "Philadelphia Eagles",
+      "Pittsburgh Steelers",
+      "Cincinnati Bengals",
+      "Cleveland Browns"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-488",
+    "prompt": "Which NFL team has NO logo on either side of its helmet?",
+    "options": [
+      "Pittsburgh Steelers",
+      "Baltimore Ravens",
+      "New York Jets",
+      "Cleveland Browns"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-489",
+    "prompt": "Which conference do the Arizona Cardinals belong to?",
+    "options": [
+      "AFL",
+      "USFL",
+      "AFC",
+      "NFC"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-490",
+    "prompt": "Which conference do the Atlanta Falcons belong to?",
+    "options": [
+      "AFC",
+      "USFL",
+      "AFL",
+      "NFC"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-491",
+    "prompt": "Which conference do the Baltimore Ravens belong to?",
+    "options": [
+      "AFL",
+      "AFC",
+      "USFL",
+      "NFC"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-492",
+    "prompt": "Which conference do the Buffalo Bills belong to?",
+    "options": [
+      "AFC",
+      "USFL",
+      "AFL",
+      "NFC"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-493",
+    "prompt": "Which conference do the Carolina Panthers belong to?",
+    "options": [
+      "AFL",
+      "USFL",
+      "AFC",
+      "NFC"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-494",
+    "prompt": "Which conference do the Chicago Bears belong to?",
+    "options": [
+      "NFC",
+      "AFL",
+      "AFC",
+      "USFL"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-495",
+    "prompt": "Which conference do the Cincinnati Bengals belong to?",
+    "options": [
+      "AFC",
+      "USFL",
+      "AFL",
+      "NFC"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-496",
+    "prompt": "Which conference do the Cleveland Browns belong to?",
+    "options": [
+      "AFL",
+      "USFL",
+      "AFC",
+      "NFC"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-497",
+    "prompt": "Which conference do the Dallas Cowboys belong to?",
+    "options": [
+      "USFL",
+      "AFL",
+      "NFC",
+      "AFC"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-498",
+    "prompt": "Which conference do the Denver Broncos belong to?",
+    "options": [
+      "NFC",
+      "AFL",
+      "USFL",
+      "AFC"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-499",
+    "prompt": "Which conference do the Detroit Lions belong to?",
+    "options": [
+      "AFL",
+      "NFC",
+      "AFC",
+      "USFL"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "nfl-500",
+    "prompt": "Which conference do the Green Bay Packers belong to?",
+    "options": [
+      "AFL",
+      "USFL",
+      "NFC",
+      "AFC"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  }
+]

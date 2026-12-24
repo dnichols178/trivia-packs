@@ -1,0 +1,4802 @@
+[
+  {
+    "id": "cfb-001",
+    "prompt": "What is the official athletic nickname of Alabama?",
+    "options": [
+      "Green Wave",
+      "Black Knights",
+      "Ducks",
+      "Crimson Tide"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-002",
+    "prompt": "What is the official athletic nickname of Georgia?",
+    "options": [
+      "Bruins",
+      "Bulldogs",
+      "Broncos",
+      "Cardinals"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-003",
+    "prompt": "What is the official athletic nickname of LSU?",
+    "options": [
+      "Utes",
+      "Broncos",
+      "Tigers",
+      "Green Wave"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-004",
+    "prompt": "What is the official athletic nickname of Tennessee?",
+    "options": [
+      "Falcons",
+      "Bulldogs",
+      "Volunteers",
+      "Wolfpack"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-005",
+    "prompt": "What is the official athletic nickname of Florida?",
+    "options": [
+      "Gators",
+      "Eagles",
+      "Panthers",
+      "Demon Deacons"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-006",
+    "prompt": "What is the official athletic nickname of Auburn?",
+    "options": [
+      "Tigers",
+      "Bruins",
+      "Gamecocks",
+      "Broncos"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-007",
+    "prompt": "What is the official athletic nickname of Texas?",
+    "options": [
+      "Cornhuskers",
+      "Golden Bears",
+      "Longhorns",
+      "Red Raiders"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-008",
+    "prompt": "What is the official athletic nickname of Oklahoma?",
+    "options": [
+      "Mustangs",
+      "Bearcats",
+      "Hokies",
+      "Sooners"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-009",
+    "prompt": "What is the official athletic nickname of Texas A&M?",
+    "options": [
+      "Flames",
+      "Black Knights",
+      "Aggies",
+      "Hokies"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-010",
+    "prompt": "What is the official athletic nickname of Ole Miss?",
+    "options": [
+      "Flames",
+      "Buffaloes",
+      "Rebels",
+      "Bears"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-011",
+    "prompt": "What is the official athletic nickname of Kentucky?",
+    "options": [
+      "Flames",
+      "Hoosiers",
+      "Wildcats",
+      "Green Wave"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-012",
+    "prompt": "What is the official athletic nickname of South Carolina?",
+    "options": [
+      "Yellow Jackets",
+      "Gamecocks",
+      "Mountaineers",
+      "Knights"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-013",
+    "prompt": "What is the official athletic nickname of Missouri?",
+    "options": [
+      "Tigers",
+      "Panthers",
+      "Horned Frogs",
+      "Red Raiders"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-014",
+    "prompt": "What is the official athletic nickname of Arkansas?",
+    "options": [
+      "Midshipmen",
+      "Razorbacks",
+      "Tigers",
+      "Black Knights"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-015",
+    "prompt": "What is the official athletic nickname of Mississippi State?",
+    "options": [
+      "Bulldogs",
+      "Dukes",
+      "Hawkeyes",
+      "Crimson Tide"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-016",
+    "prompt": "What is the official athletic nickname of Vanderbilt?",
+    "options": [
+      "Commodores",
+      "Demon Deacons",
+      "Yellow Jackets",
+      "Golden Gophers"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-017",
+    "prompt": "What is the official athletic nickname of Ohio State?",
+    "options": [
+      "Wolfpack",
+      "Hilltoppers",
+      "Seminoles",
+      "Buckeyes"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-018",
+    "prompt": "What is the official athletic nickname of Michigan?",
+    "options": [
+      "Wolverines",
+      "Longhorns",
+      "Trojans",
+      "Commodores"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-019",
+    "prompt": "What is the official athletic nickname of Penn State?",
+    "options": [
+      "Utes",
+      "Ducks",
+      "Nittany Lions",
+      "Green Wave"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-020",
+    "prompt": "What is the official athletic nickname of Oregon?",
+    "options": [
+      "Bears",
+      "Razorbacks",
+      "Ducks",
+      "Demon Deacons"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-021",
+    "prompt": "What is the official athletic nickname of USC?",
+    "options": [
+      "Gators",
+      "Golden Gophers",
+      "Wildcats",
+      "Trojans"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-022",
+    "prompt": "What is the official athletic nickname of Washington?",
+    "options": [
+      "Cavaliers",
+      "Buffaloes",
+      "Buckeyes",
+      "Huskies"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-023",
+    "prompt": "What is the official athletic nickname of Iowa?",
+    "options": [
+      "Razorbacks",
+      "Fighting Illini",
+      "Hawkeyes",
+      "Golden Gophers"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-024",
+    "prompt": "What is the official athletic nickname of Wisconsin?",
+    "options": [
+      "Cavaliers",
+      "Crimson Tide",
+      "Red Raiders",
+      "Badgers"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-025",
+    "prompt": "What is the official athletic nickname of Nebraska?",
+    "options": [
+      "Orange",
+      "Cowboys",
+      "Hilltoppers",
+      "Cornhuskers"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-026",
+    "prompt": "What is the official athletic nickname of Michigan State?",
+    "options": [
+      "Hoosiers",
+      "Midshipmen",
+      "Bulldogs",
+      "Spartans"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-027",
+    "prompt": "What is the official athletic nickname of Indiana?",
+    "options": [
+      "Bears",
+      "Hoosiers",
+      "Cavaliers",
+      "Golden Gophers"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-028",
+    "prompt": "What is the official athletic nickname of UCLA?",
+    "options": [
+      "Mustangs",
+      "Boilermakers",
+      "Wolverines",
+      "Bruins"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-029",
+    "prompt": "What is the official athletic nickname of Illinois?",
+    "options": [
+      "Fighting Illini",
+      "Horned Frogs",
+      "Crimson Tide",
+      "Boilermakers"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-030",
+    "prompt": "What is the official athletic nickname of Minnesota?",
+    "options": [
+      "Bulldogs",
+      "Golden Gophers",
+      "Bears",
+      "Razorbacks"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-031",
+    "prompt": "What is the official athletic nickname of Clemson?",
+    "options": [
+      "Tigers",
+      "Seminoles",
+      "Broncos",
+      "Jayhawks"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-032",
+    "prompt": "What is the official athletic nickname of Florida State?",
+    "options": [
+      "Golden Bears",
+      "Tar Heels",
+      "Badgers",
+      "Seminoles"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-033",
+    "prompt": "What is the official athletic nickname of Miami (FL)?",
+    "options": [
+      "Hurricanes",
+      "Cavaliers",
+      "Golden Bears",
+      "Hilltoppers"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-034",
+    "prompt": "What is the official athletic nickname of North Carolina?",
+    "options": [
+      "Spartans",
+      "Tar Heels",
+      "Crimson Tide",
+      "Mustangs"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-035",
+    "prompt": "What is the official athletic nickname of Virginia Tech?",
+    "options": [
+      "Blue Devils",
+      "Tar Heels",
+      "Hokies",
+      "Red Raiders"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-036",
+    "prompt": "What is the official athletic nickname of Louisville?",
+    "options": [
+      "Longhorns",
+      "Knights",
+      "Cardinals",
+      "Hurricanes"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-037",
+    "prompt": "What is the official athletic nickname of NC State?",
+    "options": [
+      "Spartans",
+      "Demon Deacons",
+      "Black Knights",
+      "Wolfpack"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-038",
+    "prompt": "What is the official athletic nickname of Pittsburgh?",
+    "options": [
+      "Hurricanes",
+      "Dukes",
+      "Panthers",
+      "Sun Devils"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-039",
+    "prompt": "What is the official athletic nickname of Georgia Tech?",
+    "options": [
+      "Utes",
+      "Cardinal",
+      "Dukes",
+      "Yellow Jackets"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-040",
+    "prompt": "What is the official athletic nickname of Virginia?",
+    "options": [
+      "Crimson Tide",
+      "Seminoles",
+      "Fighting Irish",
+      "Cavaliers"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-041",
+    "prompt": "What is the official athletic nickname of Utah?",
+    "options": [
+      "Utes",
+      "Trojans",
+      "Rebels",
+      "Gators"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-042",
+    "prompt": "What is the official athletic nickname of Oklahoma State?",
+    "options": [
+      "Cowboys",
+      "Horned Frogs",
+      "Crimson Tide",
+      "Hilltoppers"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-043",
+    "prompt": "What is the official athletic nickname of Kansas State?",
+    "options": [
+      "Cornhuskers",
+      "Gamecocks",
+      "Cavaliers",
+      "Wildcats"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-044",
+    "prompt": "What is the official athletic nickname of TCU?",
+    "options": [
+      "Trojans",
+      "Horned Frogs",
+      "Mustangs",
+      "Jayhawks"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-045",
+    "prompt": "What is the official athletic nickname of Baylor?",
+    "options": [
+      "Dukes",
+      "Midshipmen",
+      "Bears",
+      "Spartans"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-046",
+    "prompt": "What is the official athletic nickname of Texas Tech?",
+    "options": [
+      "Cavaliers",
+      "Fighting Irish",
+      "Ducks",
+      "Red Raiders"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-047",
+    "prompt": "What is the official athletic nickname of BYU?",
+    "options": [
+      "Hurricanes",
+      "Bruins",
+      "Trojans",
+      "Cougars"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-048",
+    "prompt": "What is the official athletic nickname of Colorado?",
+    "options": [
+      "Scarlet Knights",
+      "Buffaloes",
+      "Cowboys",
+      "Ducks"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-049",
+    "prompt": "What is the official athletic nickname of Iowa State?",
+    "options": [
+      "Hurricanes",
+      "Trojans",
+      "Cyclones",
+      "Broncos"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-050",
+    "prompt": "What is the official athletic nickname of West Virginia?",
+    "options": [
+      "Nittany Lions",
+      "Dukes",
+      "Mountaineers",
+      "Midshipmen"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-051",
+    "prompt": "What is the official athletic nickname of Arizona State?",
+    "options": [
+      "Cornhuskers",
+      "Knights",
+      "Sun Devils",
+      "Mustangs"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-052",
+    "prompt": "What is the official athletic nickname of Arizona?",
+    "options": [
+      "Wolfpack",
+      "Trojans",
+      "Golden Gophers",
+      "Wildcats"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-053",
+    "prompt": "What is the official athletic nickname of Kansas?",
+    "options": [
+      "Jayhawks",
+      "Gators",
+      "Bearcats",
+      "Wildcats"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-054",
+    "prompt": "What is the official athletic nickname of UCF?",
+    "options": [
+      "Eagles",
+      "Knights",
+      "Wildcats",
+      "Cyclones"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-055",
+    "prompt": "What is the official athletic nickname of Notre Dame?",
+    "options": [
+      "Volunteers",
+      "Buckeyes",
+      "Fighting Irish",
+      "Knights"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-056",
+    "prompt": "What is the official athletic nickname of Boise State?",
+    "options": [
+      "Dukes",
+      "Volunteers",
+      "Broncos",
+      "Jayhawks"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-057",
+    "prompt": "What is the official athletic nickname of Army?",
+    "options": [
+      "Gamecocks",
+      "Buffaloes",
+      "Cardinals",
+      "Black Knights"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-058",
+    "prompt": "What is the official athletic nickname of Navy?",
+    "options": [
+      "Mountaineers",
+      "Hurricanes",
+      "Buckeyes",
+      "Midshipmen"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-059",
+    "prompt": "What is the official athletic nickname of Air Force?",
+    "options": [
+      "Boilermakers",
+      "Scarlet Knights",
+      "Red Raiders",
+      "Falcons"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-060",
+    "prompt": "What is the official athletic nickname of Tulane?",
+    "options": [
+      "Commodores",
+      "Green Wave",
+      "Cavaliers",
+      "Golden Gophers"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-061",
+    "prompt": "Which conference does Alabama compete in for FBS football?",
+    "options": [
+      "Big Ten",
+      "Big 12",
+      "American",
+      "SEC"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-062",
+    "prompt": "Which conference does Georgia compete in for FBS football?",
+    "options": [
+      "Big Ten",
+      "SEC",
+      "Independent",
+      "ACC"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-063",
+    "prompt": "Which conference does LSU compete in for FBS football?",
+    "options": [
+      "ACC",
+      "Sun Belt",
+      "SEC",
+      "Big 12"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-064",
+    "prompt": "Which conference does Tennessee compete in for FBS football?",
+    "options": [
+      "American",
+      "Big Ten",
+      "SEC",
+      "Sun Belt"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-065",
+    "prompt": "Which conference does Florida compete in for FBS football?",
+    "options": [
+      "SEC",
+      "Independent",
+      "ACC",
+      "Conference USA"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-066",
+    "prompt": "Which conference does Auburn compete in for FBS football?",
+    "options": [
+      "American",
+      "SEC",
+      "Mountain West",
+      "Sun Belt"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-067",
+    "prompt": "Which conference does Texas compete in for FBS football?",
+    "options": [
+      "Conference USA",
+      "SEC",
+      "ACC",
+      "Big Ten"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-068",
+    "prompt": "Which conference does Oklahoma compete in for FBS football?",
+    "options": [
+      "SEC",
+      "Independent",
+      "Big 12",
+      "Mountain West"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-069",
+    "prompt": "Which conference does Texas A&M compete in for FBS football?",
+    "options": [
+      "Big 12",
+      "SEC",
+      "Sun Belt",
+      "ACC"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-070",
+    "prompt": "Which conference does Ole Miss compete in for FBS football?",
+    "options": [
+      "SEC",
+      "Conference USA",
+      "Sun Belt",
+      "ACC"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-071",
+    "prompt": "Which conference does Kentucky compete in for FBS football?",
+    "options": [
+      "SEC",
+      "Big 12",
+      "Conference USA",
+      "Big Ten"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-072",
+    "prompt": "Which conference does South Carolina compete in for FBS football?",
+    "options": [
+      "Independent",
+      "Conference USA",
+      "Sun Belt",
+      "SEC"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-073",
+    "prompt": "Which conference does Missouri compete in for FBS football?",
+    "options": [
+      "SEC",
+      "American",
+      "Sun Belt",
+      "Big 12"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-074",
+    "prompt": "Which conference does Arkansas compete in for FBS football?",
+    "options": [
+      "Independent",
+      "Big 12",
+      "SEC",
+      "ACC"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-075",
+    "prompt": "Which conference does Mississippi State compete in for FBS football?",
+    "options": [
+      "Big Ten",
+      "Sun Belt",
+      "SEC",
+      "Independent"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-076",
+    "prompt": "Which conference does Vanderbilt compete in for FBS football?",
+    "options": [
+      "Big Ten",
+      "Sun Belt",
+      "SEC",
+      "Big 12"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-077",
+    "prompt": "Which conference does Ohio State compete in for FBS football?",
+    "options": [
+      "American",
+      "Big Ten",
+      "Conference USA",
+      "ACC"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-078",
+    "prompt": "Which conference does Michigan compete in for FBS football?",
+    "options": [
+      "Big 12",
+      "Big Ten",
+      "Independent",
+      "Sun Belt"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-079",
+    "prompt": "Which conference does Penn State compete in for FBS football?",
+    "options": [
+      "Big 12",
+      "Sun Belt",
+      "Big Ten",
+      "Mountain West"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-080",
+    "prompt": "Which conference does Oregon compete in for FBS football?",
+    "options": [
+      "Big 12",
+      "Mountain West",
+      "Big Ten",
+      "Independent"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-081",
+    "prompt": "Which conference does USC compete in for FBS football?",
+    "options": [
+      "Sun Belt",
+      "SEC",
+      "Big Ten",
+      "Conference USA"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-082",
+    "prompt": "Which conference does Washington compete in for FBS football?",
+    "options": [
+      "Conference USA",
+      "Big Ten",
+      "Independent",
+      "Sun Belt"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-083",
+    "prompt": "Which conference does Iowa compete in for FBS football?",
+    "options": [
+      "ACC",
+      "American",
+      "Big Ten",
+      "Independent"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-084",
+    "prompt": "Which conference does Wisconsin compete in for FBS football?",
+    "options": [
+      "Big Ten",
+      "Mountain West",
+      "American",
+      "Conference USA"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-085",
+    "prompt": "Which conference does Nebraska compete in for FBS football?",
+    "options": [
+      "SEC",
+      "American",
+      "ACC",
+      "Big Ten"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-086",
+    "prompt": "Which conference does Michigan State compete in for FBS football?",
+    "options": [
+      "Big Ten",
+      "Mountain West",
+      "Independent",
+      "SEC"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-087",
+    "prompt": "Which conference does Indiana compete in for FBS football?",
+    "options": [
+      "ACC",
+      "American",
+      "Big Ten",
+      "Big 12"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-088",
+    "prompt": "Which conference does UCLA compete in for FBS football?",
+    "options": [
+      "Big Ten",
+      "Independent",
+      "Sun Belt",
+      "Conference USA"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-089",
+    "prompt": "Which conference does Illinois compete in for FBS football?",
+    "options": [
+      "Conference USA",
+      "Big Ten",
+      "ACC",
+      "Big 12"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-090",
+    "prompt": "Which conference does Minnesota compete in for FBS football?",
+    "options": [
+      "Big 12",
+      "American",
+      "ACC",
+      "Big Ten"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-091",
+    "prompt": "Which conference does Clemson compete in for FBS football?",
+    "options": [
+      "Big 12",
+      "Conference USA",
+      "American",
+      "ACC"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-092",
+    "prompt": "Which conference does Florida State compete in for FBS football?",
+    "options": [
+      "ACC",
+      "Big Ten",
+      "Independent",
+      "American"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-093",
+    "prompt": "Which conference does Miami (FL) compete in for FBS football?",
+    "options": [
+      "ACC",
+      "Mountain West",
+      "Big Ten",
+      "American"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-094",
+    "prompt": "Which conference does North Carolina compete in for FBS football?",
+    "options": [
+      "SEC",
+      "American",
+      "ACC",
+      "Big 12"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-095",
+    "prompt": "Which conference does Virginia Tech compete in for FBS football?",
+    "options": [
+      "Sun Belt",
+      "Conference USA",
+      "Big Ten",
+      "ACC"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-096",
+    "prompt": "Which conference does Louisville compete in for FBS football?",
+    "options": [
+      "ACC",
+      "Big 12",
+      "Sun Belt",
+      "SEC"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-097",
+    "prompt": "Which conference does NC State compete in for FBS football?",
+    "options": [
+      "ACC",
+      "Sun Belt",
+      "Mountain West",
+      "Big Ten"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-098",
+    "prompt": "Which conference does Pittsburgh compete in for FBS football?",
+    "options": [
+      "ACC",
+      "SEC",
+      "Sun Belt",
+      "Conference USA"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-099",
+    "prompt": "Which conference does Georgia Tech compete in for FBS football?",
+    "options": [
+      "ACC",
+      "SEC",
+      "Mountain West",
+      "Independent"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-100",
+    "prompt": "Which conference does Virginia compete in for FBS football?",
+    "options": [
+      "ACC",
+      "Independent",
+      "SEC",
+      "Conference USA"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-101",
+    "prompt": "Which conference does Utah compete in for FBS football?",
+    "options": [
+      "American",
+      "ACC",
+      "Conference USA",
+      "Big 12"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-102",
+    "prompt": "Which conference does Oklahoma State compete in for FBS football?",
+    "options": [
+      "Big 12",
+      "Mountain West",
+      "Independent",
+      "Sun Belt"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-103",
+    "prompt": "Which conference does Kansas State compete in for FBS football?",
+    "options": [
+      "Conference USA",
+      "Sun Belt",
+      "Mountain West",
+      "Big 12"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-104",
+    "prompt": "Which conference does TCU compete in for FBS football?",
+    "options": [
+      "Mountain West",
+      "Big 12",
+      "American",
+      "SEC"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-105",
+    "prompt": "Which conference does Baylor compete in for FBS football?",
+    "options": [
+      "Independent",
+      "American",
+      "Big 12",
+      "SEC"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-106",
+    "prompt": "Which conference does Texas Tech compete in for FBS football?",
+    "options": [
+      "Big 12",
+      "Independent",
+      "Mountain West",
+      "American"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-107",
+    "prompt": "Which conference does BYU compete in for FBS football?",
+    "options": [
+      "Sun Belt",
+      "Independent",
+      "Big 12",
+      "American"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-108",
+    "prompt": "Which conference does Colorado compete in for FBS football?",
+    "options": [
+      "Independent",
+      "Mountain West",
+      "Conference USA",
+      "Big 12"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-109",
+    "prompt": "Which conference does Iowa State compete in for FBS football?",
+    "options": [
+      "American",
+      "Conference USA",
+      "Big 12",
+      "ACC"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-110",
+    "prompt": "Which conference does West Virginia compete in for FBS football?",
+    "options": [
+      "Mountain West",
+      "Big 12",
+      "Big Ten",
+      "Independent"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-111",
+    "prompt": "Which conference does Arizona State compete in for FBS football?",
+    "options": [
+      "ACC",
+      "American",
+      "Big 12",
+      "Big Ten"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-112",
+    "prompt": "Which conference does Arizona compete in for FBS football?",
+    "options": [
+      "Big Ten",
+      "Mountain West",
+      "Big 12",
+      "Independent"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-113",
+    "prompt": "Which conference does Kansas compete in for FBS football?",
+    "options": [
+      "Big 12",
+      "SEC",
+      "Independent",
+      "ACC"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-114",
+    "prompt": "Which conference does UCF compete in for FBS football?",
+    "options": [
+      "Big Ten",
+      "Big 12",
+      "Conference USA",
+      "ACC"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-115",
+    "prompt": "Which conference does Notre Dame compete in for FBS football?",
+    "options": [
+      "Big Ten",
+      "Independent",
+      "Sun Belt",
+      "Big 12"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-116",
+    "prompt": "Which college football program plays its home games at Bryant-Denny Stadium?",
+    "options": [
+      "Alabama",
+      "Virginia Tech",
+      "Wake Forest",
+      "UCF"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-117",
+    "prompt": "Which college football program plays its home games at Sanford Stadium?",
+    "options": [
+      "Georgia",
+      "Kansas",
+      "Florida State",
+      "Duke"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-118",
+    "prompt": "Which college football program plays its home games at Tiger Stadium?",
+    "options": [
+      "LSU",
+      "Baylor",
+      "Wisconsin",
+      "USC"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-119",
+    "prompt": "Which college football program plays its home games at Neyland Stadium?",
+    "options": [
+      "Purdue",
+      "Auburn",
+      "Tennessee",
+      "Appalachian State"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-120",
+    "prompt": "Which college football program plays its home games at Ben Hill Griffin Stadium?",
+    "options": [
+      "Liberty",
+      "Arizona",
+      "TCU",
+      "Florida"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-121",
+    "prompt": "Which college football program plays its home games at Jordan-Hare Stadium?",
+    "options": [
+      "Boise State",
+      "Iowa",
+      "Auburn",
+      "UCF"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-122",
+    "prompt": "Which college football program plays its home games at Darrell K Royal-Texas Memorial Stadium?",
+    "options": [
+      "West Virginia",
+      "Texas",
+      "Wake Forest",
+      "USC"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-123",
+    "prompt": "Which college football program plays its home games at Gaylord Family Oklahoma Memorial Stadium?",
+    "options": [
+      "Notre Dame",
+      "UCLA",
+      "LSU",
+      "Oklahoma"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-124",
+    "prompt": "Which college football program plays its home games at Kyle Field?",
+    "options": [
+      "Utah",
+      "Texas A&M",
+      "Oklahoma",
+      "Western Kentucky"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-125",
+    "prompt": "Which college football program plays its home games at Vaught-Hemingway Stadium?",
+    "options": [
+      "Virginia Tech",
+      "Maryland",
+      "Colorado",
+      "Ole Miss"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-126",
+    "prompt": "Which college football program plays its home games at Kroger Field?",
+    "options": [
+      "Arizona State",
+      "Boise State",
+      "Kentucky",
+      "Texas A&M"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-127",
+    "prompt": "Which college football program plays its home games at Williams-Brice Stadium?",
+    "options": [
+      "Rutgers",
+      "South Carolina",
+      "West Virginia",
+      "Michigan"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-128",
+    "prompt": "Which college football program plays its home games at Faurot Field?",
+    "options": [
+      "Virginia",
+      "Memphis",
+      "Missouri",
+      "LSU"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-129",
+    "prompt": "Which college football program plays its home games at Donald W. Reynolds Razorback Stadium?",
+    "options": [
+      "Georgia Tech",
+      "Wake Forest",
+      "Arkansas",
+      "Duke"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-130",
+    "prompt": "Which college football program plays its home games at Davis Wade Stadium?",
+    "options": [
+      "Mississippi State",
+      "Northwestern",
+      "Boise State",
+      "UCLA"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-131",
+    "prompt": "Which college football program plays its home games at FirstBank Stadium?",
+    "options": [
+      "Army",
+      "Louisville",
+      "Iowa",
+      "Vanderbilt"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-132",
+    "prompt": "Which college football program plays its home games at Ohio Stadium?",
+    "options": [
+      "Missouri",
+      "Virginia",
+      "Ohio State",
+      "Georgia Tech"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-133",
+    "prompt": "Which college football program plays its home games at Michigan Stadium?",
+    "options": [
+      "Michigan",
+      "Mississippi State",
+      "Florida",
+      "Rutgers"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-134",
+    "prompt": "Which college football program plays its home games at Beaver Stadium?",
+    "options": [
+      "Indiana",
+      "Army",
+      "Duke",
+      "Penn State"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-135",
+    "prompt": "Which college football program plays its home games at Autzen Stadium?",
+    "options": [
+      "Oregon",
+      "Liberty",
+      "Kansas",
+      "California"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-136",
+    "prompt": "Which college football program plays its home games at Los Angeles Memorial Coliseum?",
+    "options": [
+      "Stanford",
+      "USC",
+      "Iowa State",
+      "NC State"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-137",
+    "prompt": "Which college football program plays its home games at Husky Stadium?",
+    "options": [
+      "Washington",
+      "Notre Dame",
+      "Baylor",
+      "USC"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-138",
+    "prompt": "Which college football program plays its home games at Kinnick Stadium?",
+    "options": [
+      "Michigan",
+      "James Madison",
+      "Iowa",
+      "SMU"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-139",
+    "prompt": "Which college football program plays its home games at Camp Randall Stadium?",
+    "options": [
+      "TCU",
+      "South Carolina",
+      "Kansas State",
+      "Wisconsin"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-140",
+    "prompt": "Which college football program plays its home games at Spartan Stadium?",
+    "options": [
+      "Alabama",
+      "Michigan State",
+      "Miami (FL)",
+      "UCF"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-141",
+    "prompt": "Which college football program plays its home games at Rose Bowl?",
+    "options": [
+      "Auburn",
+      "Kansas",
+      "UCLA",
+      "Western Kentucky"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-142",
+    "prompt": "Which college football program plays its home games at Huntington Bank Stadium?",
+    "options": [
+      "Liberty",
+      "Minnesota",
+      "Arkansas",
+      "South Carolina"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-143",
+    "prompt": "Which college football program plays its home games at Doak Campbell Stadium?",
+    "options": [
+      "Houston",
+      "James Madison",
+      "Florida State",
+      "Miami (FL)"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-144",
+    "prompt": "Which college football program plays its home games at Kenan Memorial Stadium?",
+    "options": [
+      "LSU",
+      "North Carolina",
+      "Illinois",
+      "Duke"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-145",
+    "prompt": "Which college football program plays its home games at Lane Stadium?",
+    "options": [
+      "Oregon",
+      "West Virginia",
+      "Illinois",
+      "Virginia Tech"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-146",
+    "prompt": "Which college football program plays its home games at L&N Federal Credit Union Stadium?",
+    "options": [
+      "TCU",
+      "Tennessee",
+      "Louisville",
+      "Virginia"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-147",
+    "prompt": "Which college football program plays its home games at Carter-Finley Stadium?",
+    "options": [
+      "Kentucky",
+      "Nebraska",
+      "NC State",
+      "Georgia"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-148",
+    "prompt": "Which college football program plays its home games at Bobby Dodd Stadium?",
+    "options": [
+      "Georgia Tech",
+      "Kentucky",
+      "Vanderbilt",
+      "TCU"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-149",
+    "prompt": "Which college football program plays its home games at Scott Stadium?",
+    "options": [
+      "Ohio State",
+      "TCU",
+      "Nebraska",
+      "Virginia"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-150",
+    "prompt": "Which college football program plays its home games at Rice-Eccles Stadium?",
+    "options": [
+      "Notre Dame",
+      "Syracuse",
+      "Utah",
+      "West Virginia"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-151",
+    "prompt": "Which college football program plays its home games at Boone Pickens Stadium?",
+    "options": [
+      "Appalachian State",
+      "California",
+      "Clemson",
+      "Oklahoma State"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-152",
+    "prompt": "Which college football program plays its home games at Bill Snyder Family Stadium?",
+    "options": [
+      "James Madison",
+      "UCF",
+      "Kansas State",
+      "Memphis"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-153",
+    "prompt": "Which college football program plays its home games at Amon G. Carter Stadium?",
+    "options": [
+      "Arkansas",
+      "TCU",
+      "Baylor",
+      "James Madison"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-154",
+    "prompt": "Which college football program plays its home games at McLane Stadium?",
+    "options": [
+      "Minnesota",
+      "Kentucky",
+      "Baylor",
+      "NC State"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-155",
+    "prompt": "Which college football program plays its home games at Jones AT&T Stadium?",
+    "options": [
+      "Duke",
+      "Texas Tech",
+      "Missouri",
+      "Florida"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-156",
+    "prompt": "Which college football program plays its home games at LaVell Edwards Stadium?",
+    "options": [
+      "BYU",
+      "Iowa",
+      "Oklahoma State",
+      "Michigan"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-157",
+    "prompt": "Which college football program plays its home games at Folsom Field?",
+    "options": [
+      "Air Force",
+      "Colorado",
+      "Texas",
+      "Rutgers"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-158",
+    "prompt": "Which college football program plays its home games at Jack Trice Stadium?",
+    "options": [
+      "Georgia Tech",
+      "Iowa State",
+      "Liberty",
+      "Illinois"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-159",
+    "prompt": "Which college football program plays its home games at Milan Puskar Stadium?",
+    "options": [
+      "Florida",
+      "Air Force",
+      "Georgia",
+      "West Virginia"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-160",
+    "prompt": "Which college football program plays its home games at Mountain America Stadium?",
+    "options": [
+      "BYU",
+      "Arizona State",
+      "James Madison",
+      "Texas"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-161",
+    "prompt": "Which college football program plays its home games at Arizona Stadium?",
+    "options": [
+      "Arizona",
+      "Maryland",
+      "SMU",
+      "Utah"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-162",
+    "prompt": "Which college football program plays its home games at David Booth Kansas Memorial Stadium?",
+    "options": [
+      "Indiana",
+      "Kansas",
+      "Minnesota",
+      "North Carolina"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-163",
+    "prompt": "Which college football program plays its home games at FBC Mortgage Stadium?",
+    "options": [
+      "Notre Dame",
+      "BYU",
+      "UCF",
+      "Houston"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-164",
+    "prompt": "Which college football program plays its home games at Notre Dame Stadium?",
+    "options": [
+      "Notre Dame",
+      "Auburn",
+      "Kentucky",
+      "Colorado"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-165",
+    "prompt": "Which college football program plays its home games at Albertsons Stadium?",
+    "options": [
+      "Army",
+      "South Carolina",
+      "Boise State",
+      "Stanford"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-166",
+    "prompt": "Which college football program plays its home games at Michie Stadium?",
+    "options": [
+      "Texas A&M",
+      "Tulane",
+      "Mississippi State",
+      "Army"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-167",
+    "prompt": "Which college football program plays its home games at Navy-Marine Corps Memorial Stadium?",
+    "options": [
+      "Navy",
+      "Houston",
+      "Wisconsin",
+      "Auburn"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-168",
+    "prompt": "Which college football program plays its home games at Falcon Stadium?",
+    "options": [
+      "Arizona State",
+      "Boise State",
+      "Air Force",
+      "UCF"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-169",
+    "prompt": "Which college football program plays its home games at Yulman Stadium?",
+    "options": [
+      "Boise State",
+      "Wake Forest",
+      "Liberty",
+      "Tulane"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-170",
+    "prompt": "Which college football program plays its home games at Simmons Bank Liberty Stadium?",
+    "options": [
+      "Michigan",
+      "Kentucky",
+      "Memphis",
+      "Wisconsin"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-171",
+    "prompt": "What is the name of Alabama's home football stadium?",
+    "options": [
+      "Doak Campbell Stadium",
+      "Boone Pickens Stadium",
+      "Bryant-Denny Stadium",
+      "Tiger Stadium"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-172",
+    "prompt": "What is the name of Georgia's home football stadium?",
+    "options": [
+      "Huntington Bank Stadium",
+      "FBC Mortgage Stadium",
+      "Sanford Stadium",
+      "Simmons Bank Liberty Stadium"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-173",
+    "prompt": "What is the name of LSU's home football stadium?",
+    "options": [
+      "Tiger Stadium",
+      "Williams Stadium",
+      "SHI Stadium",
+      "Rice-Eccles Stadium"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-174",
+    "prompt": "What is the name of Tennessee's home football stadium?",
+    "options": [
+      "FBC Mortgage Stadium",
+      "Beaver Stadium",
+      "Neyland Stadium",
+      "Kyle Field"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-175",
+    "prompt": "What is the name of Florida's home football stadium?",
+    "options": [
+      "Bill Snyder Family Stadium",
+      "McLane Stadium",
+      "Alumni Stadium",
+      "Ben Hill Griffin Stadium"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-176",
+    "prompt": "What is the name of Auburn's home football stadium?",
+    "options": [
+      "Stanford Stadium",
+      "Jordan-Hare Stadium",
+      "Simmons Bank Liberty Stadium",
+      "Mountain America Stadium"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-177",
+    "prompt": "What is the name of Texas's home football stadium?",
+    "options": [
+      "Darrell K Royal-Texas Memorial Stadium",
+      "Carter-Finley Stadium",
+      "Michie Stadium",
+      "Albertsons Stadium"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-178",
+    "prompt": "What is the name of Oklahoma's home football stadium?",
+    "options": [
+      "Rose Bowl",
+      "Yulman Stadium",
+      "Darrell K Royal-Texas Memorial Stadium",
+      "Gaylord Family Oklahoma Memorial Stadium"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-179",
+    "prompt": "What is the name of Texas A&M's home football stadium?",
+    "options": [
+      "Kyle Field",
+      "Ben Hill Griffin Stadium",
+      "McLane Stadium",
+      "L&N Federal Credit Union Stadium"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-180",
+    "prompt": "What is the name of Ole Miss's home football stadium?",
+    "options": [
+      "Bridgeforth Stadium",
+      "Mountain America Stadium",
+      "Ryan Field",
+      "Vaught-Hemingway Stadium"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-181",
+    "prompt": "What is the name of Kentucky's home football stadium?",
+    "options": [
+      "Kroger Field",
+      "TDECU Stadium",
+      "Arizona Stadium",
+      "Scott Stadium"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-182",
+    "prompt": "What is the name of South Carolina's home football stadium?",
+    "options": [
+      "Autzen Stadium",
+      "Jordan-Hare Stadium",
+      "Camp Randall Stadium",
+      "Williams-Brice Stadium"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-183",
+    "prompt": "What is the name of Missouri's home football stadium?",
+    "options": [
+      "Kinnick Stadium",
+      "Doak Campbell Stadium",
+      "Davis Wade Stadium",
+      "Faurot Field"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-184",
+    "prompt": "What is the name of Arkansas's home football stadium?",
+    "options": [
+      "McLane Stadium",
+      "Donald W. Reynolds Razorback Stadium",
+      "Gaylord Family Oklahoma Memorial Stadium",
+      "Bridgeforth Stadium"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-185",
+    "prompt": "What is the name of Mississippi State's home football stadium?",
+    "options": [
+      "Davis Wade Stadium",
+      "Kyle Field",
+      "Yulman Stadium",
+      "Falcon Stadium"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-186",
+    "prompt": "What is the name of Vanderbilt's home football stadium?",
+    "options": [
+      "Arizona Stadium",
+      "Kenan Memorial Stadium",
+      "Albertsons Stadium",
+      "FirstBank Stadium"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-187",
+    "prompt": "What is the name of Ohio State's home football stadium?",
+    "options": [
+      "Ohio Stadium",
+      "Huntington Bank Stadium",
+      "Williams Stadium",
+      "Gerald J. Ford Stadium"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-188",
+    "prompt": "What is the name of Michigan's home football stadium?",
+    "options": [
+      "David Booth Kansas Memorial Stadium",
+      "Jones AT&T Stadium",
+      "Albertsons Stadium",
+      "Michigan Stadium"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-189",
+    "prompt": "What is the name of Penn State's home football stadium?",
+    "options": [
+      "Neyland Stadium",
+      "Beaver Stadium",
+      "Kroger Field",
+      "Bobby Dodd Stadium"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-190",
+    "prompt": "What is the name of Oregon's home football stadium?",
+    "options": [
+      "Folsom Field",
+      "David Booth Kansas Memorial Stadium",
+      "SECU Stadium",
+      "Autzen Stadium"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-191",
+    "prompt": "What is the name of USC's home football stadium?",
+    "options": [
+      "Allegacy Federal Credit Union Stadium",
+      "Los Angeles Memorial Coliseum",
+      "Huntington Bank Stadium",
+      "LaVell Edwards Stadium"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-192",
+    "prompt": "What is the name of Washington's home football stadium?",
+    "options": [
+      "Faurot Field",
+      "Nippert Stadium",
+      "Mountain America Stadium",
+      "Husky Stadium"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-193",
+    "prompt": "What is the name of Iowa's home football stadium?",
+    "options": [
+      "Jack Trice Stadium",
+      "Donald W. Reynolds Razorback Stadium",
+      "Kinnick Stadium",
+      "Sanford Stadium"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-194",
+    "prompt": "What is the name of Wisconsin's home football stadium?",
+    "options": [
+      "Los Angeles Memorial Coliseum",
+      "Camp Randall Stadium",
+      "Amon G. Carter Stadium",
+      "Kinnick Stadium"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-195",
+    "prompt": "What is the name of Michigan State's home football stadium?",
+    "options": [
+      "Huntington Bank Stadium",
+      "Spartan Stadium",
+      "Faurot Field",
+      "Boone Pickens Stadium"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-196",
+    "prompt": "What is the name of UCLA's home football stadium?",
+    "options": [
+      "Gerald J. Ford Stadium",
+      "Rose Bowl",
+      "Simmons Bank Liberty Stadium",
+      "Arizona Stadium"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-197",
+    "prompt": "What is the name of Minnesota's home football stadium?",
+    "options": [
+      "Ryan Field",
+      "Boone Pickens Stadium",
+      "Huntington Bank Stadium",
+      "Falcon Stadium"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-198",
+    "prompt": "What is the name of Florida State's home football stadium?",
+    "options": [
+      "LaVell Edwards Stadium",
+      "Jones AT&T Stadium",
+      "Ryan Field",
+      "Doak Campbell Stadium"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-199",
+    "prompt": "What is the name of North Carolina's home football stadium?",
+    "options": [
+      "Albertsons Stadium",
+      "Kenan Memorial Stadium",
+      "Carter-Finley Stadium",
+      "Jones AT&T Stadium"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-200",
+    "prompt": "What is the name of Virginia Tech's home football stadium?",
+    "options": [
+      "Ohio Stadium",
+      "Navy-Marine Corps Memorial Stadium",
+      "Los Angeles Memorial Coliseum",
+      "Lane Stadium"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-201",
+    "prompt": "What is the name of Louisville's home football stadium?",
+    "options": [
+      "Kenan Memorial Stadium",
+      "Bobby Dodd Stadium",
+      "L&N Federal Credit Union Stadium",
+      "Ben Hill Griffin Stadium"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-202",
+    "prompt": "What is the name of NC State's home football stadium?",
+    "options": [
+      "Simmons Bank Liberty Stadium",
+      "JMA Wireless Dome",
+      "Carter-Finley Stadium",
+      "Amon G. Carter Stadium"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-203",
+    "prompt": "What is the name of Georgia Tech's home football stadium?",
+    "options": [
+      "Kroger Field",
+      "Bill Snyder Family Stadium",
+      "Bobby Dodd Stadium",
+      "JMA Wireless Dome"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-204",
+    "prompt": "What is the name of Virginia's home football stadium?",
+    "options": [
+      "Darrell K Royal-Texas Memorial Stadium",
+      "Gaylord Family Oklahoma Memorial Stadium",
+      "Scott Stadium",
+      "Sanford Stadium"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-205",
+    "prompt": "What is the name of Utah's home football stadium?",
+    "options": [
+      "Davis Wade Stadium",
+      "Rice-Eccles Stadium",
+      "Milan Puskar Stadium",
+      "Arizona Stadium"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-206",
+    "prompt": "What is the name of Oklahoma State's home football stadium?",
+    "options": [
+      "Darrell K Royal-Texas Memorial Stadium",
+      "Folsom Field",
+      "Nippert Stadium",
+      "Boone Pickens Stadium"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-207",
+    "prompt": "What is the name of Kansas State's home football stadium?",
+    "options": [
+      "Bill Snyder Family Stadium",
+      "Kinnick Stadium",
+      "Autzen Stadium",
+      "Jones AT&T Stadium"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-208",
+    "prompt": "What is the name of TCU's home football stadium?",
+    "options": [
+      "Amon G. Carter Stadium",
+      "Stanford Stadium",
+      "Bobby Dodd Stadium",
+      "Houchens Industries-L.T. Smith Stadium"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-209",
+    "prompt": "What is the name of Baylor's home football stadium?",
+    "options": [
+      "David Booth Kansas Memorial Stadium",
+      "Williams-Brice Stadium",
+      "McLane Stadium",
+      "Simmons Bank Liberty Stadium"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-210",
+    "prompt": "What is the name of Texas Tech's home football stadium?",
+    "options": [
+      "Jones AT&T Stadium",
+      "Michigan Stadium",
+      "Jack Trice Stadium",
+      "Ben Hill Griffin Stadium"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-211",
+    "prompt": "What is the name of BYU's home football stadium?",
+    "options": [
+      "Michie Stadium",
+      "Bobby Dodd Stadium",
+      "TDECU Stadium",
+      "LaVell Edwards Stadium"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-212",
+    "prompt": "What is the name of Colorado's home football stadium?",
+    "options": [
+      "Williams Stadium",
+      "Huntington Bank Stadium",
+      "Faurot Field",
+      "Folsom Field"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-213",
+    "prompt": "What is the name of Iowa State's home football stadium?",
+    "options": [
+      "Rose Bowl",
+      "Kyle Field",
+      "Alumni Stadium",
+      "Jack Trice Stadium"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-214",
+    "prompt": "What is the name of West Virginia's home football stadium?",
+    "options": [
+      "Simmons Bank Liberty Stadium",
+      "SHI Stadium",
+      "Kroger Field",
+      "Milan Puskar Stadium"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-215",
+    "prompt": "What is the name of Arizona State's home football stadium?",
+    "options": [
+      "Jordan-Hare Stadium",
+      "Mountain America Stadium",
+      "Wallace Wade Stadium",
+      "LaVell Edwards Stadium"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-216",
+    "prompt": "What is the name of Arizona's home football stadium?",
+    "options": [
+      "Doak Campbell Stadium",
+      "SHI Stadium",
+      "Williams-Brice Stadium",
+      "Arizona Stadium"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-217",
+    "prompt": "What is the name of Kansas's home football stadium?",
+    "options": [
+      "Vaught-Hemingway Stadium",
+      "David Booth Kansas Memorial Stadium",
+      "Kidd Brewer Stadium",
+      "Navy-Marine Corps Memorial Stadium"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-218",
+    "prompt": "What is the name of UCF's home football stadium?",
+    "options": [
+      "Spartan Stadium",
+      "Arizona Stadium",
+      "Vaught-Hemingway Stadium",
+      "FBC Mortgage Stadium"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-219",
+    "prompt": "What is the name of Notre Dame's home football stadium?",
+    "options": [
+      "Kenan Memorial Stadium",
+      "Ben Hill Griffin Stadium",
+      "Jordan-Hare Stadium",
+      "Notre Dame Stadium"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-220",
+    "prompt": "What is the name of Boise State's home football stadium?",
+    "options": [
+      "Albertsons Stadium",
+      "Rice-Eccles Stadium",
+      "Folsom Field",
+      "Beaver Stadium"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-221",
+    "prompt": "What is the name of Army's home football stadium?",
+    "options": [
+      "Camp Randall Stadium",
+      "Jack Trice Stadium",
+      "Michie Stadium",
+      "Ross-Ade Stadium"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-222",
+    "prompt": "What is the name of Navy's home football stadium?",
+    "options": [
+      "Darrell K Royal-Texas Memorial Stadium",
+      "Navy-Marine Corps Memorial Stadium",
+      "Tiger Stadium",
+      "Kinnick Stadium"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-223",
+    "prompt": "What is the name of Air Force's home football stadium?",
+    "options": [
+      "Navy-Marine Corps Memorial Stadium",
+      "Amon G. Carter Stadium",
+      "Falcon Stadium",
+      "Nippert Stadium"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-224",
+    "prompt": "What is the name of Tulane's home football stadium?",
+    "options": [
+      "Falcon Stadium",
+      "Rice-Eccles Stadium",
+      "Houchens Industries-L.T. Smith Stadium",
+      "Yulman Stadium"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-225",
+    "prompt": "What is the name of Memphis's home football stadium?",
+    "options": [
+      "Alumni Stadium",
+      "Darrell K Royal-Texas Memorial Stadium",
+      "Falcon Stadium",
+      "Simmons Bank Liberty Stadium"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-226",
+    "prompt": "Which team won the 2025 season FBS national championship?",
+    "options": [
+      "Georgia",
+      "Texas",
+      "Auburn",
+      "Indiana"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-227",
+    "prompt": "Which team won the 2024 season FBS national championship?",
+    "options": [
+      "Virginia Tech",
+      "Ohio State",
+      "Indiana",
+      "Oregon"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-228",
+    "prompt": "Which team won the 2023 season FBS national championship?",
+    "options": [
+      "Washington",
+      "Florida",
+      "Michigan",
+      "Alabama"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-229",
+    "prompt": "Which team won the 2022 season FBS national championship?",
+    "options": [
+      "Georgia",
+      "Florida State",
+      "Washington",
+      "Miami (FL)"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-230",
+    "prompt": "Which team won the 2021 season FBS national championship?",
+    "options": [
+      "Oregon",
+      "Florida",
+      "Georgia",
+      "Oklahoma"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-231",
+    "prompt": "Which team won the 2020 season FBS national championship?",
+    "options": [
+      "Indiana",
+      "Notre Dame",
+      "Alabama",
+      "Tennessee"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-232",
+    "prompt": "Which team won the 2019 season FBS national championship?",
+    "options": [
+      "LSU",
+      "Washington",
+      "Notre Dame",
+      "Auburn"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-233",
+    "prompt": "Which team won the 2018 season FBS national championship?",
+    "options": [
+      "Tennessee",
+      "Indiana",
+      "Texas",
+      "Clemson"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-234",
+    "prompt": "Which team won the 2017 season FBS national championship?",
+    "options": [
+      "Florida State",
+      "Alabama",
+      "Notre Dame",
+      "Oregon"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-235",
+    "prompt": "Which team won the 2016 season FBS national championship?",
+    "options": [
+      "Clemson",
+      "Oregon",
+      "Alabama",
+      "Virginia Tech"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-236",
+    "prompt": "Which team won the 2015 season FBS national championship?",
+    "options": [
+      "Nebraska",
+      "Tennessee",
+      "Washington",
+      "Alabama"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-237",
+    "prompt": "Which team won the 2014 season FBS national championship?",
+    "options": [
+      "Oklahoma",
+      "Washington",
+      "Alabama",
+      "Ohio State"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-238",
+    "prompt": "Which team won the 2013 season FBS national championship?",
+    "options": [
+      "Tennessee",
+      "LSU",
+      "Oklahoma",
+      "Florida State"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-239",
+    "prompt": "Which team won the 2012 season FBS national championship?",
+    "options": [
+      "Ohio State",
+      "LSU",
+      "Alabama",
+      "Indiana"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-240",
+    "prompt": "Which team won the 2011 season FBS national championship?",
+    "options": [
+      "Virginia Tech",
+      "Alabama",
+      "USC",
+      "Miami (FL)"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-241",
+    "prompt": "Which team won the 2010 season FBS national championship?",
+    "options": [
+      "Auburn",
+      "USC",
+      "Florida State",
+      "Tennessee"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-242",
+    "prompt": "Which team won the 2009 season FBS national championship?",
+    "options": [
+      "Alabama",
+      "Indiana",
+      "Washington",
+      "Virginia Tech"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-243",
+    "prompt": "Which team won the 2008 season FBS national championship?",
+    "options": [
+      "Florida",
+      "Auburn",
+      "Alabama",
+      "Ohio State"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-244",
+    "prompt": "Which team won the 2007 season FBS national championship?",
+    "options": [
+      "LSU",
+      "Notre Dame",
+      "Georgia",
+      "Auburn"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-245",
+    "prompt": "Which team won the 2006 season FBS national championship?",
+    "options": [
+      "Florida State",
+      "Nebraska",
+      "Florida",
+      "Washington"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-246",
+    "prompt": "Which team won the 2005 season FBS national championship?",
+    "options": [
+      "Oregon",
+      "Florida State",
+      "Texas",
+      "Washington"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-247",
+    "prompt": "Which team won the 2003 season FBS national championship?",
+    "options": [
+      "TCU",
+      "Florida",
+      "LSU",
+      "Miami (FL)"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-248",
+    "prompt": "Which team won the 2002 season FBS national championship?",
+    "options": [
+      "Florida",
+      "Miami (FL)",
+      "Oklahoma",
+      "Ohio State"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-249",
+    "prompt": "Which team won the 2001 season FBS national championship?",
+    "options": [
+      "Florida State",
+      "Nebraska",
+      "Miami (FL)",
+      "Clemson"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-250",
+    "prompt": "Which team won the 2000 season FBS national championship?",
+    "options": [
+      "Nebraska",
+      "Miami (FL)",
+      "LSU",
+      "Oklahoma"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-251",
+    "prompt": "Which team won the 1999 season FBS national championship?",
+    "options": [
+      "Texas",
+      "Florida State",
+      "Washington",
+      "Oklahoma"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-252",
+    "prompt": "Which team won the 1998 season FBS national championship?",
+    "options": [
+      "TCU",
+      "Tennessee",
+      "Texas",
+      "Indiana"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-253",
+    "prompt": "Which team lost in the 2025 season FBS national championship game?",
+    "options": [
+      "Clemson",
+      "Miami (FL)",
+      "LSU",
+      "Auburn"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-254",
+    "prompt": "Which team lost in the 2024 season FBS national championship game?",
+    "options": [
+      "Washington",
+      "Notre Dame",
+      "Florida",
+      "Tennessee"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-255",
+    "prompt": "Which team lost in the 2023 season FBS national championship game?",
+    "options": [
+      "Oklahoma",
+      "Miami (FL)",
+      "Oregon",
+      "Washington"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-256",
+    "prompt": "Which team lost in the 2022 season FBS national championship game?",
+    "options": [
+      "Ohio State",
+      "USC",
+      "TCU",
+      "Alabama"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-257",
+    "prompt": "Which team lost in the 2021 season FBS national championship game?",
+    "options": [
+      "Tennessee",
+      "Ohio State",
+      "Alabama",
+      "Michigan"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-258",
+    "prompt": "Which team lost in the 2020 season FBS national championship game?",
+    "options": [
+      "Alabama",
+      "Miami (FL)",
+      "Ohio State",
+      "USC"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-259",
+    "prompt": "Which team lost in the 2019 season FBS national championship game?",
+    "options": [
+      "Clemson",
+      "Michigan",
+      "Nebraska",
+      "Oklahoma"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-260",
+    "prompt": "Which team lost in the 2018 season FBS national championship game?",
+    "options": [
+      "Alabama",
+      "Michigan",
+      "TCU",
+      "Auburn"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-261",
+    "prompt": "Which team lost in the 2017 season FBS national championship game?",
+    "options": [
+      "Notre Dame",
+      "Oregon",
+      "Georgia",
+      "Florida"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-262",
+    "prompt": "Which team lost in the 2016 season FBS national championship game?",
+    "options": [
+      "Indiana",
+      "Alabama",
+      "Oregon",
+      "Ohio State"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-263",
+    "prompt": "Which team lost in the 2015 season FBS national championship game?",
+    "options": [
+      "Miami (FL)",
+      "Oregon",
+      "Michigan",
+      "Clemson"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-264",
+    "prompt": "Which team lost in the 2014 season FBS national championship game?",
+    "options": [
+      "Clemson",
+      "Nebraska",
+      "Oregon",
+      "Alabama"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-265",
+    "prompt": "Which team lost in the 2013 season FBS national championship game?",
+    "options": [
+      "Alabama",
+      "Notre Dame",
+      "Auburn",
+      "Miami (FL)"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-266",
+    "prompt": "Which team lost in the 2012 season FBS national championship game?",
+    "options": [
+      "Notre Dame",
+      "Florida",
+      "Washington",
+      "Florida State"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-267",
+    "prompt": "Which team lost in the 2011 season FBS national championship game?",
+    "options": [
+      "LSU",
+      "Florida",
+      "Washington",
+      "Georgia"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-268",
+    "prompt": "Which team lost in the 2010 season FBS national championship game?",
+    "options": [
+      "Washington",
+      "Clemson",
+      "Tennessee",
+      "Oregon"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-269",
+    "prompt": "Which team lost in the 2009 season FBS national championship game?",
+    "options": [
+      "Clemson",
+      "LSU",
+      "Tennessee",
+      "Texas"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-270",
+    "prompt": "Which team lost in the 2008 season FBS national championship game?",
+    "options": [
+      "Oregon",
+      "Oklahoma",
+      "Georgia",
+      "Washington"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-271",
+    "prompt": "Which team lost in the 2007 season FBS national championship game?",
+    "options": [
+      "Ohio State",
+      "Notre Dame",
+      "Miami (FL)",
+      "Florida"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-272",
+    "prompt": "Which team lost in the 2006 season FBS national championship game?",
+    "options": [
+      "Texas",
+      "Ohio State",
+      "Florida State",
+      "Virginia Tech"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-273",
+    "prompt": "Which team lost in the 2005 season FBS national championship game?",
+    "options": [
+      "USC",
+      "Notre Dame",
+      "LSU",
+      "Nebraska"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-274",
+    "prompt": "Which team lost in the 2004 season FBS national championship game?",
+    "options": [
+      "USC",
+      "Oklahoma",
+      "Nebraska",
+      "Florida State"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-275",
+    "prompt": "Which team lost in the 2003 season FBS national championship game?",
+    "options": [
+      "Michigan",
+      "LSU",
+      "Oklahoma",
+      "USC"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-276",
+    "prompt": "Which team lost in the 2002 season FBS national championship game?",
+    "options": [
+      "Clemson",
+      "Miami (FL)",
+      "USC",
+      "LSU"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-277",
+    "prompt": "Which team lost in the 2001 season FBS national championship game?",
+    "options": [
+      "Nebraska",
+      "Texas",
+      "TCU",
+      "Florida State"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-278",
+    "prompt": "Which team lost in the 2000 season FBS national championship game?",
+    "options": [
+      "USC",
+      "Florida State",
+      "Alabama",
+      "Washington"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-279",
+    "prompt": "Which team lost in the 1999 season FBS national championship game?",
+    "options": [
+      "Virginia Tech",
+      "Texas",
+      "Florida State",
+      "Tennessee"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-280",
+    "prompt": "Which team lost in the 1998 season FBS national championship game?",
+    "options": [
+      "Alabama",
+      "Miami (FL)",
+      "Florida State",
+      "Nebraska"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-281",
+    "prompt": "Who won the 2026 Heisman Memorial Trophy?",
+    "options": [
+      "Danny Wuerffel",
+      "Jeremiah Smith",
+      "Robert Griffin III",
+      "Jameis Winston"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-282",
+    "prompt": "Who won the 2024 Heisman Memorial Trophy?",
+    "options": [
+      "Troy Smith",
+      "Marcus Mariota",
+      "Jeremiah Smith",
+      "Travis Hunter"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-283",
+    "prompt": "Who won the 2023 Heisman Memorial Trophy?",
+    "options": [
+      "Johnny Manziel",
+      "Jayden Daniels",
+      "Chris Weinke",
+      "Troy Smith"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-284",
+    "prompt": "Who won the 2022 Heisman Memorial Trophy?",
+    "options": [
+      "Kyler Murray",
+      "Caleb Williams",
+      "Matt Leinart",
+      "Ron Dayne"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-285",
+    "prompt": "Who won the 2021 Heisman Memorial Trophy?",
+    "options": [
+      "DeVonta Smith",
+      "Bryce Young",
+      "Marcus Mariota",
+      "Cam Newton"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-286",
+    "prompt": "Who won the 2020 Heisman Memorial Trophy?",
+    "options": [
+      "DeVonta Smith",
+      "Eddie George",
+      "Baker Mayfield",
+      "Jameis Winston"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-287",
+    "prompt": "Who won the 2019 Heisman Memorial Trophy?",
+    "options": [
+      "Jason White",
+      "Joe Burrow",
+      "Ricky Williams",
+      "DeVonta Smith"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-288",
+    "prompt": "Who won the 2018 Heisman Memorial Trophy?",
+    "options": [
+      "Travis Hunter",
+      "Kyler Murray",
+      "Sam Bradford",
+      "DeVonta Smith"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-289",
+    "prompt": "Who won the 2017 Heisman Memorial Trophy?",
+    "options": [
+      "Reggie Bush",
+      "Eddie George",
+      "Troy Smith",
+      "Baker Mayfield"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-290",
+    "prompt": "Who won the 2016 Heisman Memorial Trophy?",
+    "options": [
+      "Bryce Young",
+      "Lamar Jackson",
+      "Reggie Bush",
+      "Jason White"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-291",
+    "prompt": "Who won the 2015 Heisman Memorial Trophy?",
+    "options": [
+      "Eddie George",
+      "Joe Burrow",
+      "Derrick Henry",
+      "Bryce Young"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-292",
+    "prompt": "Who won the 2014 Heisman Memorial Trophy?",
+    "options": [
+      "Ron Dayne",
+      "Travis Hunter",
+      "Chris Weinke",
+      "Marcus Mariota"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-293",
+    "prompt": "Who won the 2013 Heisman Memorial Trophy?",
+    "options": [
+      "Bryce Young",
+      "Kyler Murray",
+      "Travis Hunter",
+      "Jameis Winston"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-294",
+    "prompt": "Who won the 2012 Heisman Memorial Trophy?",
+    "options": [
+      "Troy Smith",
+      "Joe Burrow",
+      "Sam Bradford",
+      "Johnny Manziel"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-295",
+    "prompt": "Who won the 2011 Heisman Memorial Trophy?",
+    "options": [
+      "Robert Griffin III",
+      "Kyler Murray",
+      "Ricky Williams",
+      "Jayden Daniels"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-296",
+    "prompt": "Who won the 2010 Heisman Memorial Trophy?",
+    "options": [
+      "Cam Newton",
+      "Carson Palmer",
+      "Jeremiah Smith",
+      "Joe Burrow"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-297",
+    "prompt": "Who won the 2009 Heisman Memorial Trophy?",
+    "options": [
+      "Reggie Bush",
+      "Marcus Mariota",
+      "Cam Newton",
+      "Mark Ingram II"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-298",
+    "prompt": "Who won the 2008 Heisman Memorial Trophy?",
+    "options": [
+      "Caleb Williams",
+      "Jameis Winston",
+      "Bryce Young",
+      "Sam Bradford"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-299",
+    "prompt": "Who won the 2007 Heisman Memorial Trophy?",
+    "options": [
+      "Lamar Jackson",
+      "Bryce Young",
+      "Jayden Daniels",
+      "Tim Tebow"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-300",
+    "prompt": "Who won the 2006 Heisman Memorial Trophy?",
+    "options": [
+      "Ricky Williams",
+      "Troy Smith",
+      "Charles Woodson",
+      "Ron Dayne"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-301",
+    "prompt": "Who won the 2005 Heisman Memorial Trophy?",
+    "options": [
+      "Troy Smith",
+      "Cam Newton",
+      "Joe Burrow",
+      "Reggie Bush"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-302",
+    "prompt": "Who won the 2004 Heisman Memorial Trophy?",
+    "options": [
+      "Jameis Winston",
+      "Matt Leinart",
+      "DeVonta Smith",
+      "Tim Tebow"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-303",
+    "prompt": "Who won the 2003 Heisman Memorial Trophy?",
+    "options": [
+      "Eddie George",
+      "Jason White",
+      "Marcus Mariota",
+      "Carson Palmer"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-304",
+    "prompt": "Who won the 2002 Heisman Memorial Trophy?",
+    "options": [
+      "Derrick Henry",
+      "Eric Crouch",
+      "Carson Palmer",
+      "Jameis Winston"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-305",
+    "prompt": "Who won the 2001 Heisman Memorial Trophy?",
+    "options": [
+      "Cam Newton",
+      "Eddie George",
+      "Eric Crouch",
+      "DeVonta Smith"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-306",
+    "prompt": "Who won the 2000 Heisman Memorial Trophy?",
+    "options": [
+      "Eric Crouch",
+      "Jameis Winston",
+      "Baker Mayfield",
+      "Chris Weinke"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-307",
+    "prompt": "Who won the 1999 Heisman Memorial Trophy?",
+    "options": [
+      "Jayden Daniels",
+      "Kyler Murray",
+      "Ricky Williams",
+      "Ron Dayne"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-308",
+    "prompt": "Who won the 1998 Heisman Memorial Trophy?",
+    "options": [
+      "Mark Ingram II",
+      "Ricky Williams",
+      "Robert Griffin III",
+      "Cam Newton"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-309",
+    "prompt": "Who won the 1997 Heisman Memorial Trophy?",
+    "options": [
+      "Charles Woodson",
+      "Mark Ingram II",
+      "Chris Weinke",
+      "Carson Palmer"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-310",
+    "prompt": "Who won the 1996 Heisman Memorial Trophy?",
+    "options": [
+      "Danny Wuerffel",
+      "Jason White",
+      "Travis Hunter",
+      "Jameis Winston"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-311",
+    "prompt": "Who won the 1995 Heisman Memorial Trophy?",
+    "options": [
+      "Eddie George",
+      "Jameis Winston",
+      "Jason White",
+      "Kyler Murray"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-312",
+    "prompt": "Which school did 2026 Heisman Trophy winner Jeremiah Smith represent?",
+    "options": [
+      "Auburn",
+      "Ohio State",
+      "Louisville",
+      "Nebraska"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-313",
+    "prompt": "Which school did 2024 Heisman Trophy winner Travis Hunter represent?",
+    "options": [
+      "Auburn",
+      "Florida State",
+      "USC",
+      "Colorado"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-314",
+    "prompt": "Which school did 2023 Heisman Trophy winner Jayden Daniels represent?",
+    "options": [
+      "Baylor",
+      "Florida State",
+      "LSU",
+      "Oklahoma"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-315",
+    "prompt": "Which school did 2022 Heisman Trophy winner Caleb Williams represent?",
+    "options": [
+      "Alabama",
+      "USC",
+      "Wisconsin",
+      "Ohio State"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-316",
+    "prompt": "Which school did 2021 Heisman Trophy winner Bryce Young represent?",
+    "options": [
+      "USC",
+      "Colorado",
+      "Louisville",
+      "Alabama"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-317",
+    "prompt": "Which school did 2020 Heisman Trophy winner DeVonta Smith represent?",
+    "options": [
+      "Oklahoma",
+      "Baylor",
+      "Alabama",
+      "Nebraska"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-318",
+    "prompt": "Which school did 2019 Heisman Trophy winner Joe Burrow represent?",
+    "options": [
+      "LSU",
+      "Texas A&M",
+      "Nebraska",
+      "Ohio State"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-319",
+    "prompt": "Which school did 2018 Heisman Trophy winner Kyler Murray represent?",
+    "options": [
+      "Texas A&M",
+      "Florida State",
+      "Oklahoma",
+      "LSU"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-320",
+    "prompt": "Which school did 2017 Heisman Trophy winner Baker Mayfield represent?",
+    "options": [
+      "Florida State",
+      "Michigan",
+      "Oregon",
+      "Oklahoma"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-321",
+    "prompt": "Which school did 2016 Heisman Trophy winner Lamar Jackson represent?",
+    "options": [
+      "Michigan",
+      "LSU",
+      "Ohio State",
+      "Louisville"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-322",
+    "prompt": "Which school did 2015 Heisman Trophy winner Derrick Henry represent?",
+    "options": [
+      "Wisconsin",
+      "Alabama",
+      "LSU",
+      "Michigan"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-323",
+    "prompt": "Which school did 2014 Heisman Trophy winner Marcus Mariota represent?",
+    "options": [
+      "Oregon",
+      "Louisville",
+      "Ohio State",
+      "Texas"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-324",
+    "prompt": "Which school did 2013 Heisman Trophy winner Jameis Winston represent?",
+    "options": [
+      "Florida",
+      "Florida State",
+      "Auburn",
+      "Louisville"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-325",
+    "prompt": "Which school did 2012 Heisman Trophy winner Johnny Manziel represent?",
+    "options": [
+      "Auburn",
+      "Florida State",
+      "Wisconsin",
+      "Texas A&M"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-326",
+    "prompt": "Which school did 2011 Heisman Trophy winner Robert Griffin III represent?",
+    "options": [
+      "Ohio State",
+      "Auburn",
+      "Texas A&M",
+      "Baylor"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-327",
+    "prompt": "Which school did 2010 Heisman Trophy winner Cam Newton represent?",
+    "options": [
+      "Florida State",
+      "Baylor",
+      "Alabama",
+      "Auburn"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-328",
+    "prompt": "Which school did 2009 Heisman Trophy winner Mark Ingram II represent?",
+    "options": [
+      "Nebraska",
+      "Louisville",
+      "Wisconsin",
+      "Alabama"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-329",
+    "prompt": "Which school did 2008 Heisman Trophy winner Sam Bradford represent?",
+    "options": [
+      "Baylor",
+      "Ohio State",
+      "Michigan",
+      "Oklahoma"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-330",
+    "prompt": "Which school did 2007 Heisman Trophy winner Tim Tebow represent?",
+    "options": [
+      "Auburn",
+      "Florida",
+      "Louisville",
+      "Baylor"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-331",
+    "prompt": "Which school did 2006 Heisman Trophy winner Troy Smith represent?",
+    "options": [
+      "Auburn",
+      "Nebraska",
+      "Colorado",
+      "Ohio State"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-332",
+    "prompt": "Which school did 2005 Heisman Trophy winner Reggie Bush represent?",
+    "options": [
+      "Texas",
+      "USC",
+      "Colorado",
+      "Florida"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-333",
+    "prompt": "Which school did 2004 Heisman Trophy winner Matt Leinart represent?",
+    "options": [
+      "Louisville",
+      "Michigan",
+      "Oklahoma",
+      "USC"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-334",
+    "prompt": "Which school did 2003 Heisman Trophy winner Jason White represent?",
+    "options": [
+      "Oklahoma",
+      "Louisville",
+      "Ohio State",
+      "Florida State"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-335",
+    "prompt": "Which school did 2002 Heisman Trophy winner Carson Palmer represent?",
+    "options": [
+      "USC",
+      "Alabama",
+      "Baylor",
+      "Louisville"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-336",
+    "prompt": "Which school did 2001 Heisman Trophy winner Eric Crouch represent?",
+    "options": [
+      "Texas",
+      "Baylor",
+      "Nebraska",
+      "USC"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-337",
+    "prompt": "Which school did 2000 Heisman Trophy winner Chris Weinke represent?",
+    "options": [
+      "Wisconsin",
+      "Oregon",
+      "Oklahoma",
+      "Florida State"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-338",
+    "prompt": "Which school did 1999 Heisman Trophy winner Ron Dayne represent?",
+    "options": [
+      "Oregon",
+      "Wisconsin",
+      "Alabama",
+      "Louisville"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-339",
+    "prompt": "Which school did 1998 Heisman Trophy winner Ricky Williams represent?",
+    "options": [
+      "Louisville",
+      "Michigan",
+      "Texas",
+      "Oklahoma"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-340",
+    "prompt": "Which school did 1997 Heisman Trophy winner Charles Woodson represent?",
+    "options": [
+      "USC",
+      "Oregon",
+      "Texas",
+      "Michigan"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-341",
+    "prompt": "Which school did 1996 Heisman Trophy winner Danny Wuerffel represent?",
+    "options": [
+      "Nebraska",
+      "Baylor",
+      "Florida",
+      "USC"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-342",
+    "prompt": "Which school did 1995 Heisman Trophy winner Eddie George represent?",
+    "options": [
+      "Nebraska",
+      "LSU",
+      "Texas",
+      "Ohio State"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-343",
+    "prompt": "What is the famous name or trophy of the Michigan vs. Ohio State college football rivalry?",
+    "options": [
+      "The Game",
+      "Red River Rivalry",
+      "Paul Bunyan's Axe",
+      "FSU-Miami Rivalry"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-344",
+    "prompt": "What is the famous name or trophy of the Alabama vs. Auburn college football rivalry?",
+    "options": [
+      "Iron Bowl",
+      "Big Game",
+      "Sunshine Showdown",
+      "Cy-Hawk Trophy"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-345",
+    "prompt": "What is the famous name or trophy of the Texas vs. Oklahoma college football rivalry?",
+    "options": [
+      "Apple Cup",
+      "Red River Rivalry",
+      "Territorial Cup",
+      "Governor's Cup"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-346",
+    "prompt": "What is the famous name or trophy of the Florida vs. Georgia college football rivalry?",
+    "options": [
+      "World's Largest Outdoor Cocktail Party",
+      "Red River Rivalry",
+      "Paul Bunyan Trophy",
+      "America's Game"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-347",
+    "prompt": "What is the famous name or trophy of the Army vs. Navy college football rivalry?",
+    "options": [
+      "Clean, Old-Fashioned Hate",
+      "Holy War",
+      "Apple Cup",
+      "America's Game"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-348",
+    "prompt": "What is the famous name or trophy of the Ole Miss vs. Mississippi State college football rivalry?",
+    "options": [
+      "Iron Bowl",
+      "Egg Bowl",
+      "Holy War",
+      "Clean, Old-Fashioned Hate"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-349",
+    "prompt": "What is the famous name or trophy of the Indiana vs. Purdue college football rivalry?",
+    "options": [
+      "Apple Cup",
+      "Illibuck",
+      "Old Oaken Bucket",
+      "Border War"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-350",
+    "prompt": "What is the famous name or trophy of the Minnesota vs. Wisconsin college football rivalry?",
+    "options": [
+      "Floyd of Rosedale",
+      "Bedlam Series",
+      "FSU-Miami Rivalry",
+      "Paul Bunyan's Axe"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-351",
+    "prompt": "What is the famous name or trophy of the Iowa vs. Iowa State college football rivalry?",
+    "options": [
+      "America's Game",
+      "Clean, Old-Fashioned Hate",
+      "Iron Bowl",
+      "Cy-Hawk Trophy"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-352",
+    "prompt": "What is the famous name or trophy of the Michigan vs. Michigan State college football rivalry?",
+    "options": [
+      "Cy-Hawk Trophy",
+      "Governor's Cup",
+      "FSU-Miami Rivalry",
+      "Paul Bunyan Trophy"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-353",
+    "prompt": "What is the famous name or trophy of the Oregon vs. Oregon State college football rivalry?",
+    "options": [
+      "Civil War",
+      "Iron Bowl",
+      "Third Saturday in October",
+      "Territorial Cup"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-354",
+    "prompt": "What is the famous name or trophy of the Washington vs. Washington State college football rivalry?",
+    "options": [
+      "Apple Cup",
+      "Clean, Old-Fashioned Hate",
+      "Lone Star Showdown / SEC Rivalry",
+      "Heroes Game"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-355",
+    "prompt": "What is the famous name or trophy of the Utah vs. BYU college football rivalry?",
+    "options": [
+      "Holy War",
+      "Third Saturday in October",
+      "Purdue Cannon",
+      "Bedlam Series"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-356",
+    "prompt": "What is the famous name or trophy of the Stanford vs. California college football rivalry?",
+    "options": [
+      "Old Oaken Bucket",
+      "Purdue Cannon",
+      "Big Game",
+      "Civil War"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-357",
+    "prompt": "What is the famous name or trophy of the USC vs. UCLA college football rivalry?",
+    "options": [
+      "Victory Bell",
+      "Civil War",
+      "Third Saturday in October",
+      "Red River Rivalry"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-358",
+    "prompt": "What is the famous name or trophy of the Kentucky vs. Louisville college football rivalry?",
+    "options": [
+      "Floyd of Rosedale",
+      "Governor's Cup",
+      "Civil War",
+      "Territorial Cup"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-359",
+    "prompt": "What is the famous name or trophy of the Clemson vs. South Carolina college football rivalry?",
+    "options": [
+      "Clean, Old-Fashioned Hate",
+      "Old Oaken Bucket",
+      "Sunshine Showdown",
+      "Palmetto Bowl"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-360",
+    "prompt": "What is the famous name or trophy of the Florida vs. Florida State college football rivalry?",
+    "options": [
+      "Backyard Brawl",
+      "Clean, Old-Fashioned Hate",
+      "Battle for the Golden Boot",
+      "Sunshine Showdown"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-361",
+    "prompt": "What is the famous name or trophy of the Oklahoma vs. Oklahoma State college football rivalry?",
+    "options": [
+      "America's Game",
+      "Bedlam Series",
+      "Governor's Cup",
+      "Palmetto Bowl"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-362",
+    "prompt": "What is the famous name or trophy of the North Carolina vs. Duke college football rivalry?",
+    "options": [
+      "Apple Cup",
+      "Cy-Hawk Trophy",
+      "Victory Bell",
+      "America's Game"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-363",
+    "prompt": "What is the famous name or trophy of the Kansas vs. Missouri college football rivalry?",
+    "options": [
+      "Clean, Old-Fashioned Hate",
+      "Border War",
+      "Iron Bowl",
+      "Big Game"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-364",
+    "prompt": "What is the famous name or trophy of the West Virginia vs. Pittsburgh college football rivalry?",
+    "options": [
+      "Backyard Brawl",
+      "Bedlam Series",
+      "Cy-Hawk Trophy",
+      "Iron Bowl"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-365",
+    "prompt": "What is the famous name or trophy of the Nebraska vs. Iowa college football rivalry?",
+    "options": [
+      "Backyard Brawl",
+      "Paul Bunyan's Axe",
+      "Heroes Game",
+      "Red River Rivalry"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-366",
+    "prompt": "What is the famous name or trophy of the Georgia vs. Georgia Tech college football rivalry?",
+    "options": [
+      "Egg Bowl",
+      "Clean, Old-Fashioned Hate",
+      "Governor's Cup",
+      "Heroes Game"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-367",
+    "prompt": "What is the famous name or trophy of the Tennessee vs. Alabama college football rivalry?",
+    "options": [
+      "Purdue Cannon",
+      "Holy War",
+      "Third Saturday in October",
+      "Battle for the Golden Boot"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-368",
+    "prompt": "What is the famous name or trophy of the LSU vs. Arkansas college football rivalry?",
+    "options": [
+      "Battle for the Golden Boot",
+      "Backyard Brawl",
+      "Victory Bell",
+      "Territorial Cup"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-369",
+    "prompt": "What is the famous name or trophy of the Texas A&M vs. LSU college football rivalry?",
+    "options": [
+      "Old Oaken Bucket",
+      "Lone Star Showdown / SEC Rivalry",
+      "Illibuck",
+      "Backyard Brawl"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-370",
+    "prompt": "What is the famous name or trophy of the Ohio State vs. Illinois college football rivalry?",
+    "options": [
+      "Illibuck",
+      "Civil War",
+      "Floyd of Rosedale",
+      "Cy-Hawk Trophy"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-371",
+    "prompt": "What is the famous name or trophy of the Minnesota vs. Iowa college football rivalry?",
+    "options": [
+      "The Game",
+      "Cy-Hawk Trophy",
+      "Floyd of Rosedale",
+      "Governor's Cup"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-372",
+    "prompt": "What is the famous name or trophy of the Purdue vs. Illinois college football rivalry?",
+    "options": [
+      "Illibuck",
+      "Civil War",
+      "Sunshine Showdown",
+      "Purdue Cannon"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-373",
+    "prompt": "What is the famous name or trophy of the Miami (FL) vs. Florida State college football rivalry?",
+    "options": [
+      "FSU-Miami Rivalry",
+      "Bedlam Series",
+      "Floyd of Rosedale",
+      "Battle for the Golden Boot"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-374",
+    "prompt": "What is the famous name or trophy of the Arizona vs. Arizona State college football rivalry?",
+    "options": [
+      "Old Oaken Bucket",
+      "Territorial Cup",
+      "Lone Star Showdown / SEC Rivalry",
+      "Red River Rivalry"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-375",
+    "prompt": "Which team defeated Miami (FL) 27-21 to win the 2026 CFP National Championship (2025 season)?",
+    "options": [
+      "Indiana",
+      "Ohio State",
+      "Georgia",
+      "Oregon"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-376",
+    "prompt": "Who was the head coach of Indiana when the Hoosiers won their first football national title in January 2026?",
+    "options": [
+      "Kirby Smart",
+      "Ryan Day",
+      "Mario Cristobal",
+      "Curt Cignetti"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-377",
+    "prompt": "What perfect final record did Indiana finish with in the 2025 college football season?",
+    "options": [
+      "14-0",
+      "15-1",
+      "16-0",
+      "15-0"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-378",
+    "prompt": "Who won the 2026 Heisman Trophy as a junior wide receiver at Ohio State?",
+    "options": [
+      "Jeremiah Smith",
+      "Devon Dampier",
+      "Darian Mensah",
+      "Gio Lopez"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-379",
+    "prompt": "Which Heisman winner became the first to wear jersey No. 4 (2026)?",
+    "options": [
+      "Charles Woodson",
+      "Travis Hunter",
+      "Jeremiah Smith",
+      "DeVonta Smith"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-380",
+    "prompt": "Which stadium hosted the 2026 CFP National Championship on January 19, 2026?",
+    "options": [
+      "Hard Rock Stadium",
+      "Mercedes-Benz Stadium",
+      "Rose Bowl",
+      "AT&T Stadium"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-381",
+    "prompt": "Which team did Ohio State defeat 34-23 in the first 12-team CFP National Championship (2024 season)?",
+    "options": [
+      "Oregon",
+      "Penn State",
+      "Texas",
+      "Notre Dame"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-382",
+    "prompt": "Which defensive player is the only two-time Heisman Trophy winner in college football history?",
+    "options": [
+      "Charles Woodson",
+      "Herschel Walker",
+      "Archie Griffin (RB)",
+      "Tim Tebow"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-383",
+    "prompt": "What is the seating capacity-famous nickname of Michigan Stadium?",
+    "options": [
+      "Happy Valley",
+      "Death Valley",
+      "The Shoe",
+      "The Big House"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-384",
+    "prompt": "Which college football stadium is nicknamed 'The Horseshoe' or 'The Shoe'?",
+    "options": [
+      "Neyland Stadium",
+      "Michigan Stadium",
+      "Beaver Stadium",
+      "Ohio Stadium"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-385",
+    "prompt": "Which stadium is known as 'Happy Valley'?",
+    "options": [
+      "Ohio Stadium",
+      "Beaver Stadium",
+      "Camp Randall Stadium",
+      "Kinnick Stadium"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-386",
+    "prompt": "Which two SEC/ACC venues share the iconic nickname 'Death Valley'?",
+    "options": [
+      "Florida and Tennessee",
+      "Alabama and Georgia",
+      "Auburn and Florida State",
+      "LSU and Clemson"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-387",
+    "prompt": "Which college football stadium hosts the tradition of fans singing 'Enter Sandman' as the team enters?",
+    "options": [
+      "Camp Randall Stadium",
+      "Bryant-Denny Stadium",
+      "Kinnick Stadium",
+      "Lane Stadium (Virginia Tech)"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-388",
+    "prompt": "Which stadium features the 'Jump Around' tradition between the 3rd and 4th quarters?",
+    "options": [
+      "Kinnick Stadium",
+      "Lane Stadium",
+      "Autzen Stadium",
+      "Camp Randall Stadium (Wisconsin)"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-389",
+    "prompt": "Which stadium features the heartwarming 'Iowa Wave' to patients at the children's hospital?",
+    "options": [
+      "Kinnick Stadium (Iowa)",
+      "Memorial Stadium",
+      "Camp Randall Stadium",
+      "Beaver Stadium"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-390",
+    "prompt": "Which team runs down 'The Hill' and touches Howard's Rock before home games?",
+    "options": [
+      "Clemson",
+      "South Carolina",
+      "Florida State",
+      "Georgia Tech"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-391",
+    "prompt": "Which team plants a flaming spear at midfield before home games?",
+    "options": [
+      "Florida State",
+      "Oklahoma",
+      "Utah",
+      "Miami (FL)"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-392",
+    "prompt": "Which stadium is known as 'The Swamp'?",
+    "options": [
+      "Sanford Stadium",
+      "Jordan-Hare Stadium",
+      "Tiger Stadium",
+      "Ben Hill Griffin Stadium (Florida)"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-393",
+    "prompt": "What is the nickname of Texas A&M's famous student section?",
+    "options": [
+      "12th Man",
+      "White Out",
+      "Dawg Pound",
+      "The Swamp"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-394",
+    "prompt": "Which team plays in front of a 'White Out' crowd for its biggest night games?",
+    "options": [
+      "Ohio State",
+      "Michigan",
+      "Iowa",
+      "Penn State"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-395",
+    "prompt": "Which iconic bowl game is nicknamed 'The Granddaddy of Them All'?",
+    "options": [
+      "Orange Bowl",
+      "Cotton Bowl",
+      "Sugar Bowl",
+      "Rose Bowl"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-396",
+    "prompt": "In what city is the Rose Bowl played?",
+    "options": [
+      "Glendale, Arizona",
+      "Los Angeles, California",
+      "Pasadena, California",
+      "Miami Gardens, Florida"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-397",
+    "prompt": "In what city is the Sugar Bowl played?",
+    "options": [
+      "Arlington, Texas",
+      "Atlanta, Georgia",
+      "New Orleans, Louisiana",
+      "Miami Gardens, Florida"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-398",
+    "prompt": "In what city is the Orange Bowl played?",
+    "options": [
+      "Orlando, Florida",
+      "Jacksonville, Florida",
+      "Tampa, Florida",
+      "Miami Gardens, Florida"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-399",
+    "prompt": "In what city is the Cotton Bowl Classic played?",
+    "options": [
+      "Arlington, Texas",
+      "San Antonio, Texas",
+      "Houston, Texas",
+      "Austin, Texas"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "cfb-400",
+    "prompt": "In what city is the Fiesta Bowl played?",
+    "options": [
+      "Glendale, Arizona",
+      "Las Vegas, Nevada",
+      "Denver, Colorado",
+      "Pasadena, California"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  }
+]

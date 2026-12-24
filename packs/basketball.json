@@ -1,0 +1,6002 @@
+[
+  {
+    "id": "bball-001",
+    "prompt": "Which NBA division do the Atlanta Hawks compete in?",
+    "options": [
+      "Southeast",
+      "Southwest",
+      "Northwest",
+      "Atlantic"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-002",
+    "prompt": "Which NBA division do the Boston Celtics compete in?",
+    "options": [
+      "Southwest",
+      "Central",
+      "Atlantic",
+      "Northwest"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-003",
+    "prompt": "Which NBA division do the Brooklyn Nets compete in?",
+    "options": [
+      "Southwest",
+      "Atlantic",
+      "Central",
+      "Northwest"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-004",
+    "prompt": "Which NBA division do the Charlotte Hornets compete in?",
+    "options": [
+      "Southeast",
+      "Pacific",
+      "Northwest",
+      "Southwest"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-005",
+    "prompt": "Which NBA division do the Chicago Bulls compete in?",
+    "options": [
+      "Southwest",
+      "Atlantic",
+      "Northwest",
+      "Central"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-006",
+    "prompt": "Which NBA division do the Cleveland Cavaliers compete in?",
+    "options": [
+      "Southeast",
+      "Central",
+      "Pacific",
+      "Northwest"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-007",
+    "prompt": "Which NBA division do the Dallas Mavericks compete in?",
+    "options": [
+      "Southeast",
+      "Southwest",
+      "Atlantic",
+      "Central"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-008",
+    "prompt": "Which NBA division do the Denver Nuggets compete in?",
+    "options": [
+      "Atlantic",
+      "Southeast",
+      "Pacific",
+      "Northwest"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-009",
+    "prompt": "Which NBA division do the Detroit Pistons compete in?",
+    "options": [
+      "Southwest",
+      "Central",
+      "Southeast",
+      "Pacific"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-010",
+    "prompt": "Which NBA division do the Golden State Warriors compete in?",
+    "options": [
+      "Southwest",
+      "Central",
+      "Pacific",
+      "Northwest"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-011",
+    "prompt": "Which NBA division do the Houston Rockets compete in?",
+    "options": [
+      "Central",
+      "Southwest",
+      "Pacific",
+      "Southeast"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-012",
+    "prompt": "Which NBA division do the Indiana Pacers compete in?",
+    "options": [
+      "Southwest",
+      "Atlantic",
+      "Southeast",
+      "Central"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-013",
+    "prompt": "Which NBA division do the LA Clippers compete in?",
+    "options": [
+      "Central",
+      "Northwest",
+      "Pacific",
+      "Southwest"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-014",
+    "prompt": "Which NBA division do the Los Angeles Lakers compete in?",
+    "options": [
+      "Southeast",
+      "Central",
+      "Northwest",
+      "Pacific"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-015",
+    "prompt": "Which NBA division do the Memphis Grizzlies compete in?",
+    "options": [
+      "Southeast",
+      "Pacific",
+      "Northwest",
+      "Southwest"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-016",
+    "prompt": "Which NBA division do the Miami Heat compete in?",
+    "options": [
+      "Atlantic",
+      "Southwest",
+      "Northwest",
+      "Southeast"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-017",
+    "prompt": "Which NBA division do the Milwaukee Bucks compete in?",
+    "options": [
+      "Northwest",
+      "Atlantic",
+      "Central",
+      "Southwest"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-018",
+    "prompt": "Which NBA division do the Minnesota Timberwolves compete in?",
+    "options": [
+      "Central",
+      "Atlantic",
+      "Northwest",
+      "Pacific"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-019",
+    "prompt": "Which NBA division do the New Orleans Pelicans compete in?",
+    "options": [
+      "Central",
+      "Southwest",
+      "Northwest",
+      "Pacific"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-020",
+    "prompt": "Which NBA division do the New York Knicks compete in?",
+    "options": [
+      "Atlantic",
+      "Northwest",
+      "Pacific",
+      "Central"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-021",
+    "prompt": "Which NBA division do the Oklahoma City Thunder compete in?",
+    "options": [
+      "Central",
+      "Northwest",
+      "Southeast",
+      "Southwest"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-022",
+    "prompt": "Which NBA division do the Orlando Magic compete in?",
+    "options": [
+      "Atlantic",
+      "Southeast",
+      "Southwest",
+      "Central"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-023",
+    "prompt": "Which NBA division do the Philadelphia 76ers compete in?",
+    "options": [
+      "Central",
+      "Atlantic",
+      "Pacific",
+      "Southeast"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-024",
+    "prompt": "Which NBA division do the Phoenix Suns compete in?",
+    "options": [
+      "Southwest",
+      "Pacific",
+      "Central",
+      "Southeast"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-025",
+    "prompt": "Which NBA division do the Portland Trail Blazers compete in?",
+    "options": [
+      "Northwest",
+      "Southwest",
+      "Southeast",
+      "Pacific"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-026",
+    "prompt": "Which NBA division do the Sacramento Kings compete in?",
+    "options": [
+      "Pacific",
+      "Central",
+      "Atlantic",
+      "Northwest"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-027",
+    "prompt": "Which NBA division do the San Antonio Spurs compete in?",
+    "options": [
+      "Central",
+      "Southwest",
+      "Northwest",
+      "Atlantic"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-028",
+    "prompt": "Which NBA division do the Toronto Raptors compete in?",
+    "options": [
+      "Southwest",
+      "Central",
+      "Atlantic",
+      "Northwest"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-029",
+    "prompt": "Which NBA division do the Utah Jazz compete in?",
+    "options": [
+      "Pacific",
+      "Atlantic",
+      "Southeast",
+      "Northwest"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-030",
+    "prompt": "Which NBA division do the Washington Wizards compete in?",
+    "options": [
+      "Northwest",
+      "Pacific",
+      "Southeast",
+      "Atlantic"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-031",
+    "prompt": "Which NBA team plays its home games at State Farm Arena?",
+    "options": [
+      "LA Clippers",
+      "Miami Heat",
+      "Atlanta Hawks",
+      "Boston Celtics"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-032",
+    "prompt": "Which NBA team plays its home games at TD Garden?",
+    "options": [
+      "Oklahoma City Thunder",
+      "Houston Rockets",
+      "Brooklyn Nets",
+      "Boston Celtics"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-033",
+    "prompt": "Which NBA team plays its home games at Barclays Center?",
+    "options": [
+      "Sacramento Kings",
+      "Portland Trail Blazers",
+      "Brooklyn Nets",
+      "Milwaukee Bucks"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-034",
+    "prompt": "Which NBA team plays its home games at Spectrum Center?",
+    "options": [
+      "Los Angeles Lakers",
+      "Utah Jazz",
+      "Charlotte Hornets",
+      "Phoenix Suns"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-035",
+    "prompt": "Which NBA team plays its home games at United Center?",
+    "options": [
+      "Chicago Bulls",
+      "Minnesota Timberwolves",
+      "New York Knicks",
+      "Golden State Warriors"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-036",
+    "prompt": "Which NBA team plays its home games at Rocket Mortgage FieldHouse?",
+    "options": [
+      "Utah Jazz",
+      "Washington Wizards",
+      "Cleveland Cavaliers",
+      "Orlando Magic"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-037",
+    "prompt": "Which NBA team plays its home games at American Airlines Center?",
+    "options": [
+      "Sacramento Kings",
+      "Dallas Mavericks",
+      "LA Clippers",
+      "New York Knicks"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-038",
+    "prompt": "Which NBA team plays its home games at Ball Arena?",
+    "options": [
+      "Atlanta Hawks",
+      "Minnesota Timberwolves",
+      "Denver Nuggets",
+      "Cleveland Cavaliers"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-039",
+    "prompt": "Which NBA team plays its home games at Little Caesars Arena?",
+    "options": [
+      "Utah Jazz",
+      "Minnesota Timberwolves",
+      "Detroit Pistons",
+      "Philadelphia 76ers"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-040",
+    "prompt": "Which NBA team plays its home games at Chase Center?",
+    "options": [
+      "Golden State Warriors",
+      "Brooklyn Nets",
+      "Boston Celtics",
+      "Denver Nuggets"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-041",
+    "prompt": "Which NBA team plays its home games at Toyota Center?",
+    "options": [
+      "Detroit Pistons",
+      "Houston Rockets",
+      "Washington Wizards",
+      "Brooklyn Nets"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-042",
+    "prompt": "Which NBA team plays its home games at Gainbridge Fieldhouse?",
+    "options": [
+      "New York Knicks",
+      "San Antonio Spurs",
+      "Boston Celtics",
+      "Indiana Pacers"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-043",
+    "prompt": "Which NBA team plays its home games at Intuit Dome?",
+    "options": [
+      "LA Clippers",
+      "Charlotte Hornets",
+      "Oklahoma City Thunder",
+      "Cleveland Cavaliers"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-044",
+    "prompt": "Which NBA team plays its home games at Crypto.com Arena?",
+    "options": [
+      "Minnesota Timberwolves",
+      "Indiana Pacers",
+      "Los Angeles Lakers",
+      "New York Knicks"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-045",
+    "prompt": "Which NBA team plays its home games at FedExForum?",
+    "options": [
+      "Indiana Pacers",
+      "Atlanta Hawks",
+      "Philadelphia 76ers",
+      "Memphis Grizzlies"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-046",
+    "prompt": "Which NBA team plays its home games at Kaseya Center?",
+    "options": [
+      "Los Angeles Lakers",
+      "San Antonio Spurs",
+      "Miami Heat",
+      "Dallas Mavericks"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-047",
+    "prompt": "Which NBA team plays its home games at Fiserv Forum?",
+    "options": [
+      "Cleveland Cavaliers",
+      "Atlanta Hawks",
+      "Milwaukee Bucks",
+      "Indiana Pacers"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-048",
+    "prompt": "Which NBA team plays its home games at Target Center?",
+    "options": [
+      "Denver Nuggets",
+      "San Antonio Spurs",
+      "Minnesota Timberwolves",
+      "Sacramento Kings"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-049",
+    "prompt": "Which NBA team plays its home games at Smoothie King Center?",
+    "options": [
+      "Denver Nuggets",
+      "New Orleans Pelicans",
+      "Miami Heat",
+      "Brooklyn Nets"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-050",
+    "prompt": "Which NBA team plays its home games at Madison Square Garden?",
+    "options": [
+      "Detroit Pistons",
+      "Boston Celtics",
+      "New York Knicks",
+      "Oklahoma City Thunder"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-051",
+    "prompt": "Which NBA team plays its home games at Paycom Center?",
+    "options": [
+      "Brooklyn Nets",
+      "Utah Jazz",
+      "Boston Celtics",
+      "Oklahoma City Thunder"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-052",
+    "prompt": "Which NBA team plays its home games at Kia Center?",
+    "options": [
+      "Chicago Bulls",
+      "Orlando Magic",
+      "New Orleans Pelicans",
+      "LA Clippers"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-053",
+    "prompt": "Which NBA team plays its home games at Wells Fargo Center?",
+    "options": [
+      "Boston Celtics",
+      "Philadelphia 76ers",
+      "Dallas Mavericks",
+      "Miami Heat"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-054",
+    "prompt": "Which NBA team plays its home games at Footprint Center?",
+    "options": [
+      "Detroit Pistons",
+      "Portland Trail Blazers",
+      "LA Clippers",
+      "Phoenix Suns"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-055",
+    "prompt": "Which NBA team plays its home games at Moda Center?",
+    "options": [
+      "Charlotte Hornets",
+      "Portland Trail Blazers",
+      "Cleveland Cavaliers",
+      "Houston Rockets"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-056",
+    "prompt": "Which NBA team plays its home games at Golden 1 Center?",
+    "options": [
+      "Cleveland Cavaliers",
+      "Sacramento Kings",
+      "New Orleans Pelicans",
+      "Phoenix Suns"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-057",
+    "prompt": "Which NBA team plays its home games at Frost Bank Center?",
+    "options": [
+      "Milwaukee Bucks",
+      "LA Clippers",
+      "Toronto Raptors",
+      "San Antonio Spurs"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-058",
+    "prompt": "Which NBA team plays its home games at Scotiabank Arena?",
+    "options": [
+      "Toronto Raptors",
+      "New Orleans Pelicans",
+      "Utah Jazz",
+      "Denver Nuggets"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-059",
+    "prompt": "Which NBA team plays its home games at Delta Center?",
+    "options": [
+      "Phoenix Suns",
+      "Oklahoma City Thunder",
+      "Philadelphia 76ers",
+      "Utah Jazz"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-060",
+    "prompt": "Which NBA team plays its home games at Capital One Arena?",
+    "options": [
+      "Brooklyn Nets",
+      "Dallas Mavericks",
+      "Washington Wizards",
+      "Sacramento Kings"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-061",
+    "prompt": "What is the home arena of the Atlanta Hawks?",
+    "options": [
+      "Scotiabank Arena",
+      "Spectrum Center",
+      "United Center",
+      "State Farm Arena"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-062",
+    "prompt": "What is the home arena of the Boston Celtics?",
+    "options": [
+      "TD Garden",
+      "Moda Center",
+      "American Airlines Center",
+      "Paycom Center"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-063",
+    "prompt": "What is the home arena of the Brooklyn Nets?",
+    "options": [
+      "Spectrum Center",
+      "Smoothie King Center",
+      "Barclays Center",
+      "Footprint Center"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-064",
+    "prompt": "What is the home arena of the Charlotte Hornets?",
+    "options": [
+      "Kia Center",
+      "Intuit Dome",
+      "TD Garden",
+      "Spectrum Center"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-065",
+    "prompt": "What is the home arena of the Chicago Bulls?",
+    "options": [
+      "Rocket Mortgage FieldHouse",
+      "United Center",
+      "Little Caesars Arena",
+      "Smoothie King Center"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-066",
+    "prompt": "What is the home arena of the Cleveland Cavaliers?",
+    "options": [
+      "Toyota Center",
+      "Rocket Mortgage FieldHouse",
+      "State Farm Arena",
+      "Barclays Center"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-067",
+    "prompt": "What is the home arena of the Dallas Mavericks?",
+    "options": [
+      "American Airlines Center",
+      "Barclays Center",
+      "Spectrum Center",
+      "Madison Square Garden"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-068",
+    "prompt": "What is the home arena of the Denver Nuggets?",
+    "options": [
+      "Barclays Center",
+      "Delta Center",
+      "Ball Arena",
+      "TD Garden"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-069",
+    "prompt": "What is the home arena of the Detroit Pistons?",
+    "options": [
+      "Little Caesars Arena",
+      "Crypto.com Arena",
+      "Scotiabank Arena",
+      "Delta Center"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-070",
+    "prompt": "What is the home arena of the Golden State Warriors?",
+    "options": [
+      "Chase Center",
+      "Capital One Arena",
+      "Ball Arena",
+      "Barclays Center"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-071",
+    "prompt": "What is the home arena of the Houston Rockets?",
+    "options": [
+      "Target Center",
+      "Footprint Center",
+      "Toyota Center",
+      "FedExForum"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-072",
+    "prompt": "What is the home arena of the Indiana Pacers?",
+    "options": [
+      "Smoothie King Center",
+      "Paycom Center",
+      "FedExForum",
+      "Gainbridge Fieldhouse"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-073",
+    "prompt": "What is the home arena of the LA Clippers?",
+    "options": [
+      "Smoothie King Center",
+      "FedExForum",
+      "Toyota Center",
+      "Intuit Dome"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-074",
+    "prompt": "What is the home arena of the Los Angeles Lakers?",
+    "options": [
+      "Crypto.com Arena",
+      "TD Garden",
+      "Fiserv Forum",
+      "Toyota Center"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-075",
+    "prompt": "What is the home arena of the Memphis Grizzlies?",
+    "options": [
+      "United Center",
+      "FedExForum",
+      "Little Caesars Arena",
+      "Kaseya Center"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-076",
+    "prompt": "What is the home arena of the Miami Heat?",
+    "options": [
+      "FedExForum",
+      "Kaseya Center",
+      "Crypto.com Arena",
+      "Ball Arena"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-077",
+    "prompt": "What is the home arena of the Milwaukee Bucks?",
+    "options": [
+      "Frost Bank Center",
+      "Footprint Center",
+      "Fiserv Forum",
+      "Paycom Center"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-078",
+    "prompt": "What is the home arena of the Minnesota Timberwolves?",
+    "options": [
+      "Spectrum Center",
+      "Intuit Dome",
+      "Target Center",
+      "Moda Center"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-079",
+    "prompt": "What is the home arena of the New Orleans Pelicans?",
+    "options": [
+      "Golden 1 Center",
+      "Smoothie King Center",
+      "Footprint Center",
+      "Intuit Dome"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-080",
+    "prompt": "What is the home arena of the New York Knicks?",
+    "options": [
+      "Madison Square Garden",
+      "Wells Fargo Center",
+      "Fiserv Forum",
+      "Chase Center"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-081",
+    "prompt": "What is the home arena of the Oklahoma City Thunder?",
+    "options": [
+      "Paycom Center",
+      "United Center",
+      "TD Garden",
+      "Scotiabank Arena"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-082",
+    "prompt": "What is the home arena of the Orlando Magic?",
+    "options": [
+      "Spectrum Center",
+      "Delta Center",
+      "Kia Center",
+      "Rocket Mortgage FieldHouse"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-083",
+    "prompt": "What is the home arena of the Philadelphia 76ers?",
+    "options": [
+      "Wells Fargo Center",
+      "Intuit Dome",
+      "Chase Center",
+      "Smoothie King Center"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-084",
+    "prompt": "What is the home arena of the Phoenix Suns?",
+    "options": [
+      "Rocket Mortgage FieldHouse",
+      "Chase Center",
+      "State Farm Arena",
+      "Footprint Center"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-085",
+    "prompt": "What is the home arena of the Portland Trail Blazers?",
+    "options": [
+      "FedExForum",
+      "Paycom Center",
+      "Toyota Center",
+      "Moda Center"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-086",
+    "prompt": "What is the home arena of the Sacramento Kings?",
+    "options": [
+      "Little Caesars Arena",
+      "Golden 1 Center",
+      "Paycom Center",
+      "State Farm Arena"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-087",
+    "prompt": "What is the home arena of the San Antonio Spurs?",
+    "options": [
+      "Frost Bank Center",
+      "Toyota Center",
+      "United Center",
+      "Spectrum Center"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-088",
+    "prompt": "What is the home arena of the Toronto Raptors?",
+    "options": [
+      "Gainbridge Fieldhouse",
+      "Little Caesars Arena",
+      "Kaseya Center",
+      "Scotiabank Arena"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-089",
+    "prompt": "What is the home arena of the Utah Jazz?",
+    "options": [
+      "Moda Center",
+      "Delta Center",
+      "Footprint Center",
+      "Spectrum Center"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-090",
+    "prompt": "What is the home arena of the Washington Wizards?",
+    "options": [
+      "Chase Center",
+      "Rocket Mortgage FieldHouse",
+      "Capital One Arena",
+      "Spectrum Center"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-091",
+    "prompt": "Which team won the 2024 NBA Finals?",
+    "options": [
+      "Milwaukee Bucks",
+      "Detroit Pistons",
+      "New York Knicks",
+      "Boston Celtics"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-092",
+    "prompt": "Which team won the 2023 NBA Finals?",
+    "options": [
+      "Minnesota Timberwolves",
+      "Cleveland Cavaliers",
+      "Toronto Raptors",
+      "Denver Nuggets"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-093",
+    "prompt": "Which team won the 2022 NBA Finals?",
+    "options": [
+      "Memphis Grizzlies",
+      "Orlando Magic",
+      "Golden State Warriors",
+      "Detroit Pistons"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-094",
+    "prompt": "Which team won the 2021 NBA Finals?",
+    "options": [
+      "Miami Heat",
+      "Los Angeles Lakers",
+      "New Orleans Pelicans",
+      "Milwaukee Bucks"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-095",
+    "prompt": "Which team won the 2020 NBA Finals?",
+    "options": [
+      "Los Angeles Lakers",
+      "Charlotte Hornets",
+      "Denver Nuggets",
+      "Oklahoma City Thunder"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-096",
+    "prompt": "Which team won the 2019 NBA Finals?",
+    "options": [
+      "Toronto Raptors",
+      "Brooklyn Nets",
+      "San Antonio Spurs",
+      "Phoenix Suns"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-097",
+    "prompt": "Which team won the 2018 NBA Finals?",
+    "options": [
+      "Toronto Raptors",
+      "Brooklyn Nets",
+      "Golden State Warriors",
+      "San Antonio Spurs"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-098",
+    "prompt": "Which team won the 2017 NBA Finals?",
+    "options": [
+      "Philadelphia 76ers",
+      "Chicago Bulls",
+      "Golden State Warriors",
+      "Sacramento Kings"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-099",
+    "prompt": "Which team won the 2016 NBA Finals?",
+    "options": [
+      "Orlando Magic",
+      "Detroit Pistons",
+      "Cleveland Cavaliers",
+      "Chicago Bulls"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-100",
+    "prompt": "Which team won the 2015 NBA Finals?",
+    "options": [
+      "Golden State Warriors",
+      "Sacramento Kings",
+      "Boston Celtics",
+      "Portland Trail Blazers"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-101",
+    "prompt": "Which team won the 2014 NBA Finals?",
+    "options": [
+      "Detroit Pistons",
+      "San Antonio Spurs",
+      "Charlotte Hornets",
+      "Oklahoma City Thunder"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-102",
+    "prompt": "Which team won the 2013 NBA Finals?",
+    "options": [
+      "Miami Heat",
+      "Indiana Pacers",
+      "Houston Rockets",
+      "Memphis Grizzlies"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-103",
+    "prompt": "Which team won the 2012 NBA Finals?",
+    "options": [
+      "Miami Heat",
+      "Portland Trail Blazers",
+      "Atlanta Hawks",
+      "Utah Jazz"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-104",
+    "prompt": "Which team won the 2011 NBA Finals?",
+    "options": [
+      "Indiana Pacers",
+      "Portland Trail Blazers",
+      "Phoenix Suns",
+      "Dallas Mavericks"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-105",
+    "prompt": "Which team won the 2010 NBA Finals?",
+    "options": [
+      "Orlando Magic",
+      "New York Knicks",
+      "Utah Jazz",
+      "Los Angeles Lakers"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-106",
+    "prompt": "Which team won the 2009 NBA Finals?",
+    "options": [
+      "Orlando Magic",
+      "Toronto Raptors",
+      "LA Clippers",
+      "Los Angeles Lakers"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-107",
+    "prompt": "Which team won the 2008 NBA Finals?",
+    "options": [
+      "Orlando Magic",
+      "Indiana Pacers",
+      "Memphis Grizzlies",
+      "Boston Celtics"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-108",
+    "prompt": "Which team won the 2007 NBA Finals?",
+    "options": [
+      "Philadelphia 76ers",
+      "Atlanta Hawks",
+      "San Antonio Spurs",
+      "Milwaukee Bucks"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-109",
+    "prompt": "Which team won the 2006 NBA Finals?",
+    "options": [
+      "Philadelphia 76ers",
+      "Miami Heat",
+      "Houston Rockets",
+      "New York Knicks"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-110",
+    "prompt": "Which team won the 2005 NBA Finals?",
+    "options": [
+      "Utah Jazz",
+      "Sacramento Kings",
+      "Atlanta Hawks",
+      "San Antonio Spurs"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-111",
+    "prompt": "Which team won the 2004 NBA Finals?",
+    "options": [
+      "Detroit Pistons",
+      "Orlando Magic",
+      "Dallas Mavericks",
+      "Indiana Pacers"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-112",
+    "prompt": "Which team won the 2003 NBA Finals?",
+    "options": [
+      "Minnesota Timberwolves",
+      "San Antonio Spurs",
+      "LA Clippers",
+      "Golden State Warriors"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-113",
+    "prompt": "Which team won the 2002 NBA Finals?",
+    "options": [
+      "Toronto Raptors",
+      "Los Angeles Lakers",
+      "Chicago Bulls",
+      "Detroit Pistons"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-114",
+    "prompt": "Which team won the 2001 NBA Finals?",
+    "options": [
+      "Philadelphia 76ers",
+      "Los Angeles Lakers",
+      "Sacramento Kings",
+      "Minnesota Timberwolves"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-115",
+    "prompt": "Which team won the 2000 NBA Finals?",
+    "options": [
+      "Los Angeles Lakers",
+      "Denver Nuggets",
+      "Miami Heat",
+      "San Antonio Spurs"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-116",
+    "prompt": "Which team won the 1999 NBA Finals?",
+    "options": [
+      "Philadelphia 76ers",
+      "Milwaukee Bucks",
+      "Denver Nuggets",
+      "San Antonio Spurs"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-117",
+    "prompt": "Which team won the 1998 NBA Finals?",
+    "options": [
+      "Phoenix Suns",
+      "Dallas Mavericks",
+      "Chicago Bulls",
+      "Los Angeles Lakers"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-118",
+    "prompt": "Which team won the 1997 NBA Finals?",
+    "options": [
+      "San Antonio Spurs",
+      "Sacramento Kings",
+      "Washington Wizards",
+      "Chicago Bulls"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-119",
+    "prompt": "Which team won the 1996 NBA Finals?",
+    "options": [
+      "Utah Jazz",
+      "LA Clippers",
+      "Charlotte Hornets",
+      "Chicago Bulls"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-120",
+    "prompt": "Which team won the 1995 NBA Finals?",
+    "options": [
+      "San Antonio Spurs",
+      "LA Clippers",
+      "Denver Nuggets",
+      "Houston Rockets"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-121",
+    "prompt": "Which team won the 1994 NBA Finals?",
+    "options": [
+      "Boston Celtics",
+      "Charlotte Hornets",
+      "Houston Rockets",
+      "Toronto Raptors"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-122",
+    "prompt": "Which team won the 1993 NBA Finals?",
+    "options": [
+      "Orlando Magic",
+      "Atlanta Hawks",
+      "Denver Nuggets",
+      "Chicago Bulls"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-123",
+    "prompt": "Which team won the 1992 NBA Finals?",
+    "options": [
+      "Boston Celtics",
+      "Denver Nuggets",
+      "Chicago Bulls",
+      "Minnesota Timberwolves"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-124",
+    "prompt": "Which team won the 1991 NBA Finals?",
+    "options": [
+      "New Orleans Pelicans",
+      "Chicago Bulls",
+      "New York Knicks",
+      "Dallas Mavericks"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-125",
+    "prompt": "Which team won the 1990 NBA Finals?",
+    "options": [
+      "Detroit Pistons",
+      "Indiana Pacers",
+      "Philadelphia 76ers",
+      "Orlando Magic"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-126",
+    "prompt": "Which team won the 1989 NBA Finals?",
+    "options": [
+      "Philadelphia 76ers",
+      "Charlotte Hornets",
+      "Detroit Pistons",
+      "Dallas Mavericks"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-127",
+    "prompt": "Which team won the 1988 NBA Finals?",
+    "options": [
+      "Houston Rockets",
+      "LA Clippers",
+      "Los Angeles Lakers",
+      "New York Knicks"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-128",
+    "prompt": "Which team won the 1987 NBA Finals?",
+    "options": [
+      "New Orleans Pelicans",
+      "Los Angeles Lakers",
+      "Indiana Pacers",
+      "Dallas Mavericks"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-129",
+    "prompt": "Which team won the 1986 NBA Finals?",
+    "options": [
+      "Boston Celtics",
+      "Philadelphia 76ers",
+      "Toronto Raptors",
+      "Brooklyn Nets"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-130",
+    "prompt": "Which team won the 1985 NBA Finals?",
+    "options": [
+      "Los Angeles Lakers",
+      "Utah Jazz",
+      "Charlotte Hornets",
+      "Golden State Warriors"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-131",
+    "prompt": "Which team won the 1984 NBA Finals?",
+    "options": [
+      "Boston Celtics",
+      "Oklahoma City Thunder",
+      "Philadelphia 76ers",
+      "Toronto Raptors"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-132",
+    "prompt": "Which team won the 1983 NBA Finals?",
+    "options": [
+      "Detroit Pistons",
+      "Philadelphia 76ers",
+      "San Antonio Spurs",
+      "Chicago Bulls"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-133",
+    "prompt": "Which team won the 1982 NBA Finals?",
+    "options": [
+      "Toronto Raptors",
+      "Los Angeles Lakers",
+      "Charlotte Hornets",
+      "Sacramento Kings"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-134",
+    "prompt": "Which team won the 1981 NBA Finals?",
+    "options": [
+      "Atlanta Hawks",
+      "Houston Rockets",
+      "Boston Celtics",
+      "Los Angeles Lakers"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-135",
+    "prompt": "Which team won the 1980 NBA Finals?",
+    "options": [
+      "Los Angeles Lakers",
+      "Washington Wizards",
+      "Orlando Magic",
+      "Brooklyn Nets"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-136",
+    "prompt": "Who was named NBA Finals MVP in 2024?",
+    "options": [
+      "Chauncey Billups",
+      "Cedric Maxwell",
+      "Jaylen Brown",
+      "Kevin Durant"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-137",
+    "prompt": "Who was named NBA Finals MVP in 2023?",
+    "options": [
+      "Moses Malone",
+      "Nikola Jokić",
+      "Magic Johnson",
+      "Dwyane Wade"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-138",
+    "prompt": "Who was named NBA Finals MVP in 2022?",
+    "options": [
+      "Kawhi Leonard",
+      "Dirk Nowitzki",
+      "Joe Dumars",
+      "Stephen Curry"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-139",
+    "prompt": "Who was named NBA Finals MVP in 2021?",
+    "options": [
+      "Andre Iguodala",
+      "Giannis Antetokounmpo",
+      "Magic Johnson",
+      "Kawhi Leonard"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-140",
+    "prompt": "Who was named NBA Finals MVP in 2020?",
+    "options": [
+      "Kevin Durant",
+      "Kareem Abdul-Jabbar",
+      "LeBron James",
+      "Paul Pierce"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-141",
+    "prompt": "Who was named NBA Finals MVP in 2019?",
+    "options": [
+      "Kawhi Leonard",
+      "Michael Jordan",
+      "Kobe Bryant",
+      "Stephen Curry"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-142",
+    "prompt": "Who was named NBA Finals MVP in 2018?",
+    "options": [
+      "Giannis Antetokounmpo",
+      "Dwyane Wade",
+      "Tim Duncan",
+      "Kevin Durant"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-143",
+    "prompt": "Who was named NBA Finals MVP in 2017?",
+    "options": [
+      "Jaylen Brown",
+      "Tim Duncan",
+      "Kevin Durant",
+      "Joe Dumars"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-144",
+    "prompt": "Who was named NBA Finals MVP in 2016?",
+    "options": [
+      "Isiah Thomas",
+      "Tim Duncan",
+      "LeBron James",
+      "Larry Bird"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-145",
+    "prompt": "Who was named NBA Finals MVP in 2015?",
+    "options": [
+      "Jaylen Brown",
+      "Andre Iguodala",
+      "Dirk Nowitzki",
+      "Kareem Abdul-Jabbar"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-146",
+    "prompt": "Who was named NBA Finals MVP in 2014?",
+    "options": [
+      "Paul Pierce",
+      "Jaylen Brown",
+      "Kawhi Leonard",
+      "Shaquille O'Neal"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-147",
+    "prompt": "Who was named NBA Finals MVP in 2013?",
+    "options": [
+      "Andre Iguodala",
+      "Michael Jordan",
+      "LeBron James",
+      "Cedric Maxwell"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-148",
+    "prompt": "Who was named NBA Finals MVP in 2012?",
+    "options": [
+      "Tim Duncan",
+      "Andre Iguodala",
+      "LeBron James",
+      "Paul Pierce"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-149",
+    "prompt": "Who was named NBA Finals MVP in 2011?",
+    "options": [
+      "Dwyane Wade",
+      "Shaquille O'Neal",
+      "Dirk Nowitzki",
+      "Cedric Maxwell"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-150",
+    "prompt": "Who was named NBA Finals MVP in 2010?",
+    "options": [
+      "Cedric Maxwell",
+      "Hakeem Olajuwon",
+      "Kobe Bryant",
+      "Kevin Durant"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-151",
+    "prompt": "Who was named NBA Finals MVP in 2009?",
+    "options": [
+      "Nikola Jokić",
+      "Shaquille O'Neal",
+      "Kobe Bryant",
+      "Tony Parker"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-152",
+    "prompt": "Who was named NBA Finals MVP in 2008?",
+    "options": [
+      "Paul Pierce",
+      "Dwyane Wade",
+      "Tony Parker",
+      "Michael Jordan"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-153",
+    "prompt": "Who was named NBA Finals MVP in 2007?",
+    "options": [
+      "Chauncey Billups",
+      "Giannis Antetokounmpo",
+      "Moses Malone",
+      "Tony Parker"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-154",
+    "prompt": "Who was named NBA Finals MVP in 2006?",
+    "options": [
+      "Chauncey Billups",
+      "Dwyane Wade",
+      "Shaquille O'Neal",
+      "Stephen Curry"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-155",
+    "prompt": "Who was named NBA Finals MVP in 2005?",
+    "options": [
+      "Tim Duncan",
+      "Kobe Bryant",
+      "LeBron James",
+      "Dirk Nowitzki"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-156",
+    "prompt": "Who was named NBA Finals MVP in 2004?",
+    "options": [
+      "James Worthy",
+      "Chauncey Billups",
+      "Kobe Bryant",
+      "Stephen Curry"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-157",
+    "prompt": "Who was named NBA Finals MVP in 2003?",
+    "options": [
+      "Hakeem Olajuwon",
+      "Paul Pierce",
+      "Kawhi Leonard",
+      "Tim Duncan"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-158",
+    "prompt": "Who was named NBA Finals MVP in 2002?",
+    "options": [
+      "Tim Duncan",
+      "Kevin Durant",
+      "Shaquille O'Neal",
+      "Larry Bird"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-159",
+    "prompt": "Who was named NBA Finals MVP in 2001?",
+    "options": [
+      "Kawhi Leonard",
+      "Larry Bird",
+      "Michael Jordan",
+      "Shaquille O'Neal"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-160",
+    "prompt": "Who was named NBA Finals MVP in 2000?",
+    "options": [
+      "Hakeem Olajuwon",
+      "James Worthy",
+      "Kobe Bryant",
+      "Shaquille O'Neal"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-161",
+    "prompt": "Who was named NBA Finals MVP in 1999?",
+    "options": [
+      "Joe Dumars",
+      "Kareem Abdul-Jabbar",
+      "Tim Duncan",
+      "Jaylen Brown"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-162",
+    "prompt": "Who was named NBA Finals MVP in 1998?",
+    "options": [
+      "Dirk Nowitzki",
+      "Michael Jordan",
+      "LeBron James",
+      "Kawhi Leonard"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-163",
+    "prompt": "Who was named NBA Finals MVP in 1997?",
+    "options": [
+      "LeBron James",
+      "Michael Jordan",
+      "Stephen Curry",
+      "Andre Iguodala"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-164",
+    "prompt": "Who was named NBA Finals MVP in 1996?",
+    "options": [
+      "Kobe Bryant",
+      "Michael Jordan",
+      "Chauncey Billups",
+      "Larry Bird"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-165",
+    "prompt": "Who was named NBA Finals MVP in 1995?",
+    "options": [
+      "Tim Duncan",
+      "Hakeem Olajuwon",
+      "Larry Bird",
+      "Giannis Antetokounmpo"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-166",
+    "prompt": "Who was named NBA Finals MVP in 1994?",
+    "options": [
+      "Nikola Jokić",
+      "Andre Iguodala",
+      "Jaylen Brown",
+      "Hakeem Olajuwon"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-167",
+    "prompt": "Who was named NBA Finals MVP in 1993?",
+    "options": [
+      "Michael Jordan",
+      "Moses Malone",
+      "LeBron James",
+      "Hakeem Olajuwon"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-168",
+    "prompt": "Who was named NBA Finals MVP in 1992?",
+    "options": [
+      "Paul Pierce",
+      "Joe Dumars",
+      "Michael Jordan",
+      "Magic Johnson"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-169",
+    "prompt": "Who was named NBA Finals MVP in 1991?",
+    "options": [
+      "Michael Jordan",
+      "Andre Iguodala",
+      "Tony Parker",
+      "Cedric Maxwell"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-170",
+    "prompt": "Who was named NBA Finals MVP in 1990?",
+    "options": [
+      "Dirk Nowitzki",
+      "Nikola Jokić",
+      "Larry Bird",
+      "Isiah Thomas"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-171",
+    "prompt": "Who was named NBA Finals MVP in 1989?",
+    "options": [
+      "Joe Dumars",
+      "Shaquille O'Neal",
+      "Kobe Bryant",
+      "Kevin Durant"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-172",
+    "prompt": "Who was named NBA Finals MVP in 1988?",
+    "options": [
+      "Moses Malone",
+      "James Worthy",
+      "Paul Pierce",
+      "Stephen Curry"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-173",
+    "prompt": "Who was named NBA Finals MVP in 1987?",
+    "options": [
+      "Hakeem Olajuwon",
+      "Magic Johnson",
+      "Moses Malone",
+      "Chauncey Billups"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-174",
+    "prompt": "Who was named NBA Finals MVP in 1986?",
+    "options": [
+      "Nikola Jokić",
+      "Magic Johnson",
+      "LeBron James",
+      "Larry Bird"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-175",
+    "prompt": "Who was named NBA Finals MVP in 1985?",
+    "options": [
+      "Kobe Bryant",
+      "Joe Dumars",
+      "Kareem Abdul-Jabbar",
+      "LeBron James"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-176",
+    "prompt": "Who was named NBA Finals MVP in 1984?",
+    "options": [
+      "Larry Bird",
+      "Kevin Durant",
+      "Tony Parker",
+      "Dirk Nowitzki"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-177",
+    "prompt": "Who was named NBA Finals MVP in 1983?",
+    "options": [
+      "Kareem Abdul-Jabbar",
+      "Moses Malone",
+      "Dirk Nowitzki",
+      "Larry Bird"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-178",
+    "prompt": "Who was named NBA Finals MVP in 1982?",
+    "options": [
+      "Magic Johnson",
+      "Shaquille O'Neal",
+      "Isiah Thomas",
+      "Moses Malone"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-179",
+    "prompt": "Who was named NBA Finals MVP in 1981?",
+    "options": [
+      "Hakeem Olajuwon",
+      "Chauncey Billups",
+      "Kawhi Leonard",
+      "Cedric Maxwell"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-180",
+    "prompt": "Who was named NBA Finals MVP in 1980?",
+    "options": [
+      "Magic Johnson",
+      "Michael Jordan",
+      "Dwyane Wade",
+      "Moses Malone"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-181",
+    "prompt": "Which college basketball program did NBA star Michael Jordan play for?",
+    "options": [
+      "North Carolina",
+      "Georgetown",
+      "Houston",
+      "Georgia"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-182",
+    "prompt": "Which college basketball program did NBA star Stephen Curry play for?",
+    "options": [
+      "Davidson",
+      "Georgetown",
+      "Duke",
+      "Weber State"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-183",
+    "prompt": "Which college basketball program did NBA star Kevin Durant play for?",
+    "options": [
+      "Iowa State",
+      "Texas",
+      "Navy",
+      "Kansas"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-184",
+    "prompt": "Which college basketball program did NBA star Shaquille O'Neal play for?",
+    "options": [
+      "UConn",
+      "Oklahoma",
+      "Georgia",
+      "LSU"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-185",
+    "prompt": "Which college basketball program did NBA star Tim Duncan play for?",
+    "options": [
+      "Washington State",
+      "Wake Forest",
+      "Duke",
+      "UCLA"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-186",
+    "prompt": "Which college basketball program did NBA star Magic Johnson play for?",
+    "options": [
+      "Washington State",
+      "Michigan State",
+      "North Carolina",
+      "Georgetown"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-187",
+    "prompt": "Which college basketball program did NBA star Larry Bird play for?",
+    "options": [
+      "Washington State",
+      "Duke",
+      "Indiana State",
+      "UConn"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-188",
+    "prompt": "Which college basketball program did NBA star Kareem Abdul-Jabbar play for?",
+    "options": [
+      "North Carolina",
+      "Villanova",
+      "UCLA",
+      "Syracuse"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-189",
+    "prompt": "Which college basketball program did NBA star Hakeem Olajuwon play for?",
+    "options": [
+      "Duke",
+      "Houston",
+      "Auburn",
+      "Villanova"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-190",
+    "prompt": "Which college basketball program did NBA star Charles Barkley play for?",
+    "options": [
+      "Navy",
+      "Duke",
+      "Auburn",
+      "Davidson"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-191",
+    "prompt": "Which college basketball program did NBA star Karl Malone play for?",
+    "options": [
+      "Villanova",
+      "Louisiana Tech",
+      "Auburn",
+      "Indiana State"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-192",
+    "prompt": "Which college basketball program did NBA star John Stockton play for?",
+    "options": [
+      "Indiana State",
+      "Iowa State",
+      "Gonzaga",
+      "Texas"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-193",
+    "prompt": "Which college basketball program did NBA star Patrick Ewing play for?",
+    "options": [
+      "Georgetown",
+      "Duke",
+      "Memphis",
+      "Davidson"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-194",
+    "prompt": "Which college basketball program did NBA star David Robinson play for?",
+    "options": [
+      "Iowa State",
+      "Navy",
+      "Georgetown",
+      "Davidson"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-195",
+    "prompt": "Which college basketball program did NBA star Allen Iverson play for?",
+    "options": [
+      "Georgetown",
+      "Villanova",
+      "Washington State",
+      "Arizona State"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-196",
+    "prompt": "Which college basketball program did NBA star Dwyane Wade play for?",
+    "options": [
+      "San Diego State",
+      "LSU",
+      "Memphis",
+      "Marquette"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-197",
+    "prompt": "Which college basketball program did NBA star Chris Paul play for?",
+    "options": [
+      "California",
+      "Georgia",
+      "Davidson",
+      "Wake Forest"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-198",
+    "prompt": "Which college basketball program did NBA star Carmelo Anthony play for?",
+    "options": [
+      "California",
+      "Syracuse",
+      "Georgia",
+      "Oklahoma"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-199",
+    "prompt": "Which college basketball program did NBA star Russell Westbrook play for?",
+    "options": [
+      "UCLA",
+      "Auburn",
+      "Weber State",
+      "Navy"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-200",
+    "prompt": "Which college basketball program did NBA star James Harden play for?",
+    "options": [
+      "Georgia",
+      "Michigan State",
+      "Arizona State",
+      "Auburn"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-201",
+    "prompt": "Which college basketball program did NBA star Kawhi Leonard play for?",
+    "options": [
+      "Iowa State",
+      "Louisville",
+      "Georgia",
+      "San Diego State"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-202",
+    "prompt": "Which college basketball program did NBA star Anthony Davis play for?",
+    "options": [
+      "Kentucky",
+      "Louisville",
+      "Syracuse",
+      "Gonzaga"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-203",
+    "prompt": "Which college basketball program did NBA star Devin Booker play for?",
+    "options": [
+      "LSU",
+      "Kansas",
+      "Louisville",
+      "Kentucky"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-204",
+    "prompt": "Which college basketball program did NBA star Shai Gilgeous-Alexander play for?",
+    "options": [
+      "UCLA",
+      "Iowa State",
+      "Weber State",
+      "Kentucky"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-205",
+    "prompt": "Which college basketball program did NBA star Jamal Murray play for?",
+    "options": [
+      "Kentucky",
+      "Oklahoma State",
+      "Syracuse",
+      "Houston"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-206",
+    "prompt": "Which college basketball program did NBA star Bam Adebayo play for?",
+    "options": [
+      "Kentucky",
+      "Georgetown",
+      "Arizona State",
+      "Syracuse"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-207",
+    "prompt": "Which college basketball program did NBA star De'Aaron Fox play for?",
+    "options": [
+      "Kentucky",
+      "Washington State",
+      "Kansas",
+      "Wake Forest"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-208",
+    "prompt": "Which college basketball program did NBA star Tyrese Maxey play for?",
+    "options": [
+      "Davidson",
+      "San Diego State",
+      "Kentucky",
+      "Michigan State"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-209",
+    "prompt": "Which college basketball program did NBA star Karl-Anthony Towns play for?",
+    "options": [
+      "Michigan State",
+      "Navy",
+      "Kentucky",
+      "Gonzaga"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-210",
+    "prompt": "Which college basketball program did NBA star John Wall play for?",
+    "options": [
+      "Kansas",
+      "Kentucky",
+      "Davidson",
+      "Oklahoma"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-211",
+    "prompt": "Which college basketball program did NBA star DeMarcus Cousins play for?",
+    "options": [
+      "Davidson",
+      "Navy",
+      "Marquette",
+      "Kentucky"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-212",
+    "prompt": "Which college basketball program did NBA star Jayson Tatum play for?",
+    "options": [
+      "Iowa State",
+      "Kentucky",
+      "Duke",
+      "Davidson"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-213",
+    "prompt": "Which college basketball program did NBA star Kyrie Irving play for?",
+    "options": [
+      "Oklahoma",
+      "Louisiana Tech",
+      "Duke",
+      "Texas"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-214",
+    "prompt": "Which college basketball program did NBA star Zion Williamson play for?",
+    "options": [
+      "Louisiana Tech",
+      "Marquette",
+      "Duke",
+      "San Diego State"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-215",
+    "prompt": "Which college basketball program did NBA star Paolo Banchero play for?",
+    "options": [
+      "California",
+      "North Carolina",
+      "Kansas",
+      "Duke"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-216",
+    "prompt": "Which college basketball program did NBA star Grant Hill play for?",
+    "options": [
+      "Texas",
+      "Duke",
+      "Louisville",
+      "Murray State"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-217",
+    "prompt": "Which college basketball program did NBA star Jaylen Brown play for?",
+    "options": [
+      "Navy",
+      "Kentucky",
+      "California",
+      "Syracuse"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-218",
+    "prompt": "Which college basketball program did NBA star Damian Lillard play for?",
+    "options": [
+      "Weber State",
+      "Marquette",
+      "Houston",
+      "Villanova"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-219",
+    "prompt": "Which college basketball program did NBA star Ja Morant play for?",
+    "options": [
+      "California",
+      "Murray State",
+      "Oklahoma State",
+      "San Diego State"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-220",
+    "prompt": "Which college basketball program did NBA star Jalen Brunson play for?",
+    "options": [
+      "Oklahoma State",
+      "Villanova",
+      "Davidson",
+      "North Carolina"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-221",
+    "prompt": "Which college basketball program did NBA star Mikal Bridges play for?",
+    "options": [
+      "Villanova",
+      "Texas",
+      "Duke",
+      "Davidson"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-222",
+    "prompt": "Which college basketball program did NBA star Donovan Mitchell play for?",
+    "options": [
+      "Indiana State",
+      "Louisville",
+      "Kentucky",
+      "Georgia"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-223",
+    "prompt": "Which college basketball program did NBA star Trae Young play for?",
+    "options": [
+      "Oklahoma",
+      "Houston",
+      "Indiana State",
+      "Washington State"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-224",
+    "prompt": "Which college basketball program did NBA star Blake Griffin play for?",
+    "options": [
+      "Michigan State",
+      "UCLA",
+      "Oklahoma",
+      "Wake Forest"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-225",
+    "prompt": "Which college basketball program did NBA star Anthony Edwards play for?",
+    "options": [
+      "Washington State",
+      "Georgia",
+      "Iowa State",
+      "Louisville"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-226",
+    "prompt": "Which college basketball program did NBA star Derrick Rose play for?",
+    "options": [
+      "Louisville",
+      "Memphis",
+      "Navy",
+      "Georgetown"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-227",
+    "prompt": "Which college basketball program did NBA star Vince Carter play for?",
+    "options": [
+      "Davidson",
+      "Oklahoma",
+      "North Carolina",
+      "California"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-228",
+    "prompt": "Which college basketball program did NBA star Ray Allen play for?",
+    "options": [
+      "LSU",
+      "Davidson",
+      "Houston",
+      "UConn"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-229",
+    "prompt": "Which college basketball program did NBA star Kemba Walker play for?",
+    "options": [
+      "Memphis",
+      "Weber State",
+      "San Diego State",
+      "UConn"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-230",
+    "prompt": "Which college basketball program did NBA star Paul Pierce play for?",
+    "options": [
+      "Louisville",
+      "North Carolina",
+      "UCLA",
+      "Kansas"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-231",
+    "prompt": "Which college basketball program did NBA star Joel Embiid play for?",
+    "options": [
+      "LSU",
+      "Kansas",
+      "Marquette",
+      "Kentucky"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-232",
+    "prompt": "Which college basketball program did NBA star Cade Cunningham play for?",
+    "options": [
+      "Georgetown",
+      "Oklahoma State",
+      "North Carolina",
+      "LSU"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-233",
+    "prompt": "Which college basketball program did NBA star Tyrese Haliburton play for?",
+    "options": [
+      "Iowa State",
+      "LSU",
+      "Kansas",
+      "North Carolina"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-234",
+    "prompt": "Which college basketball program did NBA star Jaren Jackson Jr. play for?",
+    "options": [
+      "Auburn",
+      "California",
+      "Michigan State",
+      "Marquette"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-235",
+    "prompt": "Which college basketball program did NBA star Draymond Green play for?",
+    "options": [
+      "North Carolina",
+      "Michigan State",
+      "Arizona State",
+      "San Diego State"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-236",
+    "prompt": "Which college basketball program did NBA star Klay Thompson play for?",
+    "options": [
+      "Louisville",
+      "Villanova",
+      "Washington State",
+      "North Carolina"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-237",
+    "prompt": "Which college basketball program did NBA star Jimmy Butler play for?",
+    "options": [
+      "Georgetown",
+      "Oklahoma",
+      "Marquette",
+      "Memphis"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-238",
+    "prompt": "Which college basketball program did NBA star Chet Holmgren play for?",
+    "options": [
+      "Michigan State",
+      "Gonzaga",
+      "UCLA",
+      "UConn"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-239",
+    "prompt": "In what year was Michael Jordan selected in the NBA Draft?",
+    "options": [
+      "1984",
+      "1987",
+      "2020",
+      "1979"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-240",
+    "prompt": "In what year was LeBron James selected in the NBA Draft?",
+    "options": [
+      "2003",
+      "2014",
+      "1978",
+      "2020"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-241",
+    "prompt": "In what year was Kobe Bryant selected in the NBA Draft?",
+    "options": [
+      "2012",
+      "1978",
+      "2003",
+      "1996"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-242",
+    "prompt": "In what year was Stephen Curry selected in the NBA Draft?",
+    "options": [
+      "2005",
+      "2009",
+      "2021",
+      "2012"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-243",
+    "prompt": "In what year was Kevin Durant selected in the NBA Draft?",
+    "options": [
+      "2007",
+      "2008",
+      "2017",
+      "2012"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-244",
+    "prompt": "In what year was Shaquille O'Neal selected in the NBA Draft?",
+    "options": [
+      "1984",
+      "1992",
+      "2014",
+      "2020"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-245",
+    "prompt": "In what year was Tim Duncan selected in the NBA Draft?",
+    "options": [
+      "1997",
+      "1985",
+      "2011",
+      "2022"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-246",
+    "prompt": "In what year was Magic Johnson selected in the NBA Draft?",
+    "options": [
+      "1979",
+      "2014",
+      "2008",
+      "2019"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-247",
+    "prompt": "In what year was Larry Bird selected in the NBA Draft?",
+    "options": [
+      "2008",
+      "1994",
+      "1978",
+      "2020"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-248",
+    "prompt": "In what year was Kareem Abdul-Jabbar selected in the NBA Draft?",
+    "options": [
+      "2016",
+      "1994",
+      "1985",
+      "1969"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-249",
+    "prompt": "In what year was Hakeem Olajuwon selected in the NBA Draft?",
+    "options": [
+      "1984",
+      "2011",
+      "1998",
+      "2003"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-250",
+    "prompt": "In what year was Charles Barkley selected in the NBA Draft?",
+    "options": [
+      "1984",
+      "1979",
+      "1997",
+      "1996"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-251",
+    "prompt": "In what year was Karl Malone selected in the NBA Draft?",
+    "options": [
+      "2010",
+      "1985",
+      "2021",
+      "2007"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-252",
+    "prompt": "In what year was John Stockton selected in the NBA Draft?",
+    "options": [
+      "2018",
+      "1992",
+      "1984",
+      "2016"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-253",
+    "prompt": "In what year was Patrick Ewing selected in the NBA Draft?",
+    "options": [
+      "2017",
+      "1985",
+      "2010",
+      "1998"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-254",
+    "prompt": "In what year was David Robinson selected in the NBA Draft?",
+    "options": [
+      "1987",
+      "2016",
+      "1979",
+      "1992"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-255",
+    "prompt": "In what year was Allen Iverson selected in the NBA Draft?",
+    "options": [
+      "2021",
+      "1996",
+      "2003",
+      "2016"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-256",
+    "prompt": "In what year was Dwyane Wade selected in the NBA Draft?",
+    "options": [
+      "1987",
+      "1985",
+      "2003",
+      "1998"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-257",
+    "prompt": "In what year was Chris Paul selected in the NBA Draft?",
+    "options": [
+      "1998",
+      "2005",
+      "2018",
+      "2016"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-258",
+    "prompt": "In what year was Carmelo Anthony selected in the NBA Draft?",
+    "options": [
+      "2008",
+      "2015",
+      "1987",
+      "2003"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-259",
+    "prompt": "In what year was Russell Westbrook selected in the NBA Draft?",
+    "options": [
+      "1987",
+      "2016",
+      "2017",
+      "2008"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-260",
+    "prompt": "In what year was James Harden selected in the NBA Draft?",
+    "options": [
+      "2022",
+      "2009",
+      "2012",
+      "1978"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-261",
+    "prompt": "In what year was Kawhi Leonard selected in the NBA Draft?",
+    "options": [
+      "2011",
+      "1978",
+      "1994",
+      "2017"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-262",
+    "prompt": "In what year was Anthony Davis selected in the NBA Draft?",
+    "options": [
+      "2011",
+      "2019",
+      "2015",
+      "2012"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-263",
+    "prompt": "In what year was Devin Booker selected in the NBA Draft?",
+    "options": [
+      "2008",
+      "1984",
+      "2016",
+      "2015"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-264",
+    "prompt": "In what year was Shai Gilgeous-Alexander selected in the NBA Draft?",
+    "options": [
+      "2016",
+      "2014",
+      "2018",
+      "1985"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-265",
+    "prompt": "In what year was Jamal Murray selected in the NBA Draft?",
+    "options": [
+      "2016",
+      "2009",
+      "2019",
+      "1992"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-266",
+    "prompt": "In what year was Bam Adebayo selected in the NBA Draft?",
+    "options": [
+      "1994",
+      "1992",
+      "2017",
+      "1979"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-267",
+    "prompt": "In what year was De'Aaron Fox selected in the NBA Draft?",
+    "options": [
+      "2010",
+      "2005",
+      "1984",
+      "2017"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-268",
+    "prompt": "In what year was Tyrese Maxey selected in the NBA Draft?",
+    "options": [
+      "2003",
+      "1978",
+      "2020",
+      "2018"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-269",
+    "prompt": "In what year was Karl-Anthony Towns selected in the NBA Draft?",
+    "options": [
+      "2012",
+      "2018",
+      "2008",
+      "2015"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-270",
+    "prompt": "In what year was John Wall selected in the NBA Draft?",
+    "options": [
+      "2016",
+      "2012",
+      "2010",
+      "1996"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-271",
+    "prompt": "In what year was DeMarcus Cousins selected in the NBA Draft?",
+    "options": [
+      "2010",
+      "2020",
+      "2012",
+      "2021"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-272",
+    "prompt": "In what year was Jayson Tatum selected in the NBA Draft?",
+    "options": [
+      "2016",
+      "1985",
+      "2017",
+      "1994"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-273",
+    "prompt": "In what year was Kyrie Irving selected in the NBA Draft?",
+    "options": [
+      "1969",
+      "1992",
+      "1978",
+      "2011"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-274",
+    "prompt": "In what year was Zion Williamson selected in the NBA Draft?",
+    "options": [
+      "2010",
+      "2018",
+      "2019",
+      "2012"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-275",
+    "prompt": "In what year was Paolo Banchero selected in the NBA Draft?",
+    "options": [
+      "2022",
+      "1996",
+      "1978",
+      "1998"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-276",
+    "prompt": "In what year was Grant Hill selected in the NBA Draft?",
+    "options": [
+      "1997",
+      "1978",
+      "1994",
+      "2011"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-277",
+    "prompt": "In what year was Jaylen Brown selected in the NBA Draft?",
+    "options": [
+      "1997",
+      "2016",
+      "2005",
+      "1985"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-278",
+    "prompt": "In what year was Damian Lillard selected in the NBA Draft?",
+    "options": [
+      "1992",
+      "2007",
+      "2012",
+      "2020"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-279",
+    "prompt": "In what year was Ja Morant selected in the NBA Draft?",
+    "options": [
+      "2016",
+      "2019",
+      "2007",
+      "2015"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-280",
+    "prompt": "In what year was Jalen Brunson selected in the NBA Draft?",
+    "options": [
+      "2018",
+      "1985",
+      "2014",
+      "2020"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-281",
+    "prompt": "In what year was Mikal Bridges selected in the NBA Draft?",
+    "options": [
+      "2018",
+      "2020",
+      "2007",
+      "1996"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-282",
+    "prompt": "In what year was Donovan Mitchell selected in the NBA Draft?",
+    "options": [
+      "2015",
+      "2012",
+      "2017",
+      "1979"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-283",
+    "prompt": "In what year was Trae Young selected in the NBA Draft?",
+    "options": [
+      "2022",
+      "2015",
+      "2018",
+      "2007"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-284",
+    "prompt": "In what year was Blake Griffin selected in the NBA Draft?",
+    "options": [
+      "2009",
+      "1996",
+      "1978",
+      "2020"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-285",
+    "prompt": "In what year was Anthony Edwards selected in the NBA Draft?",
+    "options": [
+      "1979",
+      "1978",
+      "2010",
+      "2020"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-286",
+    "prompt": "In what year was Derrick Rose selected in the NBA Draft?",
+    "options": [
+      "2008",
+      "1998",
+      "2017",
+      "2011"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-287",
+    "prompt": "In what year was Vince Carter selected in the NBA Draft?",
+    "options": [
+      "1998",
+      "2018",
+      "2020",
+      "2022"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-288",
+    "prompt": "In what year was Ray Allen selected in the NBA Draft?",
+    "options": [
+      "2008",
+      "2011",
+      "1996",
+      "1998"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-289",
+    "prompt": "In what year was Kemba Walker selected in the NBA Draft?",
+    "options": [
+      "2011",
+      "1978",
+      "2005",
+      "1997"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-290",
+    "prompt": "In what year was Paul Pierce selected in the NBA Draft?",
+    "options": [
+      "1996",
+      "2021",
+      "2003",
+      "1998"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-291",
+    "prompt": "In what year was Joel Embiid selected in the NBA Draft?",
+    "options": [
+      "2014",
+      "1978",
+      "1998",
+      "2011"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-292",
+    "prompt": "In what year was Cade Cunningham selected in the NBA Draft?",
+    "options": [
+      "2021",
+      "2005",
+      "2017",
+      "1996"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-293",
+    "prompt": "In what year was Tyrese Haliburton selected in the NBA Draft?",
+    "options": [
+      "1994",
+      "2017",
+      "2007",
+      "2020"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-294",
+    "prompt": "In what year was Jaren Jackson Jr. selected in the NBA Draft?",
+    "options": [
+      "2018",
+      "2012",
+      "2010",
+      "2014"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-295",
+    "prompt": "In what year was Draymond Green selected in the NBA Draft?",
+    "options": [
+      "1987",
+      "2007",
+      "2012",
+      "1969"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-296",
+    "prompt": "In what year was Klay Thompson selected in the NBA Draft?",
+    "options": [
+      "2012",
+      "2011",
+      "2017",
+      "2019"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-297",
+    "prompt": "In what year was Jimmy Butler selected in the NBA Draft?",
+    "options": [
+      "2015",
+      "1992",
+      "2020",
+      "2011"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-298",
+    "prompt": "In what year was Chet Holmgren selected in the NBA Draft?",
+    "options": [
+      "2019",
+      "1998",
+      "2009",
+      "2022"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-299",
+    "prompt": "What is the official athletic nickname of Kentucky?",
+    "options": [
+      "Spartans",
+      "Wildcats",
+      "Demon Deacons",
+      "Buckeyes"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-300",
+    "prompt": "What is the official athletic nickname of Duke?",
+    "options": [
+      "Musketeers",
+      "Cardinals",
+      "Blue Devils",
+      "Gaels"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-301",
+    "prompt": "What is the official athletic nickname of North Carolina?",
+    "options": [
+      "Huskies",
+      "Flyers",
+      "Aztecs",
+      "Tar Heels"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-302",
+    "prompt": "What is the official athletic nickname of Kansas?",
+    "options": [
+      "Red Storm",
+      "Golden Eagles",
+      "Aztecs",
+      "Jayhawks"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-303",
+    "prompt": "What is the official athletic nickname of UConn?",
+    "options": [
+      "Hilltoppers",
+      "Orange",
+      "Spartans",
+      "Huskies"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-304",
+    "prompt": "What is the official athletic nickname of UCLA?",
+    "options": [
+      "Golden Eagles",
+      "Lobos",
+      "Wolfpack",
+      "Bruins"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-305",
+    "prompt": "What is the official athletic nickname of Indiana?",
+    "options": [
+      "Racers",
+      "Hoyas",
+      "Hoosiers",
+      "Gators"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-306",
+    "prompt": "What is the official athletic nickname of Louisville?",
+    "options": [
+      "Aztecs",
+      "Red Raiders",
+      "Bulldogs",
+      "Cardinals"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-307",
+    "prompt": "What is the official athletic nickname of Villanova?",
+    "options": [
+      "Gators",
+      "Wildcats",
+      "Huskies",
+      "Cougars"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-308",
+    "prompt": "What is the official athletic nickname of Michigan State?",
+    "options": [
+      "Spartans",
+      "Bulldogs",
+      "Hoosiers",
+      "Cavaliers"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-309",
+    "prompt": "What is the official athletic nickname of Gonzaga?",
+    "options": [
+      "Cardinals",
+      "Bulldogs",
+      "Gators",
+      "Jayhawks"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-310",
+    "prompt": "What is the official athletic nickname of Syracuse?",
+    "options": [
+      "Orange",
+      "Tar Heels",
+      "Wolverines",
+      "Cavaliers"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-311",
+    "prompt": "What is the official athletic nickname of Arizona?",
+    "options": [
+      "Tigers",
+      "Wildcats",
+      "Fighting Irish",
+      "Hoosiers"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-312",
+    "prompt": "What is the official athletic nickname of Florida?",
+    "options": [
+      "Badgers",
+      "Gators",
+      "Tar Heels",
+      "Orange"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-313",
+    "prompt": "What is the official athletic nickname of Arkansas?",
+    "options": [
+      "Cougars",
+      "Huskies",
+      "Razorbacks",
+      "Crimson Tide"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-314",
+    "prompt": "What is the official athletic nickname of Tennessee?",
+    "options": [
+      "Bluejays",
+      "Longhorns",
+      "Volunteers",
+      "Wolverines"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-315",
+    "prompt": "What is the official athletic nickname of Auburn?",
+    "options": [
+      "Red Storm",
+      "Tigers",
+      "Crimson Tide",
+      "Bears"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-316",
+    "prompt": "What is the official athletic nickname of Alabama?",
+    "options": [
+      "Huskies",
+      "Demon Deacons",
+      "Musketeers",
+      "Crimson Tide"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-317",
+    "prompt": "What is the official athletic nickname of Purdue?",
+    "options": [
+      "Boilermakers",
+      "Cardinals",
+      "Golden Eagles",
+      "Volunteers"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-318",
+    "prompt": "What is the official athletic nickname of Illinois?",
+    "options": [
+      "Fighting Illini",
+      "Hoyas",
+      "Aztecs",
+      "Wildcats"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-319",
+    "prompt": "What is the official athletic nickname of Michigan?",
+    "options": [
+      "Wolverines",
+      "Cavaliers",
+      "Golden Eagles",
+      "Aztecs"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-320",
+    "prompt": "What is the official athletic nickname of Ohio State?",
+    "options": [
+      "Wolfpack",
+      "Racers",
+      "Buckeyes",
+      "Tigers"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-321",
+    "prompt": "What is the official athletic nickname of Wisconsin?",
+    "options": [
+      "Cavaliers",
+      "Huskies",
+      "Badgers",
+      "Buckeyes"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-322",
+    "prompt": "What is the official athletic nickname of Maryland?",
+    "options": [
+      "Terrapins",
+      "Rams",
+      "Tar Heels",
+      "Gators"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-323",
+    "prompt": "What is the official athletic nickname of Baylor?",
+    "options": [
+      "Bears",
+      "Flyers",
+      "Badgers",
+      "Shockers"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-324",
+    "prompt": "What is the official athletic nickname of Houston?",
+    "options": [
+      "Bruins",
+      "Tar Heels",
+      "Boilermakers",
+      "Cougars"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-325",
+    "prompt": "What is the official athletic nickname of Texas?",
+    "options": [
+      "Longhorns",
+      "Gators",
+      "Flyers",
+      "Runnin' Rebels"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-326",
+    "prompt": "What is the official athletic nickname of Oklahoma?",
+    "options": [
+      "Sooners",
+      "Hoyas",
+      "Blue Devils",
+      "Aztecs"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-327",
+    "prompt": "What is the official athletic nickname of Iowa State?",
+    "options": [
+      "Jayhawks",
+      "Cyclones",
+      "Boilermakers",
+      "Lobos"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-328",
+    "prompt": "What is the official athletic nickname of Texas Tech?",
+    "options": [
+      "Spartans",
+      "Red Raiders",
+      "Boilermakers",
+      "Musketeers"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-329",
+    "prompt": "What is the official athletic nickname of Virginia?",
+    "options": [
+      "Blue Devils",
+      "Racers",
+      "Buckeyes",
+      "Cavaliers"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-330",
+    "prompt": "What is the official athletic nickname of NC State?",
+    "options": [
+      "Tar Heels",
+      "Gators",
+      "Flyers",
+      "Wolfpack"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-331",
+    "prompt": "What is the official athletic nickname of Wake Forest?",
+    "options": [
+      "Jayhawks",
+      "Demon Deacons",
+      "Fighting Illini",
+      "Shockers"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-332",
+    "prompt": "What is the official athletic nickname of Notre Dame?",
+    "options": [
+      "Rams",
+      "Gaels",
+      "Fighting Irish",
+      "Wolverines"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-333",
+    "prompt": "What is the official athletic nickname of Marquette?",
+    "options": [
+      "Volunteers",
+      "Hilltoppers",
+      "Golden Eagles",
+      "Bulldogs"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-334",
+    "prompt": "What is the official athletic nickname of Creighton?",
+    "options": [
+      "Jayhawks",
+      "Gators",
+      "Buckeyes",
+      "Bluejays"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-335",
+    "prompt": "What is the official athletic nickname of Xavier?",
+    "options": [
+      "Razorbacks",
+      "Musketeers",
+      "Gaels",
+      "Buckeyes"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-336",
+    "prompt": "What is the official athletic nickname of St. John's?",
+    "options": [
+      "Red Storm",
+      "Wolverines",
+      "Bluejays",
+      "Bulldogs"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-337",
+    "prompt": "What is the official athletic nickname of Georgetown?",
+    "options": [
+      "Fighting Irish",
+      "Hoyas",
+      "Blue Devils",
+      "Jayhawks"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-338",
+    "prompt": "What is the official athletic nickname of Memphis?",
+    "options": [
+      "Lobos",
+      "Buckeyes",
+      "Bulldogs",
+      "Tigers"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-339",
+    "prompt": "What is the official athletic nickname of San Diego State?",
+    "options": [
+      "Hoyas",
+      "Orange",
+      "Huskies",
+      "Aztecs"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-340",
+    "prompt": "What is the official athletic nickname of Murray State?",
+    "options": [
+      "Longhorns",
+      "Racers",
+      "Cougars",
+      "Gators"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-341",
+    "prompt": "What is the official athletic nickname of Western Kentucky?",
+    "options": [
+      "Hilltoppers",
+      "Tigers",
+      "Badgers",
+      "Flyers"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-342",
+    "prompt": "What is the official athletic nickname of Dayton?",
+    "options": [
+      "Tigers",
+      "Red Raiders",
+      "Cougars",
+      "Flyers"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-343",
+    "prompt": "What is the official athletic nickname of VCU?",
+    "options": [
+      "Hilltoppers",
+      "Rams",
+      "Fighting Irish",
+      "Huskies"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-344",
+    "prompt": "What is the official athletic nickname of Saint Mary's?",
+    "options": [
+      "Badgers",
+      "Gaels",
+      "Wolverines",
+      "Lobos"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-345",
+    "prompt": "What is the official athletic nickname of UNLV?",
+    "options": [
+      "Terrapins",
+      "Runnin' Rebels",
+      "Hoyas",
+      "Volunteers"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-346",
+    "prompt": "What is the official athletic nickname of New Mexico?",
+    "options": [
+      "Flyers",
+      "Longhorns",
+      "Buckeyes",
+      "Lobos"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-347",
+    "prompt": "What is the official athletic nickname of Butler?",
+    "options": [
+      "Bluejays",
+      "Volunteers",
+      "Bulldogs",
+      "Hilltoppers"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-348",
+    "prompt": "What is the official athletic nickname of Wichita State?",
+    "options": [
+      "Shockers",
+      "Cavaliers",
+      "Tar Heels",
+      "Buckeyes"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-349",
+    "prompt": "What is the name of Kentucky's home basketball arena?",
+    "options": [
+      "McKale Center",
+      "Rupp Arena",
+      "Value City Arena",
+      "Lloyd Noble Center"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-350",
+    "prompt": "What is the name of Duke's home basketball arena?",
+    "options": [
+      "UD Arena",
+      "Rupp Arena",
+      "John Paul Jones Arena",
+      "Cameron Indoor Stadium"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-351",
+    "prompt": "What is the name of North Carolina's home basketball arena?",
+    "options": [
+      "Lloyd Noble Center",
+      "Mackey Arena",
+      "Dean E. Smith Center",
+      "Siegel Center"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-352",
+    "prompt": "What is the name of Kansas's home basketball arena?",
+    "options": [
+      "CHI Health Center Omaha",
+      "University Credit Union Pavilion",
+      "Cameron Indoor Stadium",
+      "Allen Fieldhouse"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-353",
+    "prompt": "What is the name of UConn's home basketball arena?",
+    "options": [
+      "McKale Center",
+      "CFSB Center",
+      "Rupp Arena",
+      "Gampel Pavilion"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-354",
+    "prompt": "What is the name of UCLA's home basketball arena?",
+    "options": [
+      "Pauley Pavilion",
+      "Cintas Center",
+      "Rupp Arena",
+      "McKale Center"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-355",
+    "prompt": "What is the name of Indiana's home basketball arena?",
+    "options": [
+      "Thomas & Mack Center",
+      "Exactech Arena",
+      "Xfinity Center",
+      "Simon Skjodt Assembly Hall"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-356",
+    "prompt": "What is the name of Louisville's home basketball arena?",
+    "options": [
+      "Charles Koch Arena",
+      "United Supermarkets Arena",
+      "KFC Yum! Center",
+      "Exactech Arena"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-357",
+    "prompt": "What is the name of Villanova's home basketball arena?",
+    "options": [
+      "Cintas Center",
+      "John Paul Jones Arena",
+      "Finneran Pavilion",
+      "Thomas & Mack Center"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-358",
+    "prompt": "What is the name of Michigan State's home basketball arena?",
+    "options": [
+      "Siegel Center",
+      "Lloyd Noble Center",
+      "Carnesecca Arena",
+      "Breslin Center"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-359",
+    "prompt": "What is the name of Gonzaga's home basketball arena?",
+    "options": [
+      "CHI Health Center Omaha",
+      "Moody Center",
+      "University Credit Union Pavilion",
+      "McCarthey Athletic Center"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-360",
+    "prompt": "What is the name of Syracuse's home basketball arena?",
+    "options": [
+      "JMA Wireless Dome",
+      "Finneran Pavilion",
+      "UD Arena",
+      "McCarthey Athletic Center"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-361",
+    "prompt": "What is the name of Arizona's home basketball arena?",
+    "options": [
+      "McKale Center",
+      "Coleman Coliseum",
+      "Cintas Center",
+      "Simon Skjodt Assembly Hall"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-362",
+    "prompt": "What is the name of Florida's home basketball arena?",
+    "options": [
+      "E. A. Diddle Arena",
+      "JMA Wireless Dome",
+      "Exactech Arena",
+      "Fertitta Center"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-363",
+    "prompt": "What is the name of Arkansas's home basketball arena?",
+    "options": [
+      "Lloyd Noble Center",
+      "Bud Walton Arena",
+      "Siegel Center",
+      "Cintas Center"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-364",
+    "prompt": "What is the name of Tennessee's home basketball arena?",
+    "options": [
+      "Foster Pavilion",
+      "Food City Center",
+      "Simon Skjodt Assembly Hall",
+      "CFSB Center"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-365",
+    "prompt": "What is the name of Auburn's home basketball arena?",
+    "options": [
+      "Carnesecca Arena",
+      "Thomas & Mack Center",
+      "Neville Arena",
+      "Gampel Pavilion"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-366",
+    "prompt": "What is the name of Alabama's home basketball arena?",
+    "options": [
+      "Coleman Coliseum",
+      "Bud Walton Arena",
+      "Value City Arena",
+      "Pauley Pavilion"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-367",
+    "prompt": "What is the name of Purdue's home basketball arena?",
+    "options": [
+      "E. A. Diddle Arena",
+      "Mackey Arena",
+      "Cameron Indoor Stadium",
+      "UD Arena"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-368",
+    "prompt": "What is the name of Illinois's home basketball arena?",
+    "options": [
+      "State Farm Center",
+      "Exactech Arena",
+      "UD Arena",
+      "JMA Wireless Dome"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-369",
+    "prompt": "What is the name of Michigan's home basketball arena?",
+    "options": [
+      "Moody Center",
+      "Charles Koch Arena",
+      "Bud Walton Arena",
+      "Crisler Center"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-370",
+    "prompt": "What is the name of Ohio State's home basketball arena?",
+    "options": [
+      "Value City Arena",
+      "Cameron Indoor Stadium",
+      "UD Arena",
+      "Thomas & Mack Center"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-371",
+    "prompt": "What is the name of Wisconsin's home basketball arena?",
+    "options": [
+      "Kohl Center",
+      "CHI Health Center Omaha",
+      "The Pit",
+      "Rupp Arena"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-372",
+    "prompt": "What is the name of Maryland's home basketball arena?",
+    "options": [
+      "Bud Walton Arena",
+      "Xfinity Center",
+      "Gampel Pavilion",
+      "Hilton Coliseum"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-373",
+    "prompt": "What is the name of Baylor's home basketball arena?",
+    "options": [
+      "Foster Pavilion",
+      "Finneran Pavilion",
+      "Pauley Pavilion",
+      "McCarthey Athletic Center"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-374",
+    "prompt": "What is the name of Houston's home basketball arena?",
+    "options": [
+      "Fertitta Center",
+      "Thomas & Mack Center",
+      "Mackey Arena",
+      "Lenovo Center"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-375",
+    "prompt": "What is the name of Texas's home basketball arena?",
+    "options": [
+      "Carnesecca Arena",
+      "Foster Pavilion",
+      "Exactech Arena",
+      "Moody Center"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-376",
+    "prompt": "What is the name of Oklahoma's home basketball arena?",
+    "options": [
+      "University Credit Union Pavilion",
+      "LJVM Coliseum",
+      "Siegel Center",
+      "Lloyd Noble Center"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-377",
+    "prompt": "What is the name of Iowa State's home basketball arena?",
+    "options": [
+      "Value City Arena",
+      "Hilton Coliseum",
+      "Foster Pavilion",
+      "Bud Walton Arena"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-378",
+    "prompt": "What is the name of Texas Tech's home basketball arena?",
+    "options": [
+      "Pauley Pavilion",
+      "Viejas Arena",
+      "Dean E. Smith Center",
+      "United Supermarkets Arena"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-379",
+    "prompt": "What is the name of Virginia's home basketball arena?",
+    "options": [
+      "Rupp Arena",
+      "Simon Skjodt Assembly Hall",
+      "CFSB Center",
+      "John Paul Jones Arena"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-380",
+    "prompt": "What is the name of NC State's home basketball arena?",
+    "options": [
+      "Lenovo Center",
+      "CHI Health Center Omaha",
+      "Fertitta Center",
+      "Hilton Coliseum"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-381",
+    "prompt": "What is the name of Wake Forest's home basketball arena?",
+    "options": [
+      "Gampel Pavilion",
+      "LJVM Coliseum",
+      "Foster Pavilion",
+      "State Farm Center"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-382",
+    "prompt": "What is the name of Notre Dame's home basketball arena?",
+    "options": [
+      "Fertitta Center",
+      "Gampel Pavilion",
+      "Exactech Arena",
+      "Purcell Pavilion"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-383",
+    "prompt": "What is the name of Creighton's home basketball arena?",
+    "options": [
+      "Simon Skjodt Assembly Hall",
+      "The Pit",
+      "State Farm Center",
+      "CHI Health Center Omaha"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-384",
+    "prompt": "What is the name of Xavier's home basketball arena?",
+    "options": [
+      "Crisler Center",
+      "Lenovo Center",
+      "Cintas Center",
+      "Bud Walton Arena"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-385",
+    "prompt": "What is the name of St. John's's home basketball arena?",
+    "options": [
+      "Breslin Center",
+      "E. A. Diddle Arena",
+      "Carnesecca Arena",
+      "Viejas Arena"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-386",
+    "prompt": "What is the name of San Diego State's home basketball arena?",
+    "options": [
+      "Charles Koch Arena",
+      "Viejas Arena",
+      "KFC Yum! Center",
+      "Siegel Center"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-387",
+    "prompt": "What is the name of Murray State's home basketball arena?",
+    "options": [
+      "CFSB Center",
+      "Breslin Center",
+      "Cintas Center",
+      "John Paul Jones Arena"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-388",
+    "prompt": "What is the name of Western Kentucky's home basketball arena?",
+    "options": [
+      "CFSB Center",
+      "Fertitta Center",
+      "E. A. Diddle Arena",
+      "Carnesecca Arena"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-389",
+    "prompt": "What is the name of Dayton's home basketball arena?",
+    "options": [
+      "Simon Skjodt Assembly Hall",
+      "Mackey Arena",
+      "UD Arena",
+      "McKale Center"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-390",
+    "prompt": "What is the name of VCU's home basketball arena?",
+    "options": [
+      "Viejas Arena",
+      "Siegel Center",
+      "LJVM Coliseum",
+      "CFSB Center"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-391",
+    "prompt": "What is the name of Saint Mary's's home basketball arena?",
+    "options": [
+      "Finneran Pavilion",
+      "McCarthey Athletic Center",
+      "University Credit Union Pavilion",
+      "Bud Walton Arena"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-392",
+    "prompt": "What is the name of UNLV's home basketball arena?",
+    "options": [
+      "The Pit",
+      "UD Arena",
+      "Thomas & Mack Center",
+      "Food City Center"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-393",
+    "prompt": "What is the name of New Mexico's home basketball arena?",
+    "options": [
+      "The Pit",
+      "State Farm Center",
+      "JMA Wireless Dome",
+      "Lloyd Noble Center"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-394",
+    "prompt": "What is the name of Butler's home basketball arena?",
+    "options": [
+      "Foster Pavilion",
+      "Cintas Center",
+      "Hinkle Fieldhouse",
+      "KFC Yum! Center"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-395",
+    "prompt": "What is the name of Wichita State's home basketball arena?",
+    "options": [
+      "McCarthey Athletic Center",
+      "Charles Koch Arena",
+      "United Supermarkets Arena",
+      "Hinkle Fieldhouse"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-396",
+    "prompt": "Which college basketball program plays its home games at Rupp Arena?",
+    "options": [
+      "St. John's",
+      "Kentucky",
+      "Virginia",
+      "Florida"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-397",
+    "prompt": "Which college basketball program plays its home games at Cameron Indoor Stadium?",
+    "options": [
+      "Texas Tech",
+      "Western Kentucky",
+      "St. John's",
+      "Duke"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-398",
+    "prompt": "Which college basketball program plays its home games at Dean E. Smith Center?",
+    "options": [
+      "North Carolina",
+      "Syracuse",
+      "Indiana",
+      "UCLA"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-399",
+    "prompt": "Which college basketball program plays its home games at Allen Fieldhouse?",
+    "options": [
+      "San Diego State",
+      "Xavier",
+      "Baylor",
+      "Kansas"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-400",
+    "prompt": "Which college basketball program plays its home games at Gampel Pavilion?",
+    "options": [
+      "Ohio State",
+      "Iowa State",
+      "Maryland",
+      "UConn"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-401",
+    "prompt": "Which college basketball program plays its home games at Pauley Pavilion?",
+    "options": [
+      "Wichita State",
+      "Western Kentucky",
+      "Baylor",
+      "UCLA"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-402",
+    "prompt": "Which college basketball program plays its home games at Simon Skjodt Assembly Hall?",
+    "options": [
+      "UNLV",
+      "UConn",
+      "Indiana",
+      "Dayton"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-403",
+    "prompt": "Which college basketball program plays its home games at KFC Yum! Center?",
+    "options": [
+      "UConn",
+      "Louisville",
+      "Texas Tech",
+      "Wake Forest"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-404",
+    "prompt": "Which college basketball program plays its home games at Finneran Pavilion?",
+    "options": [
+      "Michigan",
+      "Indiana",
+      "Villanova",
+      "Maryland"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-405",
+    "prompt": "Which college basketball program plays its home games at Breslin Center?",
+    "options": [
+      "Virginia",
+      "VCU",
+      "New Mexico",
+      "Michigan State"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-406",
+    "prompt": "Which college basketball program plays its home games at McCarthey Athletic Center?",
+    "options": [
+      "Saint Mary's",
+      "Gonzaga",
+      "Auburn",
+      "Ohio State"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-407",
+    "prompt": "Which college basketball program plays its home games at JMA Wireless Dome?",
+    "options": [
+      "Wisconsin",
+      "Syracuse",
+      "Purdue",
+      "Illinois"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-408",
+    "prompt": "Which college basketball program plays its home games at McKale Center?",
+    "options": [
+      "Dayton",
+      "Kentucky",
+      "Creighton",
+      "Arizona"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-409",
+    "prompt": "Which college basketball program plays its home games at Exactech Arena?",
+    "options": [
+      "Dayton",
+      "Wisconsin",
+      "North Carolina",
+      "Florida"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-410",
+    "prompt": "Which college basketball program plays its home games at Bud Walton Arena?",
+    "options": [
+      "Arkansas",
+      "Creighton",
+      "Indiana",
+      "Michigan"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-411",
+    "prompt": "Which college basketball program plays its home games at Food City Center?",
+    "options": [
+      "Villanova",
+      "Michigan",
+      "Tennessee",
+      "Texas Tech"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-412",
+    "prompt": "Which college basketball program plays its home games at Neville Arena?",
+    "options": [
+      "Auburn",
+      "NC State",
+      "Memphis",
+      "Xavier"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-413",
+    "prompt": "Which college basketball program plays its home games at Coleman Coliseum?",
+    "options": [
+      "Ohio State",
+      "Auburn",
+      "Duke",
+      "Alabama"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-414",
+    "prompt": "Which college basketball program plays its home games at Mackey Arena?",
+    "options": [
+      "Georgetown",
+      "Florida",
+      "Purdue",
+      "San Diego State"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-415",
+    "prompt": "Which college basketball program plays its home games at State Farm Center?",
+    "options": [
+      "Alabama",
+      "UCLA",
+      "Butler",
+      "Illinois"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-416",
+    "prompt": "Which college basketball program plays its home games at Crisler Center?",
+    "options": [
+      "Michigan",
+      "Ohio State",
+      "Memphis",
+      "Syracuse"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-417",
+    "prompt": "Which college basketball program plays its home games at Value City Arena?",
+    "options": [
+      "St. John's",
+      "Texas Tech",
+      "Ohio State",
+      "Gonzaga"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-418",
+    "prompt": "Which college basketball program plays its home games at Kohl Center?",
+    "options": [
+      "Wisconsin",
+      "Arkansas",
+      "Western Kentucky",
+      "St. John's"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-419",
+    "prompt": "Which college basketball program plays its home games at Xfinity Center?",
+    "options": [
+      "Creighton",
+      "Maryland",
+      "Iowa State",
+      "Kansas"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-420",
+    "prompt": "Which college basketball program plays its home games at Foster Pavilion?",
+    "options": [
+      "Gonzaga",
+      "Tennessee",
+      "Butler",
+      "Baylor"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-421",
+    "prompt": "Which college basketball program plays its home games at Fertitta Center?",
+    "options": [
+      "Florida",
+      "Houston",
+      "UConn",
+      "Wake Forest"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-422",
+    "prompt": "Which college basketball program plays its home games at Moody Center?",
+    "options": [
+      "Xavier",
+      "Illinois",
+      "Louisville",
+      "Texas"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-423",
+    "prompt": "Which college basketball program plays its home games at Lloyd Noble Center?",
+    "options": [
+      "Oklahoma",
+      "NC State",
+      "Iowa State",
+      "Xavier"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-424",
+    "prompt": "Which college basketball program plays its home games at Hilton Coliseum?",
+    "options": [
+      "Arizona",
+      "Iowa State",
+      "Georgetown",
+      "Michigan"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-425",
+    "prompt": "Which college basketball program plays its home games at United Supermarkets Arena?",
+    "options": [
+      "Purdue",
+      "Villanova",
+      "Wake Forest",
+      "Texas Tech"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-426",
+    "prompt": "Which college basketball program plays its home games at John Paul Jones Arena?",
+    "options": [
+      "Virginia",
+      "Creighton",
+      "North Carolina",
+      "Murray State"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-427",
+    "prompt": "Which college basketball program plays its home games at Lenovo Center?",
+    "options": [
+      "Iowa State",
+      "Louisville",
+      "Creighton",
+      "NC State"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-428",
+    "prompt": "Which college basketball program plays its home games at LJVM Coliseum?",
+    "options": [
+      "San Diego State",
+      "Arizona",
+      "Purdue",
+      "Wake Forest"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-429",
+    "prompt": "Which college basketball program plays its home games at Purcell Pavilion?",
+    "options": [
+      "Baylor",
+      "Ohio State",
+      "Notre Dame",
+      "Wake Forest"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-430",
+    "prompt": "Which college basketball program plays its home games at CHI Health Center Omaha?",
+    "options": [
+      "Creighton",
+      "Notre Dame",
+      "Dayton",
+      "Georgetown"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-431",
+    "prompt": "Which college basketball program plays its home games at Cintas Center?",
+    "options": [
+      "Wake Forest",
+      "Xavier",
+      "Wichita State",
+      "Arkansas"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-432",
+    "prompt": "Which college basketball program plays its home games at Carnesecca Arena?",
+    "options": [
+      "Tennessee",
+      "Virginia",
+      "St. John's",
+      "UNLV"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-433",
+    "prompt": "Which college basketball program plays its home games at Viejas Arena?",
+    "options": [
+      "UConn",
+      "San Diego State",
+      "Xavier",
+      "Arkansas"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-434",
+    "prompt": "Which college basketball program plays its home games at CFSB Center?",
+    "options": [
+      "Maryland",
+      "Marquette",
+      "Murray State",
+      "Purdue"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-435",
+    "prompt": "Which college basketball program plays its home games at E. A. Diddle Arena?",
+    "options": [
+      "Western Kentucky",
+      "UNLV",
+      "San Diego State",
+      "St. John's"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-436",
+    "prompt": "Which college basketball program plays its home games at UD Arena?",
+    "options": [
+      "UConn",
+      "VCU",
+      "Georgetown",
+      "Dayton"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-437",
+    "prompt": "Which college basketball program plays its home games at Siegel Center?",
+    "options": [
+      "UCLA",
+      "Western Kentucky",
+      "VCU",
+      "Maryland"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-438",
+    "prompt": "Which college basketball program plays its home games at University Credit Union Pavilion?",
+    "options": [
+      "NC State",
+      "UConn",
+      "Maryland",
+      "Saint Mary's"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-439",
+    "prompt": "Which college basketball program plays its home games at Thomas & Mack Center?",
+    "options": [
+      "North Carolina",
+      "UNLV",
+      "Wake Forest",
+      "VCU"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-440",
+    "prompt": "Which college basketball program plays its home games at The Pit?",
+    "options": [
+      "Tennessee",
+      "New Mexico",
+      "Villanova",
+      "Texas"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-441",
+    "prompt": "Which college basketball program plays its home games at Hinkle Fieldhouse?",
+    "options": [
+      "VCU",
+      "Indiana",
+      "Wake Forest",
+      "Butler"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-442",
+    "prompt": "Which college basketball program plays its home games at Charles Koch Arena?",
+    "options": [
+      "Wichita State",
+      "VCU",
+      "Houston",
+      "Notre Dame"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-443",
+    "prompt": "Which school won the 2024 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Purdue",
+      "Arkansas",
+      "UNLV",
+      "UConn"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-444",
+    "prompt": "Which school won the 2023 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "North Carolina",
+      "Indiana",
+      "Syracuse",
+      "UConn"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-445",
+    "prompt": "Which school won the 2022 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Michigan",
+      "Butler",
+      "Virginia",
+      "Kansas"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-446",
+    "prompt": "Which school won the 2021 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Baylor",
+      "Kentucky",
+      "Arizona",
+      "Indiana"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-447",
+    "prompt": "Which school won the 2019 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Duke",
+      "Virginia",
+      "UConn",
+      "Michigan State"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-448",
+    "prompt": "Which school won the 2018 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Indiana",
+      "Villanova",
+      "Michigan",
+      "UNLV"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-449",
+    "prompt": "Which school won the 2017 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Syracuse",
+      "Michigan",
+      "UCLA",
+      "North Carolina"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-450",
+    "prompt": "Which school won the 2016 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Villanova",
+      "Florida",
+      "Duke",
+      "UNLV"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-451",
+    "prompt": "Which school won the 2015 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Duke",
+      "Baylor",
+      "Maryland",
+      "Arizona"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-452",
+    "prompt": "Which school won the 2014 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Maryland",
+      "Arizona",
+      "UNLV",
+      "UConn"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-453",
+    "prompt": "Which school won the 2012 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Kentucky",
+      "Texas Tech",
+      "Purdue",
+      "Michigan"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-454",
+    "prompt": "Which school won the 2011 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Michigan State",
+      "Kentucky",
+      "North Carolina",
+      "UConn"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-455",
+    "prompt": "Which school won the 2010 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Duke",
+      "Florida",
+      "Kentucky",
+      "UNLV"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-456",
+    "prompt": "Which school won the 2009 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Texas Tech",
+      "UNLV",
+      "North Carolina",
+      "Louisville"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-457",
+    "prompt": "Which school won the 2008 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Georgetown",
+      "UCLA",
+      "Virginia",
+      "Kansas"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-458",
+    "prompt": "Which school won the 2007 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Michigan",
+      "Duke",
+      "Florida",
+      "UNLV"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-459",
+    "prompt": "Which school won the 2006 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Indiana",
+      "Kentucky",
+      "Villanova",
+      "Florida"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-460",
+    "prompt": "Which school won the 2005 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Arkansas",
+      "Virginia",
+      "UNLV",
+      "North Carolina"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-461",
+    "prompt": "Which school won the 2004 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Virginia",
+      "UConn",
+      "UNLV",
+      "Michigan State"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-462",
+    "prompt": "Which school won the 2003 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Florida",
+      "Virginia",
+      "Villanova",
+      "Syracuse"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-463",
+    "prompt": "Which school won the 2002 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Arizona",
+      "Kentucky",
+      "Syracuse",
+      "Maryland"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-464",
+    "prompt": "Which school won the 2001 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Georgetown",
+      "Texas Tech",
+      "Duke",
+      "Arkansas"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-465",
+    "prompt": "Which school won the 2000 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Virginia",
+      "Michigan State",
+      "Georgetown",
+      "Villanova"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-466",
+    "prompt": "Which school won the 1999 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "UConn",
+      "Duke",
+      "Arizona",
+      "Butler"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-467",
+    "prompt": "Which school won the 1998 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "UConn",
+      "Florida",
+      "Virginia",
+      "Kentucky"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-468",
+    "prompt": "Which school won the 1997 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Arizona",
+      "Gonzaga",
+      "Maryland",
+      "Purdue"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-469",
+    "prompt": "Which school won the 1996 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Butler",
+      "NC State",
+      "Kentucky",
+      "Gonzaga"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-470",
+    "prompt": "Which school won the 1995 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Virginia",
+      "UCLA",
+      "Kentucky",
+      "Michigan State"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-471",
+    "prompt": "Which school won the 1994 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Michigan State",
+      "UConn",
+      "Arkansas",
+      "Louisville"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-472",
+    "prompt": "Which school won the 1993 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Arizona",
+      "Georgetown",
+      "North Carolina",
+      "Duke"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-473",
+    "prompt": "Which school won the 1992 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Michigan State",
+      "Duke",
+      "Texas Tech",
+      "Maryland"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-474",
+    "prompt": "Which school won the 1991 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Villanova",
+      "Butler",
+      "Michigan State",
+      "Duke"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-475",
+    "prompt": "Which school won the 1990 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Michigan",
+      "UCLA",
+      "Purdue",
+      "UNLV"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-476",
+    "prompt": "Which school won the 1989 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Purdue",
+      "Michigan",
+      "Georgetown",
+      "Villanova"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-477",
+    "prompt": "Which school won the 1988 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Michigan State",
+      "Baylor",
+      "Villanova",
+      "Kansas"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-478",
+    "prompt": "Which school won the 1987 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Indiana",
+      "Arizona",
+      "Baylor",
+      "Gonzaga"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-479",
+    "prompt": "Which school won the 1986 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "UCLA",
+      "Florida",
+      "Louisville",
+      "NC State"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-480",
+    "prompt": "Which school won the 1985 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Florida",
+      "Georgetown",
+      "Michigan",
+      "Villanova"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-481",
+    "prompt": "Which school won the 1984 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Baylor",
+      "Arizona",
+      "Georgetown",
+      "Villanova"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-482",
+    "prompt": "Which school won the 1983 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Florida",
+      "NC State",
+      "Michigan",
+      "Duke"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-483",
+    "prompt": "Which school won the 1982 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Gonzaga",
+      "Villanova",
+      "North Carolina",
+      "Louisville"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-484",
+    "prompt": "Which school won the 1981 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Indiana",
+      "Villanova",
+      "Syracuse",
+      "Purdue"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-485",
+    "prompt": "Which school won the 1980 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Baylor",
+      "Syracuse",
+      "Louisville",
+      "Villanova"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-486",
+    "prompt": "Which school won the 1979 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Arkansas",
+      "Duke",
+      "Virginia",
+      "Michigan State"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-487",
+    "prompt": "Which school won the 1978 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Kansas",
+      "UNLV",
+      "Kentucky",
+      "Arizona"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-488",
+    "prompt": "Which school won the 1976 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Indiana",
+      "NC State",
+      "Michigan",
+      "UNLV"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-489",
+    "prompt": "Which school won the 1975 NCAA Men's Division I Basketball Tournament?",
+    "options": [
+      "Louisville",
+      "Florida",
+      "UCLA",
+      "NC State"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-490",
+    "prompt": "Which school finished as national runner-up in the 2024 NCAA Men's Basketball Tournament?",
+    "options": [
+      "NC State",
+      "Arkansas",
+      "Kansas",
+      "Purdue"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-491",
+    "prompt": "Which school finished as national runner-up in the 2023 NCAA Men's Basketball Tournament?",
+    "options": [
+      "Purdue",
+      "San Diego State",
+      "Arkansas",
+      "Butler"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-492",
+    "prompt": "Which school finished as national runner-up in the 2022 NCAA Men's Basketball Tournament?",
+    "options": [
+      "UConn",
+      "Georgetown",
+      "North Carolina",
+      "Michigan State"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-493",
+    "prompt": "Which school finished as national runner-up in the 2021 NCAA Men's Basketball Tournament?",
+    "options": [
+      "Gonzaga",
+      "Georgetown",
+      "Florida",
+      "UNLV"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-494",
+    "prompt": "Which school finished as national runner-up in the 2019 NCAA Men's Basketball Tournament?",
+    "options": [
+      "Arkansas",
+      "Texas Tech",
+      "NC State",
+      "Kentucky"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-495",
+    "prompt": "Which school finished as national runner-up in the 2018 NCAA Men's Basketball Tournament?",
+    "options": [
+      "Georgetown",
+      "Indiana",
+      "Kansas",
+      "Michigan"
+    ],
+    "answerIndex": 3,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-496",
+    "prompt": "Which school finished as national runner-up in the 2017 NCAA Men's Basketball Tournament?",
+    "options": [
+      "Louisville",
+      "Arkansas",
+      "Gonzaga",
+      "Butler"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-497",
+    "prompt": "Which school finished as national runner-up in the 2016 NCAA Men's Basketball Tournament?",
+    "options": [
+      "Kansas",
+      "North Carolina",
+      "Gonzaga",
+      "Virginia"
+    ],
+    "answerIndex": 1,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-498",
+    "prompt": "Which school finished as national runner-up in the 2015 NCAA Men's Basketball Tournament?",
+    "options": [
+      "Wisconsin",
+      "Texas Tech",
+      "Kansas",
+      "Florida"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-499",
+    "prompt": "Which school finished as national runner-up in the 2014 NCAA Men's Basketball Tournament?",
+    "options": [
+      "Indiana",
+      "Syracuse",
+      "Kentucky",
+      "Purdue"
+    ],
+    "answerIndex": 2,
+    "timeLimitSec": 20
+  },
+  {
+    "id": "bball-500",
+    "prompt": "Which school finished as national runner-up in the 2013 NCAA Men's Basketball Tournament?",
+    "options": [
+      "Michigan",
+      "Michigan State",
+      "Maryland",
+      "Duke"
+    ],
+    "answerIndex": 0,
+    "timeLimitSec": 20
+  }
+]

@@ -1,0 +1,158 @@
+{
+  "theme": "Pop Culture, Science & History",
+  "id": "jeopardy-sample",
+  "version": "1.0",
+  "description": "5-category Jeopardy-style board scaling from 200 (easy) to 1000 (expert).",
+  "categories": [
+    {
+      "name": "Blockbuster Movies",
+      "questions": [
+        {
+          "value": 200,
+          "question": "This 1994 animated Disney classic features a young lion named Simba.",
+          "answer": "The Lion King"
+        },
+        {
+          "value": 400,
+          "question": "In Back to the Future, what speed must the DeLorean reach to travel through time?",
+          "answer": "88 miles per hour"
+        },
+        {
+          "value": 600,
+          "question": "Who directed both Jurassic Park and Schindler's List in 1993?",
+          "answer": "Steven Spielberg"
+        },
+        {
+          "value": 800,
+          "question": "What fictional metal makes up Captain America's iconic circular shield?",
+          "answer": "Vibranium"
+        },
+        {
+          "value": 1000,
+          "question": "Which 1972 film was the first sequel-eligible movie to win Best Picture alongside its sequel two years later?",
+          "answer": "The Godfather (and The Godfather Part II)"
+        }
+      ]
+    },
+    {
+      "name": "Space & Science",
+      "questions": [
+        {
+          "value": 200,
+          "question": "Which planet in our solar system is known as the Red Planet?",
+          "answer": "Mars"
+        },
+        {
+          "value": 400,
+          "question": "What chemical element has the symbol 'Au' on the periodic table?",
+          "answer": "Gold"
+        },
+        {
+          "value": 600,
+          "question": "What is the name of the largest moon orbiting Saturn?",
+          "answer": "Titan"
+        },
+        {
+          "value": 800,
+          "question": "Which subatomic particle carries a negative electrical charge?",
+          "answer": "Electron"
+        },
+        {
+          "value": 1000,
+          "question": "What phenomenon causes light from a distant galaxy to shift toward longer wavelengths as it moves away from Earth?",
+          "answer": "Redshift (Doppler shift)"
+        }
+      ]
+    },
+    {
+      "name": "World Geography",
+      "questions": [
+        {
+          "value": 200,
+          "question": "What is the capital city of France?",
+          "answer": "Paris"
+        },
+        {
+          "value": 400,
+          "question": "Which river flows through the heart of Egypt into the Mediterranean Sea?",
+          "answer": "The Nile River"
+        },
+        {
+          "value": 600,
+          "question": "What is the smallest independent country in the world by land area?",
+          "answer": "Vatican City"
+        },
+        {
+          "value": 800,
+          "question": "Which mountain range separates the continents of Europe and Asia?",
+          "answer": "The Ural Mountains"
+        },
+        {
+          "value": 1000,
+          "question": "What is the deepest known oceanic trench on Earth?",
+          "answer": "The Mariana Trench"
+        }
+      ]
+    },
+    {
+      "name": "Sports Legends",
+      "questions": [
+        {
+          "value": 200,
+          "question": "How many points is a standard touchdown worth in American football?",
+          "answer": "6 points"
+        },
+        {
+          "value": 400,
+          "question": "Which NBA legend wore number 23 for the Chicago Bulls and won six championships?",
+          "answer": "Michael Jordan"
+        },
+        {
+          "value": 600,
+          "question": "In baseball, what term describes a pitcher throwing a game where no batter reaches base safely by any means?",
+          "answer": "A perfect game"
+        },
+        {
+          "value": 800,
+          "question": "Which country has won the most FIFA Men's World Cup titles?",
+          "answer": "Brazil (5 titles)"
+        },
+        {
+          "value": 1000,
+          "question": "Who was the first athlete to win Olympic gold in both the Summer and Winter Games in different sports?",
+          "answer": "Eddie Eagan (boxing and bobsled)"
+        }
+      ]
+    },
+    {
+      "name": "Tech & Gaming",
+      "questions": [
+        {
+          "value": 200,
+          "question": "What is the name of the famous Italian plumber who serves as Nintendo's mascot?",
+          "answer": "Mario"
+        },
+        {
+          "value": 400,
+          "question": "In computing, what does 'HTTP' stand for?",
+          "answer": "HyperText Transfer Protocol"
+        },
+        {
+          "value": 600,
+          "question": "Which sandbox video game holds the title for the best-selling video game of all time?",
+          "answer": "Minecraft"
+        },
+        {
+          "value": 800,
+          "question": "What year was the original Apple iPhone first released?",
+          "answer": "2007"
+        },
+        {
+          "value": 1000,
+          "question": "Who is widely credited with writing the first computer algorithm for Charles Babbage's Analytical Engine?",
+          "answer": "Ada Lovelace"
+        }
+      ]
+    }
+  ]
+}
